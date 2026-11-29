@@ -1,15 +1,13 @@
 {
   "schema": 1,
   "runner": "hemmadrift (tools/ops_runner.py)",
-  "stamped_at": "2026-11-29T11:37:23.287216+00:00",
-  "started_at": "2026-11-29T11:34:47.720763+00:00",
-  "duration_s": 155,
-  "slept_s": 142,
+  "stamped_at": "2026-11-29T15:46:04.713073+00:00",
+  "started_at": "2026-11-29T15:34:24.650921+00:00",
+  "duration_s": 700,
+  "slept_s": 688,
   "mode": "--due --publish --status --notify",
   "pipelines_ok": [],
-  "pipelines_failed": [
-    "si-nature"
-  ],
+  "pipelines_failed": [],
   "pipelines_skipped_not_due": [
     "ro-zones",
     "es-zones",
@@ -36,6 +34,7 @@
     "lu-zones",
     "pt-zones",
     "si-aviation",
+    "si-nature",
     "sk-zones",
     "sk-reservations",
     "fr-drones",
@@ -64,7 +63,7 @@
     "de-full"
   ],
   "pipelines_skipped_wip": [],
-  "nothing_due": false,
+  "nothing_due": true,
   "forvaltning": {
     "source": "/Users/kristoffernordgren/.claude/scheduled-tasks/daglig-forvaltning/STATE.json",
     "last_run_at": "2026-11-29T07:30:00Z",
