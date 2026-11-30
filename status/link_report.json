@@ -126,10 +126,10 @@
     "id": "shgm_kayit",
     "title": "İHA Kayıt Sistemi (500 g üzeri zorunlu)",
     "url": "https://iha.shgm.gov.tr/",
-    "status": "error",
-    "code": null,
-    "final_url": "https://iha.shgm.gov.tr/",
-    "message": "[Errno 104] Connection reset by peer"
+    "status": "redirect",
+    "code": 200,
+    "final_url": "https://iha.shgm.gov.tr/public/index?ReturnUrl=%2f",
+    "message": "→ https://iha.shgm.gov.tr/public/index?ReturnUrl=%2f"
   },
   {
     "country": "TR (Turkiet)",
@@ -137,10 +137,10 @@
     "id": "shgm_pilot",
     "title": "İHA Pilot Kayıt Başvurusu (e-Devlet)",
     "url": "https://www.turkiye.gov.tr/shgm-iha-pilot-kayit-basvurusu",
-    "status": "error",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "final_url": "https://www.turkiye.gov.tr/shgm-iha-pilot-kayit-basvurusu",
-    "message": "Remote end closed connection without response"
+    "message": "OK"
   },
   {
     "country": "TR (Turkiet)",
@@ -148,10 +148,10 @@
     "id": "shgm_ucus_izni",
     "title": "Uçuş İzni Talebi (sarı/kırmızı bölgeler)",
     "url": "https://iha.shgm.gov.tr/",
-    "status": "error",
-    "code": null,
-    "final_url": "https://iha.shgm.gov.tr/",
-    "message": "[Errno 104] Connection reset by peer"
+    "status": "redirect",
+    "code": 200,
+    "final_url": "https://iha.shgm.gov.tr/public/index?ReturnUrl=%2f",
+    "message": "→ https://iha.shgm.gov.tr/public/index?ReturnUrl=%2f"
   },
   {
     "country": "TR (Turkiet)",
@@ -566,10 +566,10 @@
     "id": "anac_resolucion_550",
     "title": "Resolución ANAC 550/2025 (texto completo)",
     "url": "https://www.argentina.gob.ar/normativa/nacional/resoluci%C3%B3n-550-2025-416149/texto",
-    "status": "error",
-    "code": 500,
+    "status": "ok",
+    "code": 200,
     "final_url": "https://www.argentina.gob.ar/normativa/nacional/resoluci%C3%B3n-550-2025-416149/texto",
-    "message": "Internal Server Error"
+    "message": "OK"
   },
   {
     "country": "AR (Argentina)",
@@ -896,10 +896,10 @@
     "id": "elperuano_permisos",
     "title": "MTC — Acreditación de piloto RPAS",
     "url": "https://www.gob.pe/institucion/mtc/informes-publicaciones/344331-requisitos-para-las-operaciones-de-sistemas-de-aeronaves-pilotadas-a-distancia",
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": null,
     "final_url": "https://www.gob.pe/institucion/mtc/informes-publicaciones/344331-requisitos-para-las-operaciones-de-sistemas-de-aeronaves-pilotadas-a-distancia",
-    "message": "OK"
+    "message": "The read operation timed out"
   },
   {
     "country": "PE (Peru)",
@@ -907,10 +907,10 @@
     "id": "tvperu_requisitos",
     "title": "MTC — Registro automático de drones (2025)",
     "url": "https://www.gob.pe/institucion/mtc/noticias/1097751-mtc-simplifica-el-tramite-para-registrar-un-dron-de-manera-automatica",
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": null,
     "final_url": "https://www.gob.pe/institucion/mtc/noticias/1097751-mtc-simplifica-el-tramite-para-registrar-un-dron-de-manera-automatica",
-    "message": "OK"
+    "message": "The read operation timed out"
   },
   {
     "country": "PE (Peru)",
@@ -1094,10 +1094,10 @@
     "id": "dgac_faq",
     "title": "DGAC — Preguntas frecuentes (drones)",
     "url": "https://www.dgac.go.cr/WEB/PreguntasFrecuentes",
-    "status": "redirect",
-    "code": 200,
-    "final_url": "https://www.dgac.go.cr/",
-    "message": "→ https://www.dgac.go.cr/"
+    "status": "error",
+    "code": null,
+    "final_url": "https://www.dgac.go.cr/WEB/PreguntasFrecuentes",
+    "message": "The read operation timed out"
   },
   {
     "country": "CR (Costa Rica)",
@@ -3261,10 +3261,10 @@
     "id": "ust",
     "title": "Náttúruverndarstofnun — Drónar á friðlýstum svæðum",
     "url": "https://www.nattura.is/stofnunin/reglur-um-notkun-drona",
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": 404,
     "final_url": "https://www.nattura.is/stofnunin/reglur-um-notkun-drona",
-    "message": "OK"
+    "message": "Not Found"
   },
   {
     "country": "IS (Island)",
@@ -3734,10 +3734,10 @@
     "id": "romatsa",
     "title": "ROMATSA — Harta spațiului aerian",
     "url": "https://flightplan.romatsa.ro/init/drones",
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": null,
     "final_url": "https://flightplan.romatsa.ro/init/drones",
-    "message": "OK (svag DH-nyckel hos servern — certkontroll på, chiffernivå 1)"
+    "message": "[SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) — omförsöket med chiffernivå 1 föll på TimeoutError: The read operation timed out"
   },
   {
     "country": "RO (Rumänien)",
@@ -3767,10 +3767,10 @@
     "id": "romatsa_notam",
     "title": "ROMATSA — NOTAM",
     "url": "https://flightplan.romatsa.ro/init/notam",
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": 502,
     "final_url": "https://flightplan.romatsa.ro/init/notam",
-    "message": "OK (svag DH-nyckel hos servern — certkontroll på, chiffernivå 1)"
+    "message": "Proxy Error"
   },
   {
     "country": "RO (Rumänien)",
@@ -5656,10 +5656,10 @@
     "id": "LibreWXR (radar)",
     "url": "https://api.librewxr.net/public/weather-maps.json",
     "expect": 200,
-    "status": "error",
-    "code": 502,
+    "status": "ok",
+    "code": 200,
     "final_url": "https://api.librewxr.net/public/weather-maps.json",
-    "message": "Bad Gateway"
+    "message": "OK"
   },
   {
     "country": "API",
