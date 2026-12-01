@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "runner": "hemmadrift (tools/ops_runner.py)",
-  "stamped_at": "2026-11-30T12:23:44.743756+00:00",
-  "started_at": "2026-11-30T11:30:05.592507+00:00",
-  "duration_s": 3219,
-  "slept_s": 3175,
+  "stamped_at": "2026-12-01T06:05:18.030981+00:00",
+  "started_at": "2026-12-01T06:05:06.220816+00:00",
+  "duration_s": 11,
+  "slept_s": 0,
   "mode": "--due --publish --status --notify",
-  "pipelines_ok": [],
-  "pipelines_failed": [
-    "si-nature"
+  "pipelines_ok": [
+    "si-aviation"
   ],
+  "pipelines_failed": [],
   "pipelines_skipped_not_due": [
     "ro-zones",
     "es-zones",
@@ -35,7 +35,7 @@
     "is-zones",
     "lu-zones",
     "pt-zones",
-    "si-aviation",
+    "si-nature",
     "sk-zones",
     "sk-reservations",
     "fr-drones",
