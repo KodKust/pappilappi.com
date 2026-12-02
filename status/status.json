@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-02T05:58:52.794872+00:00",
+  "generated": "2026-12-02T06:19:49.959753+00:00",
   "summary": {
-    "fail": 0,
-    "warn": 20,
-    "ok": 252,
-    "total_checks": 362,
+    "fail": 1,
+    "warn": 18,
+    "ok": 277,
+    "total_checks": 388,
     "countries_total": 55,
-    "countries_ok": 42
+    "countries_ok": 43
   },
   "countries": [
     {
@@ -634,7 +634,7 @@
         {
           "name": "EU-Aerodromes Gist (lu.json)",
           "status": "ok",
-          "detail": "6d sen, 14 fält",
+          "detail": "7d sen, 14 fält",
           "last_modified": "2026-11-25T06:09:51.168263+00:00",
           "url": null,
           "kind": "gist",
@@ -644,7 +644,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 98d sedan — nr 11 i kön (tak 90d)",
+          "detail": "regler verifierade 98d sedan — nr 9 i kön (tak 90d)",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -794,7 +794,7 @@
         {
           "name": "EU-Aerodromes Gist (si.json)",
           "status": "ok",
-          "detail": "6d sen, 46 fält",
+          "detail": "7d sen, 46 fält",
           "last_modified": "2026-11-25T06:09:50.980038+00:00",
           "url": null,
           "kind": "gist",
@@ -814,7 +814,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 98d sedan — nr 17 i kön (tak 90d)",
+          "detail": "regler verifierade 98d sedan — nr 15 i kön (tak 90d)",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -899,7 +899,7 @@
       "iso": "CH",
       "name": "Switzerland",
       "flag": "🇨🇭",
-      "status": "warn",
+      "status": "ok",
       "group": "overlay",
       "has_notam": true,
       "firs": [
@@ -1069,7 +1069,7 @@
         {
           "name": "EU-Aerodromes Gist (ch.json)",
           "status": "ok",
-          "detail": "6d sen, 121 fält",
+          "detail": "7d sen, 121 fält",
           "last_modified": "2026-11-25T06:09:49.334045+00:00",
           "url": null,
           "kind": "gist",
@@ -1078,8 +1078,8 @@
         },
         {
           "name": "Regler (lastVerified)",
-          "status": "warn",
-          "detail": "regler verifierade 98d sedan — dags för audit (nr 2 i kön, tak 90d)",
+          "status": "info",
+          "detail": "regler verifierade 0d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -1173,7 +1173,7 @@
         {
           "name": "EU-Aerodromes Gist (sk.json)",
           "status": "ok",
-          "detail": "6d sen, 118 fält",
+          "detail": "7d sen, 118 fält",
           "last_modified": "2026-11-25T06:09:50.791542+00:00",
           "url": null,
           "kind": "gist",
@@ -1203,7 +1203,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 98d sedan — nr 18 i kön (tak 90d)",
+          "detail": "regler verifierade 98d sedan — nr 16 i kön (tak 90d)",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -1350,7 +1350,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 98d sedan — nr 12 i kön (tak 90d)",
+          "detail": "regler verifierade 98d sedan — nr 10 i kön (tak 90d)",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -1606,7 +1606,7 @@
         {
           "name": "EU-Aerodromes Gist (ie.json)",
           "status": "ok",
-          "detail": "6d sen, 116 fält",
+          "detail": "7d sen, 116 fält",
           "last_modified": "2026-11-25T06:09:49.794999+00:00",
           "url": null,
           "kind": "gist",
@@ -1616,7 +1616,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 98d sedan — nr 9 i kön (tak 90d)",
+          "detail": "regler verifierade 98d sedan — nr 7 i kön (tak 90d)",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -1696,7 +1696,7 @@
         {
           "name": "EU-Aerodromes Gist (pt.json)",
           "status": "ok",
-          "detail": "6d sen, 199 fält",
+          "detail": "7d sen, 199 fält",
           "last_modified": "2026-11-25T06:09:50.018810+00:00",
           "url": null,
           "kind": "gist",
@@ -1706,7 +1706,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 98d sedan — nr 14 i kön (tak 90d)",
+          "detail": "regler verifierade 98d sedan — nr 12 i kön (tak 90d)",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -1839,7 +1839,7 @@
         {
           "name": "EU-Aerodromes Gist (is.json)",
           "status": "ok",
-          "detail": "6d sen, 78 fält",
+          "detail": "7d sen, 78 fält",
           "last_modified": "2026-11-25T06:09:50.214927+00:00",
           "url": null,
           "kind": "gist",
@@ -1859,7 +1859,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 98d sedan — nr 10 i kön (tak 90d)",
+          "detail": "regler verifierade 98d sedan — nr 8 i kön (tak 90d)",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -1927,7 +1927,7 @@
         {
           "name": "Feed: ee-zones",
           "status": "ok",
-          "detail": "hämtad 3h sen, 248 kB",
+          "detail": "hämtad 4h sen, 248 kB",
           "last_modified": "2026-12-02T02:03:06+00:00",
           "url": "https://pappilappi.com/airspace/ee-zones.geojson?cb=20260611a",
           "kind": "feed",
@@ -1938,7 +1938,7 @@
         {
           "name": "EU-Aerodromes Gist (ee.json)",
           "status": "ok",
-          "detail": "6d sen, 46 fält",
+          "detail": "7d sen, 46 fält",
           "last_modified": "2026-11-25T06:09:50.411133+00:00",
           "url": null,
           "kind": "gist",
@@ -1958,7 +1958,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "warn",
-          "detail": "regler verifierade 98d sedan — dags för audit (nr 5 i kön, tak 90d)",
+          "detail": "regler verifierade 98d sedan — dags för audit (nr 3 i kön, tak 90d)",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -2007,7 +2007,7 @@
       "iso": "AT",
       "name": "Austria",
       "flag": "🇦🇹",
-      "status": "warn",
+      "status": "ok",
       "group": "overlay",
       "has_notam": true,
       "firs": [
@@ -2037,7 +2037,7 @@
         {
           "name": "EU-Aerodromes Gist (at.json)",
           "status": "ok",
-          "detail": "6d sen, 188 fält",
+          "detail": "7d sen, 188 fält",
           "last_modified": "2026-11-25T06:09:49.564032+00:00",
           "url": null,
           "kind": "gist",
@@ -2046,8 +2046,8 @@
         },
         {
           "name": "Regler (lastVerified)",
-          "status": "warn",
-          "detail": "regler verifierade 98d sedan — dags för audit (nr 1 i kön, tak 90d)",
+          "status": "info",
+          "detail": "regler verifierade 0d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -2135,7 +2135,7 @@
         {
           "name": "Feed: dk-primary",
           "status": "ok",
-          "detail": "hämtad 6h sen, 2290 kB",
+          "detail": "hämtad 7h sen, 2290 kB",
           "last_modified": "2026-12-01T23:00:03+00:00",
           "url": "https://pappilappi.com/airspace/dk-primary.geojson?cb=20260604b",
           "kind": "feed",
@@ -2146,7 +2146,7 @@
         {
           "name": "Feed: dk-natur",
           "status": "ok",
-          "detail": "hämtad 6h sen, 728 kB",
+          "detail": "hämtad 7h sen, 728 kB",
           "last_modified": "2026-12-01T23:00:03+00:00",
           "url": "https://pappilappi.com/airspace/dk-natur.geojson?cb=20260904a",
           "kind": "feed",
@@ -2157,7 +2157,7 @@
         {
           "name": "Feed: dk-gul",
           "status": "ok",
-          "detail": "hämtad 6h sen, 56 kB",
+          "detail": "hämtad 7h sen, 56 kB",
           "last_modified": "2026-12-01T23:00:03+00:00",
           "url": "https://pappilappi.com/airspace/dk-gul.geojson?cb=20260815a",
           "kind": "feed",
@@ -2201,7 +2201,7 @@
         {
           "name": "EU-Aerodromes Gist (dk.json)",
           "status": "ok",
-          "detail": "6d sen, 136 fält",
+          "detail": "7d sen, 136 fält",
           "last_modified": "2026-11-25T06:09:51.356925+00:00",
           "url": null,
           "kind": "gist",
@@ -2231,7 +2231,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "warn",
-          "detail": "regler verifierade 98d sedan — dags för audit (nr 4 i kön, tak 90d)",
+          "detail": "regler verifierade 98d sedan — dags för audit (nr 2 i kön, tak 90d)",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -2346,7 +2346,7 @@
         {
           "name": "EU-Aerodromes Gist (ro.json)",
           "status": "ok",
-          "detail": "6d sen, 183 fält",
+          "detail": "7d sen, 183 fält",
           "last_modified": "2026-11-25T06:09:50.601822+00:00",
           "url": null,
           "kind": "gist",
@@ -2366,7 +2366,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 98d sedan — nr 15 i kön (tak 90d)",
+          "detail": "regler verifierade 98d sedan — nr 13 i kön (tak 90d)",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -2902,7 +2902,7 @@
         {
           "name": "EU-Aerodromes Gist (de.json)",
           "status": "ok",
-          "detail": "6d sen, 1315 fält",
+          "detail": "7d sen, 1315 fält",
           "last_modified": "2026-11-25T06:09:48.668431+00:00",
           "url": null,
           "kind": "gist",
@@ -2949,7 +2949,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "warn",
-          "detail": "regler verifierade 98d sedan — dags för audit (nr 3 i kön, tak 90d)",
+          "detail": "regler verifierade 98d sedan — dags för audit (nr 1 i kön, tak 90d)",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -2976,8 +2976,8 @@
         },
         {
           "name": "Länk: Droniq – TraX Drohnen-App",
-          "status": "warn",
-          "detail": "HTTP 429 (trolig bot-block — verifiera i browser)",
+          "status": "ok",
+          "detail": "200 OK",
           "last_modified": null,
           "url": "https://droniq.de/drohnenapp-trax",
           "kind": "link",
@@ -2989,7 +2989,7 @@
       "iso": "ES",
       "name": "Spain",
       "flag": "🇪🇸",
-      "status": "ok",
+      "status": "warn",
       "group": "overlay",
       "has_notam": true,
       "firs": [
@@ -3035,7 +3035,7 @@
         {
           "name": "EU-Aerodromes Gist (es.json)",
           "status": "ok",
-          "detail": "6d sen, 552 fält",
+          "detail": "7d sen, 552 fält",
           "last_modified": "2026-11-25T06:09:49.110759+00:00",
           "url": null,
           "kind": "gist",
@@ -3044,8 +3044,8 @@
         },
         {
           "name": "Regler (lastVerified)",
-          "status": "info",
-          "detail": "regler verifierade 98d sedan — nr 6 i kön (tak 90d)",
+          "status": "warn",
+          "detail": "regler verifierade 98d sedan — dags för audit (nr 4 i kön, tak 90d)",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -3132,7 +3132,7 @@
       "iso": "FR",
       "name": "France",
       "flag": "🇫🇷",
-      "status": "warn",
+      "status": "ok",
       "group": "overlay",
       "has_notam": true,
       "firs": [
@@ -3196,7 +3196,7 @@
         {
           "name": "EU-Aerodromes Gist (fr.json)",
           "status": "ok",
-          "detail": "6d sen, 1675 fält",
+          "detail": "7d sen, 1675 fält",
           "last_modified": "2026-11-25T06:09:48.889868+00:00",
           "url": null,
           "kind": "gist",
@@ -3215,7 +3215,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 98d sedan — nr 8 i kön (tak 90d)",
+          "detail": "regler verifierade 98d sedan — nr 6 i kön (tak 90d)",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -3233,8 +3233,8 @@
         },
         {
           "name": "Länk: AlphaTango — S'enregistrer comme exploitant",
-          "status": "warn",
-          "detail": "URLError: [Errno 8] nodename nor servname provided, or not known — obekräftad DNS-miss (8.8.8.8 svarar att alphatango.aviation-civile.gouv.fr finns — systemets resolver hickade (negativ cache?)) (flaky — verifiera i browser)",
+          "status": "ok",
+          "detail": "200 OK",
           "last_modified": null,
           "url": "https://alphatango.aviation-civile.gouv.fr",
           "kind": "link",
@@ -3302,7 +3302,7 @@
       "iso": "FI",
       "name": "Finland",
       "flag": "🇫🇮",
-      "status": "ok",
+      "status": "warn",
       "group": "overlay",
       "has_notam": true,
       "firs": [
@@ -3337,7 +3337,7 @@
         {
           "name": "Feed: fi-primary",
           "status": "ok",
-          "detail": "hämtad 6h sen, 623 kB",
+          "detail": "hämtad 7h sen, 623 kB",
           "last_modified": "2026-12-01T23:16:58+00:00",
           "url": "https://pappilappi.com/airspace/fi-primary.geojson?cb=20260604a",
           "kind": "feed",
@@ -3348,7 +3348,7 @@
         {
           "name": "Feed: fi-natur",
           "status": "ok",
-          "detail": "hämtad 6h sen, 8989 kB",
+          "detail": "hämtad 7h sen, 8989 kB",
           "last_modified": "2026-12-01T23:16:58+00:00",
           "url": "https://pappilappi.com/airspace/fi-natur.geojson?cb=20260802b",
           "kind": "feed",
@@ -3359,7 +3359,7 @@
         {
           "name": "Feed: fi-permanent",
           "status": "ok",
-          "detail": "hämtad 6h sen, 181 kB",
+          "detail": "hämtad 7h sen, 181 kB",
           "last_modified": "2026-12-01T23:16:58+00:00",
           "url": "https://pappilappi.com/airspace/fi-permanent.geojson?cb=20260802a",
           "kind": "feed",
@@ -3370,7 +3370,7 @@
         {
           "name": "Feed: fi-temporary",
           "status": "ok",
-          "detail": "hämtad 6h sen, 307 kB",
+          "detail": "hämtad 7h sen, 307 kB",
           "last_modified": "2026-12-01T23:16:58+00:00",
           "url": "https://pappilappi.com/airspace/fi-temporary.geojson?cb=20260802a",
           "kind": "feed",
@@ -3381,7 +3381,7 @@
         {
           "name": "Feed: fi-advisory",
           "status": "ok",
-          "detail": "hämtad 6h sen, 170 kB",
+          "detail": "hämtad 7h sen, 170 kB",
           "last_modified": "2026-12-01T23:17:02+00:00",
           "url": "https://pappilappi.com/airspace/fi-advisory.geojson?cb=20260907a",
           "kind": "feed",
@@ -3401,8 +3401,8 @@
         },
         {
           "name": "Regler (lastVerified)",
-          "status": "info",
-          "detail": "regler verifierade 98d sedan — nr 7 i kön (tak 90d)",
+          "status": "warn",
+          "detail": "regler verifierade 98d sedan — dags för audit (nr 5 i kön, tak 90d)",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -3429,8 +3429,8 @@
         },
         {
           "name": "Länk: Fintraffic Sky – Ilmatilakartta",
-          "status": "ok",
-          "detail": "200 OK",
+          "status": "info",
+          "detail": "HTTP 403 från CI (datacenter-IP blockeras ofta) — klicka för manuell koll",
           "last_modified": null,
           "url": "https://sky.fintraffic.fi/",
           "kind": "link",
@@ -3692,7 +3692,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 98d sedan — nr 16 i kön (tak 90d)",
+          "detail": "regler verifierade 98d sedan — nr 14 i kön (tak 90d)",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -3910,7 +3910,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 98d sedan — nr 13 i kön (tak 90d)",
+          "detail": "regler verifierade 98d sedan — nr 11 i kön (tak 90d)",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -4149,7 +4149,7 @@
         {
           "name": "Feed: nps",
           "status": "ok",
-          "detail": "data oförändrad sedan 10h sen, 2020 kB",
+          "detail": "data oförändrad sedan 11h sen, 2020 kB",
           "last_modified": "2026-12-01T19:00:22+00:00",
           "url": "https://pappilappi.com/airspace/us-nps.geojson",
           "kind": "feed",
@@ -4321,7 +4321,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 98d sedan — nr 19 i kön (tak 90d)",
+          "detail": "regler verifierade 98d sedan — nr 17 i kön (tak 90d)",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -4465,7 +4465,7 @@
         {
           "name": "NOTAMs Gist (FIR-based)",
           "status": "ok",
-          "detail": "< 1 min sen, 4817 NOTAMs, max cirkel 60 NM, 53 GNSS-områden i egen kanal",
+          "detail": "21 min sen, 4817 NOTAMs, max cirkel 60 NM, 53 GNSS-områden i egen kanal",
           "last_modified": "2026-12-02T05:56:54.697548+00:00",
           "url": null,
           "kind": "gist",
@@ -4530,8 +4530,8 @@
         {
           "name": "cell-endpoint es/NL",
           "status": "ok",
-          "detail": "1h sen, 6 kB",
-          "last_modified": "2026-12-02T04:34:52+00:00",
+          "detail": "< 1 min sen, 6 kB",
+          "last_modified": "2026-12-02T06:17:45+00:00",
           "url": null,
           "kind": "other"
         },
@@ -4561,7 +4561,7 @@
         {
           "name": "Audit-kön (regler)",
           "status": "info",
-          "detail": "överlägg: 5 i kön, 14 väntar (tak 90d) · övriga: 4 i kön (inga fler) (tak 180d)",
+          "detail": "överlägg: 5 i kön, 12 väntar (tak 90d) · övriga: 4 i kön (inga fler) (tak 180d)",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -4581,7 +4581,7 @@
         {
           "name": "Veckoräkningen (feed_counts)",
           "status": "info",
-          "detail": "82 flöden · senaste veckopunkten 2026-11-30 (2026-W49), 2 d sedan",
+          "detail": "82 flöden · senaste veckopunkten 2026-12-02 (2026-W49), 0 d sedan",
           "last_modified": null,
           "url": null,
           "kind": "other",
@@ -4621,8 +4621,8 @@
         {
           "name": "Hemmadriftens puls",
           "status": "ok",
-          "detail": "senaste körning 9h sen (2 pipelines körda)",
-          "last_modified": "2026-12-01T20:04:18.146147+00:00",
+          "detail": "senaste körning 21 min sen (2 pipelines körda)",
+          "last_modified": "2026-12-02T05:56:59.474609+00:00",
           "url": "https://pappilappi.com/status/hemmadrift_heartbeat.json",
           "kind": "other",
           "titel": "Hemmadriftens puls",
@@ -4631,8 +4631,8 @@
         {
           "name": "Förvaltningsrutinens puls",
           "status": "ok",
-          "detail": "senaste avslutade körning 23h sen, 38 beslut väntar på Kristoffer",
-          "last_modified": "2026-12-01T06:45:00+00:00",
+          "detail": "senaste avslutade körning 28 min sen, 38 beslut väntar på Kristoffer",
+          "last_modified": "2026-12-02T05:50:00+00:00",
           "url": "https://pappilappi.com/status/hemmadrift_heartbeat.json",
           "kind": "other",
           "titel": "Förvaltningsrutinens puls",
@@ -4641,8 +4641,8 @@
         {
           "name": "Sajtens publicering",
           "status": "ok",
-          "detail": "allt i repot är publicerat — senaste publiceringen blev klar för 2 h 15 min sedan · 60 senaste publiceringarna (2,6 d): ingen föll · självläkningen påslagen",
-          "last_modified": "2026-12-02T03:41:53+00:00",
+          "detail": "publicering på väg ut — det senaste i repot är 1 min gammalt, sajten visar läget från för 18 min sedan · 60 senaste publiceringarna (2,6 d): ingen föll · självläkningen påslagen",
+          "last_modified": "2026-12-02T06:00:10+00:00",
           "url": "https://github.com/KodKust/pappilappi.com/actions",
           "kind": "other",
           "titel": "Sajtens publicering",
@@ -4660,8 +4660,8 @@
         },
         {
           "name": "QA-regressionsvakten",
-          "status": "info",
-          "detail": "fixade zonkontrollfynd (DK-höjder, DK-säsonger, DK-tidsfönster, EE open category, ES-parknamn, NO-forsvar + dubbletter, IS-myndigheter, FI-höjder) håller; ej kollat här: dk-primary, no",
+          "status": "ok",
+          "detail": "fixade zonkontrollfynd (DK-höjder, DK-säsonger, DK-tidsfönster, EE open category, ES-parknamn, NO-forsvar + dubbletter, IS-myndigheter, FI-höjder) håller",
           "last_modified": null,
           "url": null,
           "kind": "upstream",
@@ -4881,7 +4881,7 @@
         {
           "name": "Bundlar (ålder)",
           "status": "info",
-          "detail": "äldsta 180 d (fr-parcs), 3 utan _meta-datum (de-natur, ienw-ed269, si-aviation) · 40 bundlar totalt",
+          "detail": "äldsta 180 d (fr-parcs), 3 utan _meta-datum (de-natur, ienw-ed269, si-aviation) · 3 helt utan datum (de-natur, ienw-ed269, si-aviation) · 40 bundlar totalt",
           "last_modified": null,
           "url": null,
           "kind": "other",
@@ -4896,7 +4896,7 @@
         {
           "name": "basemap:standard",
           "status": "ok",
-          "detail": "200 OK z10, 15544B image/png",
+          "detail": "200 OK z10, 15541B image/png",
           "last_modified": null,
           "url": null,
           "kind": "upstream",
@@ -4948,6 +4948,218 @@
   ],
   "github_actions_24h": [
     {
+      "name": "ASC version watch",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Data health (all sources)",
+      "status": "ok",
+      "detail": "2/2 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Fetch & publish AIP Supplements",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Fetch & publish CH airspace (BAZL/BAFU/VBS via geo.admin.ch)",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Fetch & publish US NPS park boundaries",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Fetch & publish US TFRs (FAA WFS)",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Fetch & publish aerodromes data",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Fetch DE airspace (dipul-spegel + BfN-natur)",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Fetch IAA ED-269 (IE airspace)",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Fetch IenW ED-269 (NL airspace)",
+      "status": "fail",
+      "detail": "5 körningar i rad har failat — ihållande, inte en blipp",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Flutter CI",
+      "status": "ok",
+      "detail": "12/12 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Legal source audit",
+      "status": "ok",
+      "detail": "11/11 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Publish countries.json to Gist",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Tools-tester",
+      "status": "warn",
+      "detail": "1/19 FAIL",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "feed-renderbarhet",
+      "status": "ok",
+      "detail": "4/4 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "fetch-dk-airspace",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "fetch-dronekoll-analytics",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "fetch-ee-zones",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "fetch-fi-airspace",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "fetch-sk-reservations",
+      "status": "ok",
+      "detail": "2/2 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "web-optimize-airspace",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "GitHub Actions (24h): täckning",
+      "status": "info",
+      "detail": "65 körningar över 21 workflows bedömda — hela dygnet täckt",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Cron-pulsen",
+      "status": "ok",
+      "detail": "52 schemalagda workflows — alla tickar enligt schema",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Puls: fetch-si-zones.yml",
+      "status": "info",
+      "detail": "avstängd enligt beslut — utfasad 2026-08-05 — CAA-licensen underkändes 2026-07-23, ersatt av si-aviation/si-nature/si-built",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Kastade schemakörningar (7 d)",
+      "status": "ok",
+      "detail": "0 av 188 schemalagda körningar avbrutna utan senare lyckad körning",
+      "last_modified": null,
+      "url": null,
+      "kind": "other",
+      "titel": "Kastade schemakörningar",
+      "explain": "Robotarna i molnet står i en gemensam kö för att inte skriva över varandra. Kön har bara EN väntplats: kommer morgonens körningar sent knuffas de väntande ut och avbryts — och en avbruten körning gör ingenting alls, larmar inte heller. Måndagen den 31 augusti 2026 försvann åtta schemalagda hämtningar så, utan att någon rad på den här sidan såg det. Raden räknar avbrutna schemalagda körningar de senaste sju dygnen som inte redan körts om med lyckat resultat. Sedan 2 september 2026 kör en daglig robot (13:07 UTC) om dem automatiskt; gul här betyder att en hämtning uteblev och att omkörningen ännu inte lyckats."
+    },
+    {
+      "name": "Actions-minuter",
+      "status": "ok",
+      "detail": "≈251 min hittills (75 körningar, 1 dygn in). Störst: Flutter CI 92, Tools-tester 86. För tidigt i månaden för en prognos. Golv: rundat per körning, GitHub debiterar per jobb",
+      "last_modified": null,
+      "url": null,
+      "kind": "other",
+      "titel": "Actions-minuter (molnrobotarnas budget)",
+      "explain": "Robotarna som hämtar luftrumsdata kör på GitHubs servrar, och kontot har ett tak för hur många minuter de får kosta per månad. Tar minuterna slut stannar ALLT: hämtningarna, den här besiktningen, och därmed den här sidan — utan felmeddelande. Det ser likadant ut som en lugn dag. Raden räknar förbrukningen hittills i månaden och räknar upp den till en prognos för hela månaden. Gul betyder att takten pekar mot att taket spräcks, inte att det redan har hänt. Siffran är en lägsta uppskattning — den exakta finns hos GitHub."
+    },
+    {
       "name": "Shapely-vakten",
       "status": "ok",
       "detail": "26 workflows kör shapely-beroende kod — alla installerar shapely",
@@ -4985,8 +5197,8 @@
     },
     {
       "name": "dipuls regeltexter (DE)",
-      "status": "warn",
-      "detail": "dipuls regeltexter ÄNDRADE — lager→lagrum ÄNDRAT: +['controlZonesDas = NfL 2026-1-4091'] — NfL 2026-1-4091 citeras inte av appen, som citerar NfL 2026-1-3960 i DE_CTR; NfL 2026-1-3981 i DE_CTR: pröva om det nya numret ersätter något",
+      "status": "ok",
+      "detail": "24 regeltexter oförändrade mot baselinen",
       "last_modified": null,
       "url": "https://dipul.de/homepage/de/informationen/geografische-gebiete/rechtsgrundlagen/",
       "kind": "rules",
@@ -5032,5 +5244,42 @@
     "nyckel": "e3b0c44298fc1c14",
     "titel": "📖 AIP-vakten: 0 larm",
     "larm": []
+  },
+  "schema_drift": [
+    {
+      "detected": "2026-08-02T07:50:15.563031+00:00",
+      "iso": "EE",
+      "label": "ee-zones",
+      "url": "https://pappilappi.com/airspace/ee-zones.geojson",
+      "changes": [
+        "nya fält: uom"
+      ],
+      "diagnosis": "Ett nytt fält \"uom\" har tillkommit i property-nycklarna (med värdet \"M\" i exempelfeaturen), medan alla tidigare fält är oförändrade och geometrin fortsatt är Polygon. Sannolik orsak är en uppströms formatändring där leverantören lagt till en explicit måttenhet (unit of measure) för höjdgränserna lowerLimit och upperLimit. Eftersom befintliga fält behålls och antalet features ökat från 217 till 230 bör parsern fortsätta fungera och inga zoner försvinna; den enda risken är att appen tolkar lowerLimit/upperLimit som en fast enhet och därför missar den nya \"uom\"-informationen om enheten framöver skulle variera."
+    },
+    {
+      "detected": "2026-08-02T07:50:15.563031+00:00",
+      "iso": "IS",
+      "label": "is-zones",
+      "url": "https://pappilappi.com/airspace/is-zones.geojson",
+      "changes": [
+        "geometrityper: MultiPolygon → MultiPolygon, Polygon"
+      ],
+      "diagnosis": "Den enda strukturella förändringen är att geometrityperna utökats från enbart MultiPolygon till både MultiPolygon och Polygon, medan antalet features (271) och samtliga egenskapsnycklar (_zoneType, authority, dataSource, identifier, message, name) är oförändrade. Mest troligt har uppströmskällan börjat koda enklare zoner som Polygon istället för att paketera dem som MultiPolygon, vilket är en geometrikodningsändring snarare än fältbyte eller trunkering. Egenskapsattributen bör fortsätta lösas ut som vanligt, men om appens parser bara hanterar MultiPolygon riskerar de nya Polygon-features att inte ritas ut och därmed försvinna från kartan."
+    },
+    {
+      "detected": "2026-08-02T07:50:15.563031+00:00",
+      "iso": "CH",
+      "label": "luftfahrthindernis",
+      "url": "https://pappilappi.com/airspace/ch-luftfahrthindernis.geojson",
+      "changes": [
+        "geometrityper: LineString, Point → LineString"
+      ],
+      "diagnosis": "Den strukturella förändringen är att geometrityperna gått från LineString och Point till enbart LineString, medan antalet features ökat något (14336 → 14367). Egenskapsnycklarna är oförändrade, men i exempelfeaturen saknas nu ett värde för fältet \"airport\" som tidigare fanns (str:LSZQ). Den mest sannolika orsaken är en uppströms formatändring där punktbaserade hinder antingen tagits bort eller kodats om till LineString-geometri, eventuellt i samband med en datauppdatering (effectiveDate har flyttats från 2011 till 2024). Effekten för parsern är att alla hinder som tidigare var Point-geometrier riskerar att inte längre ritas ut som förväntat om koden särbehandlar punkter, och attributet \"airport\" kan sluta resolvera för vissa features, vilket kan göra att enskilda hinderzoner försvinner eller visas felaktigt på kartan."
+    }
+  ],
+  "incident": {
+    "summary": "Det enda felet idag är ett ihållande fel i GitHub Actions-jobbet som hämtar IenW ED-269 (NL luftrum), där fem körningar i rad har failat. Eftersom det bara rör en enda källa (den nederländska ED-269-feeden) och övriga 387 checkar är gröna eller enbart varningar, finns det inget som pekar på en gemensam orsak som en nere värd eller ett brett CI-avbrott. Mönstret med fem raka misslyckanden tyder snarare på ett beständigt problem specifikt för denna feed, exempelvis en ändrad eller nere upstream-endpoint hos IenW, ett utgånget certifikat eller en ändrad datastruktur. Som första åtgärd föreslår jag att du öppnar loggen från den senaste failade körningen och verifierar att käll-URL:en för IenW ED-269 svarar (t.ex. med en manuell HTTP-förfrågan) för att avgöra om det är ett upstream-avbrott eller ett format-/parsningsfel.",
+    "model": "claude-opus-4-8",
+    "generated": "2026-12-02T06:19:49.960280+00:00"
   }
 }
