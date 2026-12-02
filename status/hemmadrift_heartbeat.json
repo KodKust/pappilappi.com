@@ -1,16 +1,17 @@
 {
   "schema": 1,
   "runner": "hemmadrift (tools/ops_runner.py)",
-  "stamped_at": "2026-12-02T05:56:59.474609+00:00",
-  "started_at": "2026-12-02T05:56:04.778050+00:00",
-  "duration_s": 54,
+  "stamped_at": "2026-12-02T11:30:15.332601+00:00",
+  "started_at": "2026-12-02T11:30:01.207571+00:00",
+  "duration_s": 14,
   "slept_s": 0,
   "mode": "--due --publish --status --notify",
   "pipelines_ok": [
-    "notams-gist",
-    "si-aviation"
+    "aip-sup-gist"
   ],
-  "pipelines_failed": [],
+  "pipelines_failed": [
+    "si-nature"
+  ],
   "pipelines_skipped_not_due": [
     "ro-zones",
     "es-zones",
@@ -25,7 +26,7 @@
     "fi-airspace",
     "de-temporaere",
     "us-tfr",
-    "aip-sup-gist",
+    "notams-gist",
     "nl-lvnl-snapshot",
     "nl-lvnl-zones",
     "us-noaa-sanctuaries",
@@ -35,7 +36,7 @@
     "is-zones",
     "lu-zones",
     "pt-zones",
-    "si-nature",
+    "si-aviation",
     "sk-zones",
     "sk-reservations",
     "fr-drones",
