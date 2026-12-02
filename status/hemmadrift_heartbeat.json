@@ -1,16 +1,17 @@
 {
   "schema": 1,
   "runner": "hemmadrift (tools/ops_runner.py)",
-  "stamped_at": "2026-12-02T16:29:28.814046+00:00",
-  "started_at": "2026-12-02T16:29:21.206131+00:00",
-  "duration_s": 7,
+  "stamped_at": "2026-12-02T19:31:33.639901+00:00",
+  "started_at": "2026-12-02T19:30:02.630388+00:00",
+  "duration_s": 91,
   "slept_s": 0,
   "mode": "--due --publish --status --notify",
-  "pipelines_ok": [],
+  "pipelines_ok": [
+    "es-zones"
+  ],
   "pipelines_failed": [],
   "pipelines_skipped_not_due": [
     "ro-zones",
-    "es-zones",
     "es-parques",
     "fr-parcs",
     "se-natur",
@@ -64,7 +65,7 @@
     "de-full"
   ],
   "pipelines_skipped_wip": [],
-  "nothing_due": true,
+  "nothing_due": false,
   "forvaltning": {
     "source": "/Users/kristoffernordgren/.claude/scheduled-tasks/daglig-forvaltning/STATE.json",
     "last_run_at": "2026-12-02T05:50:00Z",
@@ -72,13 +73,13 @@
     "waiting": 38
   },
   "kod": {
-    "sha": "1b84ff46974dd6e6b7cb636779bb590dbcfbe89a",
-    "datum": "2026-12-02T08:35:59+01:00",
+    "sha": "2b368a7656bddc57622280b194ea669747a2abe9",
+    "datum": "2026-12-02T17:19:07Z",
     "uppdaterad": true,
     "orsak": null,
-    "main_sha": "1b84ff46974dd6e6b7cb636779bb590dbcfbe89a",
+    "main_sha": "2b368a7656bddc57622280b194ea669747a2abe9",
     "forsokt_sha": null,
-    "kontrollerad": "2026-12-02T16:29:20+00:00",
+    "kontrollerad": "2026-12-02T19:30:01+00:00",
     "varningar": [],
     "sparrad": null,
     "start_blob": "5e991f2713f0be9dead62fb012c46c7b82ae05ee",
