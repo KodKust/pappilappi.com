@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "runner": "hemmadrift (tools/ops_runner.py)",
-  "stamped_at": "2026-12-01T20:04:18.146147+00:00",
-  "started_at": "2026-12-01T19:32:32.429134+00:00",
-  "duration_s": 1905,
-  "slept_s": 1843,
+  "stamped_at": "2026-12-02T05:56:59.474609+00:00",
+  "started_at": "2026-12-02T05:56:04.778050+00:00",
+  "duration_s": 54,
+  "slept_s": 0,
   "mode": "--due --publish --status --notify",
   "pipelines_ok": [
-    "nl-lvnl-snapshot",
-    "sk-reservations"
+    "notams-gist",
+    "si-aviation"
   ],
   "pipelines_failed": [],
   "pipelines_skipped_not_due": [
@@ -25,8 +25,8 @@
     "fi-airspace",
     "de-temporaere",
     "us-tfr",
-    "notams-gist",
     "aip-sup-gist",
+    "nl-lvnl-snapshot",
     "nl-lvnl-zones",
     "us-noaa-sanctuaries",
     "se-zones",
@@ -35,9 +35,9 @@
     "is-zones",
     "lu-zones",
     "pt-zones",
-    "si-aviation",
     "si-nature",
     "sk-zones",
+    "sk-reservations",
     "fr-drones",
     "fi-reservations",
     "fi-enr53",
@@ -67,7 +67,7 @@
   "nothing_due": false,
   "forvaltning": {
     "source": "/Users/kristoffernordgren/.claude/scheduled-tasks/daglig-forvaltning/STATE.json",
-    "last_run_at": "2026-12-01T06:45:00Z",
+    "last_run_at": "2026-12-02T05:50:00Z",
     "error": null,
     "waiting": 38
   }
