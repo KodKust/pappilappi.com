@@ -1,17 +1,20 @@
 {
   "schema": 1,
   "runner": "hemmadrift (tools/ops_runner.py)",
-  "stamped_at": "2026-12-02T19:31:33.639901+00:00",
-  "started_at": "2026-12-02T19:30:02.630388+00:00",
-  "duration_s": 91,
+  "stamped_at": "2026-12-03T09:36:57.263362+00:00",
+  "started_at": "2026-12-03T09:36:35.333160+00:00",
+  "duration_s": 21,
   "slept_s": 0,
   "mode": "--due --publish --status --notify",
   "pipelines_ok": [
-    "es-zones"
+    "si-aviation"
   ],
-  "pipelines_failed": [],
+  "pipelines_failed": [
+    "si-nature"
+  ],
   "pipelines_skipped_not_due": [
     "ro-zones",
+    "es-zones",
     "es-parques",
     "fr-parcs",
     "se-natur",
@@ -35,8 +38,6 @@
     "is-zones",
     "lu-zones",
     "pt-zones",
-    "si-aviation",
-    "si-nature",
     "sk-zones",
     "sk-reservations",
     "fr-drones",
@@ -73,13 +74,13 @@
     "waiting": 38
   },
   "kod": {
-    "sha": "2b368a7656bddc57622280b194ea669747a2abe9",
-    "datum": "2026-12-02T17:19:07Z",
+    "sha": "a9ce6f33b01d25cc35bf69d7705c0ad849d65350",
+    "datum": "2026-12-03T07:56:21Z",
     "uppdaterad": true,
     "orsak": null,
-    "main_sha": "2b368a7656bddc57622280b194ea669747a2abe9",
+    "main_sha": "a9ce6f33b01d25cc35bf69d7705c0ad849d65350",
     "forsokt_sha": null,
-    "kontrollerad": "2026-12-02T19:30:01+00:00",
+    "kontrollerad": "2026-12-03T09:36:32+00:00",
     "varningar": [],
     "sparrad": null,
     "start_blob": "5e991f2713f0be9dead62fb012c46c7b82ae05ee",
