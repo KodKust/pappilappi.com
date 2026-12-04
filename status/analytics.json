@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-03T08:07:00+00:00",
+  "generated": "2026-12-04T15:16:45+00:00",
   "site": "dronekoll",
   "windows": {
     "7d": {
-      "start": "2026-11-26",
-      "end": "2026-12-03",
-      "visitors": 122,
-      "events_total": 7,
+      "start": "2026-11-27",
+      "end": "2026-12-04",
+      "visitors": 119,
+      "events_total": 8,
       "clicks": {
         "ios": 0,
         "android": 0
@@ -15,35 +15,35 @@
         {
           "code": "US",
           "name": "United States",
-          "count": 16,
+          "count": 17,
           "ios": 0,
           "android": 0
         },
         {
           "code": "PL",
           "name": "Poland",
-          "count": 12,
+          "count": 15,
           "ios": 0,
           "android": 0
         },
         {
           "code": "DE",
           "name": "Germany",
-          "count": 11,
+          "count": 10,
           "ios": 0,
           "android": 0
         },
         {
-          "code": "FR",
-          "name": "France",
-          "count": 9,
+          "code": "IT",
+          "name": "Italy",
+          "count": 10,
           "ios": 0,
           "android": 0
         },
         {
-          "code": "PT",
-          "name": "Portugal",
-          "count": 9,
+          "code": "NL",
+          "name": "Netherlands",
+          "count": 10,
           "ios": 0,
           "android": 0
         }
@@ -51,7 +51,7 @@
       "sources": [
         {
           "name": "www.bing.com",
-          "count": 35,
+          "count": 37,
           "kind": "link"
         },
         {
@@ -61,12 +61,12 @@
         },
         {
           "name": "duckduckgo.com",
-          "count": 14,
+          "count": 12,
           "kind": "link"
         },
         {
           "name": "chatgpt.com",
-          "count": 7,
+          "count": 9,
           "kind": "campaign"
         },
         {
@@ -76,46 +76,6 @@
         }
       ],
       "daily": [
-        {
-          "day": "2026-11-26",
-          "visitors": 17,
-          "ios": 0,
-          "android": 0,
-          "countries": [
-            {
-              "code": "FI",
-              "name": "Finland",
-              "count": 5
-            },
-            {
-              "code": "US",
-              "name": "United States",
-              "count": 3
-            },
-            {
-              "code": "DE",
-              "name": "Germany",
-              "count": 2
-            }
-          ],
-          "sources": [
-            {
-              "name": "duckduckgo.com",
-              "count": 4,
-              "kind": "link"
-            },
-            {
-              "name": "www.bing.com",
-              "count": 3,
-              "kind": "link"
-            },
-            {
-              "name": "(direkt)",
-              "count": 2,
-              "kind": "other"
-            }
-          ]
-        },
         {
           "day": "2026-11-27",
           "visitors": 14,
@@ -358,46 +318,59 @@
         },
         {
           "day": "2026-12-03",
-          "visitors": 1,
+          "visitors": 15,
           "ios": 0,
           "android": 0,
           "countries": [
             {
               "code": "IT",
               "name": "Italy",
-              "count": 2
+              "count": 5
+            },
+            {
+              "code": "PL",
+              "name": "Poland",
+              "count": 3
             },
             {
               "code": "LT",
               "name": "Republic of Lithuania",
               "count": 2
-            },
-            {
-              "code": "US",
-              "name": "United States",
-              "count": 1
             }
           ],
           "sources": [
+            {
+              "name": "www.bing.com",
+              "count": 5,
+              "kind": "link"
+            },
             {
               "name": "(direkt)",
               "count": 3,
               "kind": "other"
             },
             {
-              "name": "chatgpt.com",
+              "name": "Yahoo",
               "count": 2,
-              "kind": "campaign"
+              "kind": "search"
             }
           ]
+        },
+        {
+          "day": "2026-12-04",
+          "visitors": 0,
+          "ios": 0,
+          "android": 0,
+          "countries": [],
+          "sources": []
         }
       ]
     },
     "30d": {
-      "start": "2026-11-03",
-      "end": "2026-12-03",
-      "visitors": 629,
-      "events_total": 35,
+      "start": "2026-11-04",
+      "end": "2026-12-04",
+      "visitors": 618,
+      "events_total": 34,
       "clicks": {
         "ios": 0,
         "android": 0
@@ -406,14 +379,14 @@
         {
           "code": "DE",
           "name": "Germany",
-          "count": 86,
+          "count": 84,
           "ios": 0,
           "android": 0
         },
         {
           "code": "US",
           "name": "United States",
-          "count": 85,
+          "count": 84,
           "ios": 0,
           "android": 0
         },
@@ -425,15 +398,15 @@
           "android": 0
         },
         {
-          "code": "FI",
-          "name": "Finland",
-          "count": 36,
+          "code": "IT",
+          "name": "Italy",
+          "count": 39,
           "ios": 0,
           "android": 0
         },
         {
-          "code": "IT",
-          "name": "Italy",
+          "code": "FI",
+          "name": "Finland",
           "count": 36,
           "ios": 0,
           "android": 0
@@ -442,7 +415,7 @@
       "sources": [
         {
           "name": "www.bing.com",
-          "count": 197,
+          "count": 195,
           "kind": "link"
         },
         {
@@ -452,61 +425,21 @@
         },
         {
           "name": "duckduckgo.com",
-          "count": 81,
+          "count": 82,
           "kind": "link"
         },
         {
           "name": "Google",
-          "count": 38,
+          "count": 37,
           "kind": "search"
         },
         {
           "name": "chatgpt.com",
-          "count": 26,
+          "count": 27,
           "kind": "campaign"
         }
       ],
       "daily": [
-        {
-          "day": "2026-11-03",
-          "visitors": 25,
-          "ios": 0,
-          "android": 0,
-          "countries": [
-            {
-              "code": "MX",
-              "name": "Mexico",
-              "count": 6
-            },
-            {
-              "code": "US",
-              "name": "United States",
-              "count": 5
-            },
-            {
-              "code": "DE",
-              "name": "Germany",
-              "count": 3
-            }
-          ],
-          "sources": [
-            {
-              "name": "www.bing.com",
-              "count": 7,
-              "kind": "link"
-            },
-            {
-              "name": "Yahoo",
-              "count": 4,
-              "kind": "search"
-            },
-            {
-              "name": "(direkt)",
-              "count": 2,
-              "kind": "other"
-            }
-          ]
-        },
         {
           "day": "2026-11-04",
           "visitors": 34,
@@ -1669,38 +1602,51 @@
         },
         {
           "day": "2026-12-03",
-          "visitors": 1,
+          "visitors": 15,
           "ios": 0,
           "android": 0,
           "countries": [
             {
               "code": "IT",
               "name": "Italy",
-              "count": 2
+              "count": 5
+            },
+            {
+              "code": "PL",
+              "name": "Poland",
+              "count": 3
             },
             {
               "code": "LT",
               "name": "Republic of Lithuania",
               "count": 2
-            },
-            {
-              "code": "US",
-              "name": "United States",
-              "count": 1
             }
           ],
           "sources": [
+            {
+              "name": "www.bing.com",
+              "count": 5,
+              "kind": "link"
+            },
             {
               "name": "(direkt)",
               "count": 3,
               "kind": "other"
             },
             {
-              "name": "chatgpt.com",
+              "name": "Yahoo",
               "count": 2,
-              "kind": "campaign"
+              "kind": "search"
             }
           ]
+        },
+        {
+          "day": "2026-12-04",
+          "visitors": 0,
+          "ios": 0,
+          "android": 0,
+          "countries": [],
+          "sources": []
         }
       ]
     }
