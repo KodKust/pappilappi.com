@@ -1,14 +1,12 @@
 {
   "schema": 1,
   "runner": "hemmadrift (tools/ops_runner.py)",
-  "stamped_at": "2026-12-04T15:32:47.189661+00:00",
-  "started_at": "2026-12-04T15:32:10.682767+00:00",
-  "duration_s": 36,
-  "slept_s": 14,
+  "stamped_at": "2026-12-04T19:33:17.170688+00:00",
+  "started_at": "2026-12-04T19:30:33.698716+00:00",
+  "duration_s": 163,
+  "slept_s": 154,
   "mode": "--due --publish --status --notify",
-  "pipelines_ok": [
-    "us-aerodromes-gist"
-  ],
+  "pipelines_ok": [],
   "pipelines_failed": [],
   "pipelines_skipped_not_due": [
     "ro-zones",
@@ -62,10 +60,11 @@
     "eu-aerodromes-gist",
     "fi-aerodromes-gist",
     "nl-aerodromes-gist",
+    "us-aerodromes-gist",
     "de-full"
   ],
   "pipelines_skipped_wip": [],
-  "nothing_due": false,
+  "nothing_due": true,
   "forvaltning": {
     "source": "/Users/kristoffernordgren/.claude/scheduled-tasks/daglig-forvaltning/STATE.json",
     "last_run_at": "2026-12-04T06:50:00Z",
@@ -79,7 +78,7 @@
     "orsak": null,
     "main_sha": "bcc6e0280bfd96071b5e76361cf0c3c40d4a1ee6",
     "forsokt_sha": null,
-    "kontrollerad": "2026-12-04T15:30:01+00:00",
+    "kontrollerad": "2026-12-04T19:30:32+00:00",
     "varningar": [],
     "sparrad": null,
     "start_blob": "5e991f2713f0be9dead62fb012c46c7b82ae05ee",
