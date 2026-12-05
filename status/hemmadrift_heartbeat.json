@@ -1,14 +1,13 @@
 {
   "schema": 1,
   "runner": "hemmadrift (tools/ops_runner.py)",
-  "stamped_at": "2026-12-05T11:57:27.666598+00:00",
-  "started_at": "2026-12-05T11:43:29.576747+00:00",
-  "duration_s": 838,
-  "slept_s": 823,
+  "stamped_at": "2026-12-05T15:33:50.643537+00:00",
+  "started_at": "2026-12-05T15:33:36.059379+00:00",
+  "duration_s": 14,
+  "slept_s": 0,
   "mode": "--due --publish --status --notify",
   "pipelines_ok": [
-    "se-heliports-aip",
-    "se-exes-ctr"
+    "sk-reservations"
   ],
   "pipelines_failed": [],
   "pipelines_skipped_not_due": [
@@ -17,6 +16,8 @@
     "es-parques",
     "fr-parcs",
     "se-natur",
+    "se-heliports-aip",
+    "se-exes-ctr",
     "ch-schiessen",
     "dk-airspace",
     "dk-gul",
@@ -38,7 +39,6 @@
     "si-aviation",
     "si-nature",
     "sk-zones",
-    "sk-reservations",
     "fr-drones",
     "fi-reservations",
     "fi-enr53",
@@ -79,7 +79,7 @@
     "orsak": null,
     "main_sha": "0959a6eb2f0c42ebd004f9c1bd6018a0109337d9",
     "forsokt_sha": null,
-    "kontrollerad": "2026-12-05T11:43:28+00:00",
+    "kontrollerad": "2026-12-05T15:33:34+00:00",
     "varningar": [],
     "sparrad": null,
     "start_blob": "5e991f2713f0be9dead62fb012c46c7b82ae05ee",
