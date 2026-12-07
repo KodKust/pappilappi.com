@@ -5,10 +5,10 @@
     "id": "anac_drones",
     "title": "ANAC — Drones (regras e registro)",
     "url": "https://www.gov.br/anac/pt-br/assuntos/regulados/aviacao-geral/drones",
-    "status": "error",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "final_url": "https://www.gov.br/anac/pt-br/assuntos/regulados/aviacao-geral/drones",
-    "message": "[Errno 104] Connection reset by peer"
+    "message": "OK"
   },
   {
     "country": "BR (Brasilien)",
@@ -16,10 +16,10 @@
     "id": "anac_sisant",
     "title": "SISANT — Registro de drone (ANAC)",
     "url": "https://www.gov.br/anac/pt-br/assuntos/regulados/aviacao-geral/drones/novo-sisant",
-    "status": "error",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "final_url": "https://www.gov.br/anac/pt-br/assuntos/regulados/aviacao-geral/drones/novo-sisant",
-    "message": "[Errno 104] Connection reset by peer"
+    "message": "OK"
   },
   {
     "country": "BR (Brasilien)",
@@ -38,10 +38,10 @@
     "id": "anatel_homolog",
     "title": "ANATEL — Homologação de equipamento",
     "url": "https://www.gov.br/anatel/pt-br/regulado/certificacao-de-produtos",
-    "status": "error",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "final_url": "https://www.gov.br/anatel/pt-br/regulado/certificacao-de-produtos",
-    "message": "[Errno 104] Connection reset by peer"
+    "message": "OK"
   },
   {
     "country": "BR (Brasilien)",
@@ -60,10 +60,10 @@
     "id": "anac_faq",
     "title": "ANAC — Perguntas frequentes sobre o SISANT (cadastro de drones)",
     "url": "https://www.gov.br/anac/pt-br/assuntos/regulados/aviacao-geral/drones/orientacoes-aos-usuarios-do-sisant",
-    "status": "error",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "final_url": "https://www.gov.br/anac/pt-br/assuntos/regulados/aviacao-geral/drones/orientacoes-aos-usuarios-do-sisant",
-    "message": "[Errno 104] Connection reset by peer"
+    "message": "OK"
   },
   {
     "country": "BR (Brasilien)",
@@ -93,10 +93,10 @@
     "id": "dataSourceUrl",
     "title": "dataSourceUrl",
     "url": "https://www.gov.br/anac/pt-br/assuntos/regulados/aviacao-geral/drones",
-    "status": "error",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "final_url": "https://www.gov.br/anac/pt-br/assuntos/regulados/aviacao-geral/drones",
-    "message": "[Errno 104] Connection reset by peer"
+    "message": "OK"
   },
   {
     "country": "BR (Brasilien)",
@@ -126,10 +126,10 @@
     "id": "shgm_kayit",
     "title": "İHA Kayıt Sistemi (500 g üzeri zorunlu)",
     "url": "https://iha.shgm.gov.tr/",
-    "status": "redirect",
-    "code": 200,
-    "final_url": "https://iha.shgm.gov.tr/public/index?ReturnUrl=%2f",
-    "message": "→ https://iha.shgm.gov.tr/public/index?ReturnUrl=%2f"
+    "status": "error",
+    "code": null,
+    "final_url": "https://iha.shgm.gov.tr/",
+    "message": "[Errno 104] Connection reset by peer"
   },
   {
     "country": "TR (Turkiet)",
@@ -137,10 +137,10 @@
     "id": "shgm_pilot",
     "title": "İHA Pilot Kayıt Başvurusu (e-Devlet)",
     "url": "https://www.turkiye.gov.tr/shgm-iha-pilot-kayit-basvurusu",
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": null,
     "final_url": "https://www.turkiye.gov.tr/shgm-iha-pilot-kayit-basvurusu",
-    "message": "OK"
+    "message": "Remote end closed connection without response"
   },
   {
     "country": "TR (Turkiet)",
@@ -203,10 +203,10 @@
     "id": "airspaceMapUrl",
     "title": "airspaceMapUrl",
     "url": "https://iha.shgm.gov.tr/",
-    "status": "redirect",
-    "code": 200,
-    "final_url": "https://iha.shgm.gov.tr/public/index?ReturnUrl=%2f",
-    "message": "→ https://iha.shgm.gov.tr/public/index?ReturnUrl=%2f"
+    "status": "error",
+    "code": null,
+    "final_url": "https://iha.shgm.gov.tr/",
+    "message": "[Errno 104] Connection reset by peer"
   },
   {
     "country": "TR (Turkiet)",
@@ -577,10 +577,10 @@
     "id": "anac_ceta",
     "title": "CETA — Certificado de Explotador (uso comercial)",
     "url": "https://www.argentina.gob.ar/anac/requisitos-para-la-emision-o-modificacion-de-ceta-rparpas",
-    "status": "ok",
+    "status": "redirect",
     "code": 200,
-    "final_url": "https://www.argentina.gob.ar/anac/requisitos-para-la-emision-o-modificacion-de-ceta-rparpas",
-    "message": "OK"
+    "final_url": "https://www.argentina.gob.ar/anac/requisitos-para-la-emision-o-modificacion-de-cerpa",
+    "message": "→ https://www.argentina.gob.ar/anac/requisitos-para-la-emision-o-modificacion-de-cerpa"
   },
   {
     "country": "AR (Argentina)",
@@ -642,10 +642,10 @@
     "section": "primary",
     "id": "dgac_drones_main",
     "title": "DGAC — Operación de drones (página oficial)",
-    "url": "https://www.dgac.gob.cl/operacion-de-drones/",
+    "url": "https://www.dgac.gob.cl/drones",
     "status": "ok",
     "code": 200,
-    "final_url": "https://www.dgac.gob.cl/operacion-de-drones/",
+    "final_url": "https://www.dgac.gob.cl/drones",
     "message": "OK"
   },
   {
@@ -653,10 +653,10 @@
     "section": "primary",
     "id": "dgac_como_operar",
     "title": "¿Cómo operar un dron en Chile? (DGAC)",
-    "url": "https://www.dgac.gob.cl/como-operar-un-dron-en-chile/",
+    "url": "https://www.dgac.gob.cl/drones/vuelo-recreacional-trabajos",
     "status": "ok",
     "code": 200,
-    "final_url": "https://www.dgac.gob.cl/como-operar-un-dron-en-chile/",
+    "final_url": "https://www.dgac.gob.cl/drones/vuelo-recreacional-trabajos",
     "message": "OK"
   },
   {
@@ -675,10 +675,10 @@
     "section": "primary",
     "id": "dgac_registro_proc",
     "title": "Inscripción de drones (RPA) — nueva plataforma DGAC",
-    "url": "https://www.dgac.gob.cl/nueva-plataforma-web-para-la-inscripcion-de-aeronaves-pilotadas-a-distancia/",
+    "url": "https://www.dgac.gob.cl/sala-de-prensa/noticias/nueva-plataforma-web-para-la-inscripcion-de-aeronaves-pilotadas-a-distancia",
     "status": "ok",
     "code": 200,
-    "final_url": "https://www.dgac.gob.cl/nueva-plataforma-web-para-la-inscripcion-de-aeronaves-pilotadas-a-distancia/",
+    "final_url": "https://www.dgac.gob.cl/sala-de-prensa/noticias/nueva-plataforma-web-para-la-inscripcion-de-aeronaves-pilotadas-a-distancia",
     "message": "OK"
   },
   {
@@ -686,10 +686,10 @@
     "section": "secondary",
     "id": "dgac_servicios",
     "title": "Servicios en línea DGAC",
-    "url": "https://www.dgac.gob.cl/serviciosenlinea/",
+    "url": "https://www.dgac.gob.cl/tramites",
     "status": "ok",
     "code": 200,
-    "final_url": "https://www.dgac.gob.cl/serviciosenlinea/",
+    "final_url": "https://www.dgac.gob.cl/tramites",
     "message": "OK"
   },
   {
@@ -708,10 +708,10 @@
     "section": "secondary",
     "id": "dgac_normativa",
     "title": "Normativa aeronáutica (DAN)",
-    "url": "https://www.dgac.gob.cl/normativa/reglamentacion-aeronautica/normas-dan-nueva/",
+    "url": "https://www.dgac.gob.cl/normativa/normas-dan",
     "status": "ok",
     "code": 200,
-    "final_url": "https://www.dgac.gob.cl/normativa/reglamentacion-aeronautica/normas-dan-nueva/",
+    "final_url": "https://www.dgac.gob.cl/normativa/normas-dan",
     "message": "OK"
   },
   {
@@ -730,10 +730,10 @@
     "section": "config",
     "id": "dataSourceUrl",
     "title": "dataSourceUrl",
-    "url": "https://www.dgac.gob.cl/operacion-de-drones/",
+    "url": "https://www.dgac.gob.cl/drones",
     "status": "ok",
     "code": 200,
-    "final_url": "https://www.dgac.gob.cl/operacion-de-drones/",
+    "final_url": "https://www.dgac.gob.cl/drones",
     "message": "OK"
   },
   {
@@ -896,10 +896,10 @@
     "id": "elperuano_permisos",
     "title": "MTC — Acreditación de piloto RPAS",
     "url": "https://www.gob.pe/institucion/mtc/informes-publicaciones/344331-requisitos-para-las-operaciones-de-sistemas-de-aeronaves-pilotadas-a-distancia",
-    "status": "error",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "final_url": "https://www.gob.pe/institucion/mtc/informes-publicaciones/344331-requisitos-para-las-operaciones-de-sistemas-de-aeronaves-pilotadas-a-distancia",
-    "message": "The read operation timed out"
+    "message": "OK"
   },
   {
     "country": "PE (Peru)",
@@ -907,10 +907,10 @@
     "id": "tvperu_requisitos",
     "title": "MTC — Registro automático de drones (2025)",
     "url": "https://www.gob.pe/institucion/mtc/noticias/1097751-mtc-simplifica-el-tramite-para-registrar-un-dron-de-manera-automatica",
-    "status": "error",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "final_url": "https://www.gob.pe/institucion/mtc/noticias/1097751-mtc-simplifica-el-tramite-para-registrar-un-dron-de-manera-automatica",
-    "message": "The read operation timed out"
+    "message": "OK"
   },
   {
     "country": "PE (Peru)",
@@ -1094,10 +1094,10 @@
     "id": "dgac_faq",
     "title": "DGAC — Preguntas frecuentes (drones)",
     "url": "https://www.dgac.go.cr/WEB/PreguntasFrecuentes",
-    "status": "error",
-    "code": null,
-    "final_url": "https://www.dgac.go.cr/WEB/PreguntasFrecuentes",
-    "message": "The read operation timed out"
+    "status": "redirect",
+    "code": 200,
+    "final_url": "https://www.dgac.go.cr/",
+    "message": "→ https://www.dgac.go.cr/"
   },
   {
     "country": "CR (Costa Rica)",
@@ -1753,10 +1753,10 @@
     "section": "secondary",
     "id": "dac_faq",
     "title": "DAC — Questions fréquentes sur les drones",
-    "url": "https://dac.gouvernement.lu/fr/drones.html",
+    "url": "https://dac.gouvernement.lu/fr/drones/drones-faq.html",
     "status": "ok",
     "code": 200,
-    "final_url": "https://dac.gouvernement.lu/fr/drones.html",
+    "final_url": "https://dac.gouvernement.lu/fr/drones/drones-faq.html",
     "message": "OK"
   },
   {
@@ -2423,7 +2423,7 @@
     "country": "LT (Litauen)",
     "section": "primary",
     "id": "utm_lt",
-    "title": "UTM Lithuania – Oro erdvės žemėlapis",
+    "title": "Lithuania Drone Map – Oro erdvės žemėlapis",
     "url": "https://utm.ans.lt",
     "status": "redirect",
     "code": 200,
@@ -2897,10 +2897,10 @@
     "section": "primary",
     "id": "iaa_geo_zones",
     "title": "IAA — Geographical zones map",
-    "url": "https://www.iaa.ie/general-aviation/drones/faqs/geographical-zones",
+    "url": "https://www.iaa.ie/general-aviation/drones/uas-geographic-zones",
     "status": "ok",
     "code": 200,
-    "final_url": "https://www.iaa.ie/general-aviation/drones/faqs/geographical-zones",
+    "final_url": "https://www.iaa.ie/general-aviation/drones/uas-geographic-zones",
     "message": "OK"
   },
   {
@@ -2920,10 +2920,10 @@
     "id": "iaa_faq",
     "title": "IAA — Safety & regulations FAQ",
     "url": "https://www.iaa.ie/general-aviation/drones/faqs/safety-regulations",
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": null,
     "final_url": "https://www.iaa.ie/general-aviation/drones/faqs/safety-regulations",
-    "message": "OK"
+    "message": "The read operation timed out"
   },
   {
     "country": "IE (Irland)",
@@ -3249,11 +3249,11 @@
     "section": "secondary",
     "id": "isavia",
     "title": "Isavia — Flugleiðsögn",
-    "url": "https://www.isavia.is",
-    "status": "redirect",
+    "url": "https://www.avians.is/",
+    "status": "ok",
     "code": 200,
-    "final_url": "https://www.kefairport.is/isavia",
-    "message": "→ https://www.kefairport.is/isavia"
+    "final_url": "https://www.avians.is/",
+    "message": "OK"
   },
   {
     "country": "IS (Island)",
@@ -3261,10 +3261,10 @@
     "id": "ust",
     "title": "Náttúruverndarstofnun — Drónar á friðlýstum svæðum",
     "url": "https://www.nattura.is/stofnunin/reglur-um-notkun-drona",
-    "status": "error",
-    "code": 404,
+    "status": "ok",
+    "code": 200,
     "final_url": "https://www.nattura.is/stofnunin/reglur-um-notkun-drona",
-    "message": "Not Found"
+    "message": "OK"
   },
   {
     "country": "IS (Island)",
@@ -3734,10 +3734,10 @@
     "id": "romatsa",
     "title": "ROMATSA — Harta spațiului aerian",
     "url": "https://flightplan.romatsa.ro/init/drones",
-    "status": "error",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "final_url": "https://flightplan.romatsa.ro/init/drones",
-    "message": "[SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011) — omförsöket med chiffernivå 1 föll på TimeoutError: The read operation timed out"
+    "message": "OK (svag DH-nyckel hos servern — certkontroll på, chiffernivå 1)"
   },
   {
     "country": "RO (Rumänien)",
@@ -3767,21 +3767,21 @@
     "id": "romatsa_notam",
     "title": "ROMATSA — NOTAM",
     "url": "https://flightplan.romatsa.ro/init/notam",
-    "status": "error",
-    "code": 502,
+    "status": "ok",
+    "code": 200,
     "final_url": "https://flightplan.romatsa.ro/init/notam",
-    "message": "Proxy Error"
+    "message": "OK (svag DH-nyckel hos servern — certkontroll på, chiffernivå 1)"
   },
   {
     "country": "RO (Rumänien)",
     "section": "config",
     "id": "airspaceMapUrl",
     "title": "airspaceMapUrl",
-    "url": "https://www.romatsa.ro",
+    "url": "https://flightplan.romatsa.ro/init/drones",
     "status": "ok",
     "code": 200,
-    "final_url": "https://www.romatsa.ro",
-    "message": "OK"
+    "final_url": "https://flightplan.romatsa.ro/init/drones",
+    "message": "OK (svag DH-nyckel hos servern — certkontroll på, chiffernivå 1)"
   },
   {
     "country": "RO (Rumänien)",
@@ -4713,10 +4713,10 @@
     "id": "caap_rpas",
     "title": "CAAP — RPAS regulations",
     "url": "https://www.caap.gov.ph/rpas-regulations/",
-    "status": "error",
-    "code": 403,
+    "status": "ok",
+    "code": 200,
     "final_url": "https://www.caap.gov.ph/rpas-regulations/",
-    "message": "Forbidden"
+    "message": "OK"
   },
   {
     "country": "PH (Filippinerna)",
@@ -4724,10 +4724,10 @@
     "id": "caap_main",
     "title": "CAAP — Main portal",
     "url": "https://www.caap.gov.ph/",
-    "status": "error",
-    "code": 403,
+    "status": "ok",
+    "code": 200,
     "final_url": "https://www.caap.gov.ph/",
-    "message": "Forbidden"
+    "message": "OK"
   },
   {
     "country": "PH (Filippinerna)",
@@ -4735,10 +4735,10 @@
     "id": "caap_registry",
     "title": "CAAP — RPA registration",
     "url": "https://www.caap.gov.ph/rpa-registration-2/",
-    "status": "error",
-    "code": 403,
+    "status": "ok",
+    "code": 200,
     "final_url": "https://www.caap.gov.ph/rpa-registration-2/",
-    "message": "Forbidden"
+    "message": "OK"
   },
   {
     "country": "PH (Filippinerna)",
@@ -4746,10 +4746,10 @@
     "id": "caap_commercial",
     "title": "CAAP — RPA Controller Certificate",
     "url": "https://www.caap.gov.ph/rpa-controller-certificate/",
-    "status": "error",
-    "code": 403,
+    "status": "ok",
+    "code": 200,
     "final_url": "https://www.caap.gov.ph/rpa-controller-certificate/",
-    "message": "Forbidden"
+    "message": "OK"
   },
   {
     "country": "PH (Filippinerna)",
@@ -4757,10 +4757,10 @@
     "id": "dataSourceUrl",
     "title": "dataSourceUrl",
     "url": "https://www.caap.gov.ph/rpas-regulations/",
-    "status": "error",
-    "code": 403,
+    "status": "ok",
+    "code": 200,
     "final_url": "https://www.caap.gov.ph/rpas-regulations/",
-    "message": "Forbidden"
+    "message": "OK"
   },
   {
     "country": "PH (Filippinerna)",
