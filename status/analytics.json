@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T20:07:03+00:00",
+  "generated": "2026-12-07T21:13:37+00:00",
   "site": "dronekoll",
   "windows": {
     "7d": {
@@ -9,8 +9,25 @@
       "events_total": 6,
       "clicks": {
         "ios": 0,
-        "android": 0
+        "android": 2
       },
+      "placements": {
+        "hero": {
+          "ios": 0,
+          "android": 2
+        }
+      },
+      "languages": {
+        "en": {
+          "ios": 0,
+          "android": 1
+        },
+        "fr": {
+          "ios": 0,
+          "android": 1
+        }
+      },
+      "unknown_events": {},
       "countries": [
         {
           "code": "US",
@@ -45,7 +62,7 @@
           "name": "France",
           "count": 9,
           "ios": 0,
-          "android": 0
+          "android": 1
         }
       ],
       "sources": [
@@ -73,6 +90,28 @@
           "name": "duckduckgo.com",
           "count": 9,
           "kind": "link"
+        }
+      ],
+      "systems": [
+        {
+          "name": "Windows",
+          "count": 57
+        },
+        {
+          "name": "iOS",
+          "count": 33
+        },
+        {
+          "name": "Android",
+          "count": 14
+        },
+        {
+          "name": "macOS",
+          "count": 11
+        },
+        {
+          "name": "Linux",
+          "count": 10
         }
       ],
       "daily": [
@@ -160,7 +199,7 @@
           "day": "2026-12-02",
           "visitors": 11,
           "ios": 0,
-          "android": 0,
+          "android": 1,
           "countries": [
             {
               "code": "FR",
@@ -320,7 +359,7 @@
           "day": "2026-12-06",
           "visitors": 15,
           "ios": 0,
-          "android": 0,
+          "android": 1,
           "countries": [
             {
               "code": "NO",
@@ -385,14 +424,14 @@
               "kind": "search"
             },
             {
+              "name": "(direkt)",
+              "count": 2,
+              "kind": "other"
+            },
+            {
               "name": "www.bing.com",
               "count": 2,
               "kind": "link"
-            },
-            {
-              "name": "(direkt)",
-              "count": 1,
-              "kind": "other"
             }
           ]
         }
@@ -405,8 +444,61 @@
       "events_total": 29,
       "clicks": {
         "ios": 0,
-        "android": 0
+        "android": 17
       },
+      "placements": {
+        "appblock": {
+          "ios": 0,
+          "android": 7
+        },
+        "hero": {
+          "ios": 0,
+          "android": 6
+        },
+        "map": {
+          "ios": 0,
+          "android": 4
+        }
+      },
+      "languages": {
+        "de": {
+          "ios": 0,
+          "android": 4
+        },
+        "en": {
+          "ios": 0,
+          "android": 3
+        },
+        "es": {
+          "ios": 0,
+          "android": 2
+        },
+        "nl": {
+          "ios": 0,
+          "android": 2
+        },
+        "pl": {
+          "ios": 0,
+          "android": 2
+        },
+        "fi": {
+          "ios": 0,
+          "android": 1
+        },
+        "fr": {
+          "ios": 0,
+          "android": 1
+        },
+        "it": {
+          "ios": 0,
+          "android": 1
+        },
+        "uk": {
+          "ios": 0,
+          "android": 1
+        }
+      },
+      "unknown_events": {},
       "countries": [
         {
           "code": "US",
@@ -420,28 +512,28 @@
           "name": "Germany",
           "count": 73,
           "ios": 0,
-          "android": 0
+          "android": 5
         },
         {
           "code": "FR",
           "name": "France",
           "count": 50,
           "ios": 0,
-          "android": 0
+          "android": 1
         },
         {
           "code": "NL",
           "name": "Netherlands",
           "count": 38,
           "ios": 0,
-          "android": 0
+          "android": 1
         },
         {
           "code": "IT",
           "name": "Italy",
           "count": 37,
           "ios": 0,
-          "android": 0
+          "android": 1
         }
       ],
       "sources": [
@@ -471,12 +563,42 @@
           "kind": "campaign"
         }
       ],
+      "systems": [
+        {
+          "name": "Windows",
+          "count": 343
+        },
+        {
+          "name": "iOS",
+          "count": 90
+        },
+        {
+          "name": "Android",
+          "count": 88
+        },
+        {
+          "name": "Linux",
+          "count": 46
+        },
+        {
+          "name": "macOS",
+          "count": 30
+        },
+        {
+          "name": "?",
+          "count": 1
+        },
+        {
+          "name": "Chrome OS",
+          "count": 1
+        }
+      ],
       "daily": [
         {
           "day": "2026-11-07",
           "visitors": 26,
           "ios": 0,
-          "android": 0,
+          "android": 1,
           "countries": [
             {
               "code": "BR",
@@ -516,7 +638,7 @@
           "day": "2026-11-08",
           "visitors": 22,
           "ios": 0,
-          "android": 0,
+          "android": 1,
           "countries": [
             {
               "code": "DE",
@@ -556,7 +678,7 @@
           "day": "2026-11-09",
           "visitors": 37,
           "ios": 0,
-          "android": 0,
+          "android": 1,
           "countries": [
             {
               "code": "SG",
@@ -596,7 +718,7 @@
           "day": "2026-11-10",
           "visitors": 18,
           "ios": 0,
-          "android": 0,
+          "android": 1,
           "countries": [
             {
               "code": "NL",
@@ -836,7 +958,7 @@
           "day": "2026-11-16",
           "visitors": 37,
           "ios": 0,
-          "android": 0,
+          "android": 1,
           "countries": [
             {
               "code": "US",
@@ -876,7 +998,7 @@
           "day": "2026-11-17",
           "visitors": 22,
           "ios": 0,
-          "android": 0,
+          "android": 2,
           "countries": [
             {
               "code": "DE",
@@ -916,7 +1038,7 @@
           "day": "2026-11-18",
           "visitors": 9,
           "ios": 0,
-          "android": 0,
+          "android": 1,
           "countries": [
             {
               "code": "DE",
@@ -996,7 +1118,7 @@
           "day": "2026-11-20",
           "visitors": 19,
           "ios": 0,
-          "android": 0,
+          "android": 1,
           "countries": [
             {
               "code": "FI",
@@ -1116,7 +1238,7 @@
           "day": "2026-11-23",
           "visitors": 23,
           "ios": 0,
-          "android": 0,
+          "android": 1,
           "countries": [
             {
               "code": "DE",
@@ -1156,7 +1278,7 @@
           "day": "2026-11-24",
           "visitors": 15,
           "ios": 0,
-          "android": 0,
+          "android": 1,
           "countries": [
             {
               "code": "DE",
@@ -1236,7 +1358,7 @@
           "day": "2026-11-26",
           "visitors": 17,
           "ios": 0,
-          "android": 0,
+          "android": 1,
           "countries": [
             {
               "code": "FI",
@@ -1316,7 +1438,7 @@
           "day": "2026-11-28",
           "visitors": 21,
           "ios": 0,
-          "android": 0,
+          "android": 1,
           "countries": [
             {
               "code": "PT",
@@ -1356,7 +1478,7 @@
           "day": "2026-11-29",
           "visitors": 24,
           "ios": 0,
-          "android": 0,
+          "android": 2,
           "countries": [
             {
               "code": "DE",
@@ -1476,7 +1598,7 @@
           "day": "2026-12-02",
           "visitors": 11,
           "ios": 0,
-          "android": 0,
+          "android": 1,
           "countries": [
             {
               "code": "FR",
@@ -1636,7 +1758,7 @@
           "day": "2026-12-06",
           "visitors": 15,
           "ios": 0,
-          "android": 0,
+          "android": 1,
           "countries": [
             {
               "code": "NO",
@@ -1701,14 +1823,14 @@
               "kind": "search"
             },
             {
+              "name": "(direkt)",
+              "count": 2,
+              "kind": "other"
+            },
+            {
               "name": "www.bing.com",
               "count": 2,
               "kind": "link"
-            },
-            {
-              "name": "(direkt)",
-              "count": 1,
-              "kind": "other"
             }
           ]
         }
