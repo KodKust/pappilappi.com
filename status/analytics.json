@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-07T21:13:37+00:00",
+  "generated": "2026-12-08T18:58:34+00:00",
   "site": "dronekoll",
   "windows": {
     "7d": {
-      "start": "2026-11-30",
-      "end": "2026-12-07",
-      "visitors": 110,
+      "start": "2026-12-01",
+      "end": "2026-12-08",
+      "visitors": 109,
       "events_total": 6,
       "clicks": {
         "ios": 0,
@@ -32,53 +32,53 @@
         {
           "code": "US",
           "name": "United States",
-          "count": 28,
+          "count": 25,
+          "ios": 0,
+          "android": 0
+        },
+        {
+          "code": "GR",
+          "name": "Greece",
+          "count": 11,
           "ios": 0,
           "android": 0
         },
         {
           "code": "NO",
           "name": "Norway",
-          "count": 12,
+          "count": 11,
           "ios": 0,
           "android": 0
         },
         {
           "code": "PL",
           "name": "Poland",
-          "count": 12,
-          "ios": 0,
-          "android": 0
-        },
-        {
-          "code": "NL",
-          "name": "Netherlands",
           "count": 11,
           "ios": 0,
           "android": 0
         },
         {
-          "code": "FR",
-          "name": "France",
+          "code": "DE",
+          "name": "Germany",
           "count": 9,
           "ios": 0,
-          "android": 1
+          "android": 0
         }
       ],
       "sources": [
         {
           "name": "www.bing.com",
-          "count": 30,
+          "count": 27,
           "kind": "link"
         },
         {
           "name": "(direkt)",
-          "count": 22,
+          "count": 19,
           "kind": "other"
         },
         {
           "name": "Google",
-          "count": 11,
+          "count": 17,
           "kind": "search"
         },
         {
@@ -88,76 +88,36 @@
         },
         {
           "name": "duckduckgo.com",
-          "count": 9,
+          "count": 7,
           "kind": "link"
         }
       ],
       "systems": [
         {
           "name": "Windows",
-          "count": 57
+          "count": 62
         },
         {
           "name": "iOS",
-          "count": 33
+          "count": 32
         },
         {
           "name": "Android",
-          "count": 14
-        },
-        {
-          "name": "macOS",
-          "count": 11
+          "count": 20
         },
         {
           "name": "Linux",
-          "count": 10
+          "count": 11
+        },
+        {
+          "name": "macOS",
+          "count": 8
         }
       ],
       "daily": [
         {
-          "day": "2026-11-30",
-          "visitors": 18,
-          "ios": 0,
-          "android": 0,
-          "countries": [
-            {
-              "code": "US",
-              "name": "United States",
-              "count": 7
-            },
-            {
-              "code": "FR",
-              "name": "France",
-              "count": 3
-            },
-            {
-              "code": "NL",
-              "name": "Netherlands",
-              "count": 2
-            }
-          ],
-          "sources": [
-            {
-              "name": "(direkt)",
-              "count": 7,
-              "kind": "other"
-            },
-            {
-              "name": "www.bing.com",
-              "count": 6,
-              "kind": "link"
-            },
-            {
-              "name": "duckduckgo.com",
-              "count": 3,
-              "kind": "link"
-            }
-          ]
-        },
-        {
           "day": "2026-12-01",
-          "visitors": 16,
+          "visitors": 14,
           "ios": 0,
           "android": 0,
           "countries": [
@@ -397,14 +357,14 @@
         },
         {
           "day": "2026-12-07",
-          "visitors": 5,
+          "visitors": 23,
           "ios": 0,
           "android": 0,
           "countries": [
             {
               "code": "US",
               "name": "United States",
-              "count": 4
+              "count": 5
             },
             {
               "code": "NO",
@@ -412,39 +372,79 @@
               "count": 3
             },
             {
-              "code": "DK",
-              "name": "Denmark",
+              "code": "DE",
+              "name": "Germany",
               "count": 2
             }
           ],
           "sources": [
             {
               "name": "Google",
-              "count": 7,
+              "count": 8,
               "kind": "search"
             },
             {
               "name": "(direkt)",
-              "count": 2,
+              "count": 4,
               "kind": "other"
             },
             {
               "name": "www.bing.com",
-              "count": 2,
+              "count": 3,
               "kind": "link"
+            }
+          ]
+        },
+        {
+          "day": "2026-12-08",
+          "visitors": 1,
+          "ios": 0,
+          "android": 0,
+          "countries": [
+            {
+              "code": "GR",
+              "name": "Greece",
+              "count": 10
+            },
+            {
+              "code": "FI",
+              "name": "Finland",
+              "count": 3
+            },
+            {
+              "code": "US",
+              "name": "United States",
+              "count": 3
+            }
+          ],
+          "sources": [
+            {
+              "name": "www.bing.com",
+              "count": 7,
+              "kind": "link"
+            },
+            {
+              "name": "duckduckgo.com",
+              "count": 5,
+              "kind": "link"
+            },
+            {
+              "name": "Google",
+              "count": 3,
+              "kind": "search"
             }
           ]
         }
       ]
     },
     "30d": {
-      "start": "2026-11-07",
-      "end": "2026-12-07",
-      "visitors": 584,
-      "events_total": 29,
+      "start": "2026-11-08",
+      "end": "2026-12-08",
+      "visitors": 575,
+      "events_total": 26,
       "clicks": {
         "ios": 0,
-        "android": 17
+        "android": 16
       },
       "placements": {
         "appblock": {
@@ -453,7 +453,7 @@
         },
         "hero": {
           "ios": 0,
-          "android": 6
+          "android": 5
         },
         "map": {
           "ios": 0,
@@ -473,10 +473,6 @@
           "ios": 0,
           "android": 2
         },
-        "nl": {
-          "ios": 0,
-          "android": 2
-        },
         "pl": {
           "ios": 0,
           "android": 2
@@ -493,6 +489,10 @@
           "ios": 0,
           "android": 1
         },
+        "nl": {
+          "ios": 0,
+          "android": 1
+        },
         "uk": {
           "ios": 0,
           "android": 1
@@ -503,35 +503,35 @@
         {
           "code": "US",
           "name": "United States",
-          "count": 89,
+          "count": 90,
           "ios": 0,
           "android": 0
         },
         {
           "code": "DE",
           "name": "Germany",
-          "count": 73,
+          "count": 74,
           "ios": 0,
           "android": 5
         },
         {
           "code": "FR",
           "name": "France",
-          "count": 50,
+          "count": 52,
+          "ios": 0,
+          "android": 2
+        },
+        {
+          "code": "IT",
+          "name": "Italy",
+          "count": 35,
           "ios": 0,
           "android": 1
         },
         {
           "code": "NL",
           "name": "Netherlands",
-          "count": 38,
-          "ios": 0,
-          "android": 1
-        },
-        {
-          "code": "IT",
-          "name": "Italy",
-          "count": 37,
+          "count": 35,
           "ios": 0,
           "android": 1
         }
@@ -539,46 +539,46 @@
       "sources": [
         {
           "name": "www.bing.com",
-          "count": 176,
+          "count": 174,
           "kind": "link"
         },
         {
           "name": "(direkt)",
-          "count": 114,
+          "count": 110,
           "kind": "other"
         },
         {
           "name": "duckduckgo.com",
-          "count": 71,
+          "count": 67,
           "kind": "link"
         },
         {
           "name": "Google",
-          "count": 41,
+          "count": 47,
           "kind": "search"
         },
         {
           "name": "chatgpt.com",
-          "count": 29,
+          "count": 28,
           "kind": "campaign"
         }
       ],
       "systems": [
         {
           "name": "Windows",
-          "count": 343
-        },
-        {
-          "name": "iOS",
-          "count": 90
+          "count": 349
         },
         {
           "name": "Android",
-          "count": 88
+          "count": 89
+        },
+        {
+          "name": "iOS",
+          "count": 87
         },
         {
           "name": "Linux",
-          "count": 46
+          "count": 42
         },
         {
           "name": "macOS",
@@ -595,48 +595,8 @@
       ],
       "daily": [
         {
-          "day": "2026-11-07",
-          "visitors": 26,
-          "ios": 0,
-          "android": 1,
-          "countries": [
-            {
-              "code": "BR",
-              "name": "Brazil",
-              "count": 3
-            },
-            {
-              "code": "CZ",
-              "name": "Czechia",
-              "count": 3
-            },
-            {
-              "code": "IT",
-              "name": "Italy",
-              "count": 3
-            }
-          ],
-          "sources": [
-            {
-              "name": "(direkt)",
-              "count": 9,
-              "kind": "other"
-            },
-            {
-              "name": "duckduckgo.com",
-              "count": 5,
-              "kind": "link"
-            },
-            {
-              "name": "www.bing.com",
-              "count": 5,
-              "kind": "link"
-            }
-          ]
-        },
-        {
           "day": "2026-11-08",
-          "visitors": 22,
+          "visitors": 20,
           "ios": 0,
           "android": 1,
           "countries": [
@@ -1796,14 +1756,14 @@
         },
         {
           "day": "2026-12-07",
-          "visitors": 5,
+          "visitors": 23,
           "ios": 0,
           "android": 0,
           "countries": [
             {
               "code": "US",
               "name": "United States",
-              "count": 4
+              "count": 5
             },
             {
               "code": "NO",
@@ -1811,26 +1771,66 @@
               "count": 3
             },
             {
-              "code": "DK",
-              "name": "Denmark",
+              "code": "DE",
+              "name": "Germany",
               "count": 2
             }
           ],
           "sources": [
             {
               "name": "Google",
-              "count": 7,
+              "count": 8,
               "kind": "search"
             },
             {
               "name": "(direkt)",
-              "count": 2,
+              "count": 4,
               "kind": "other"
             },
             {
               "name": "www.bing.com",
-              "count": 2,
+              "count": 3,
               "kind": "link"
+            }
+          ]
+        },
+        {
+          "day": "2026-12-08",
+          "visitors": 1,
+          "ios": 0,
+          "android": 0,
+          "countries": [
+            {
+              "code": "GR",
+              "name": "Greece",
+              "count": 10
+            },
+            {
+              "code": "FI",
+              "name": "Finland",
+              "count": 3
+            },
+            {
+              "code": "US",
+              "name": "United States",
+              "count": 3
+            }
+          ],
+          "sources": [
+            {
+              "name": "www.bing.com",
+              "count": 7,
+              "kind": "link"
+            },
+            {
+              "name": "duckduckgo.com",
+              "count": 5,
+              "kind": "link"
+            },
+            {
+              "name": "Google",
+              "count": 3,
+              "kind": "search"
             }
           ]
         }
