@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-10T12:39:22.694112+00:00",
+  "generated": "2026-12-10T15:33:18.917165+00:00",
   "summary": {
-    "fail": 0,
-    "warn": 63,
-    "ok": 361,
-    "total_checks": 555,
+    "fail": 1,
+    "warn": 7,
+    "ok": 258,
+    "total_checks": 363,
     "countries_total": 55,
-    "countries_ok": 52
+    "countries_ok": 51
   },
   "countries": [
     {
@@ -623,7 +623,7 @@
         {
           "name": "Feed: lu-zones",
           "status": "ok",
-          "detail": "hämtad 20h sen, 88 kB",
+          "detail": "hämtad 22h sen, 88 kB",
           "last_modified": "2026-12-09T16:30:42+00:00",
           "url": "https://pappilappi.com/airspace/lu-zones.geojson?cb=20260611a",
           "kind": "feed",
@@ -1058,7 +1058,7 @@
         {
           "name": "Feed: ch-schiessanzeigen",
           "status": "ok",
-          "detail": "hämtad 17h sen, 510 kB",
+          "detail": "hämtad 20h sen, 510 kB",
           "last_modified": "2026-12-09T18:43:57+00:00",
           "url": "https://pappilappi.com/airspace/ch-schiessanzeigen.geojson",
           "kind": "feed",
@@ -1162,7 +1162,7 @@
         {
           "name": "Feed: sk-reservations",
           "status": "ok",
-          "detail": "hämtad 17h sen, 61 kB",
+          "detail": "hämtad 19h sen, 61 kB",
           "last_modified": "2026-12-09T19:34:48+00:00",
           "url": "https://pappilappi.com/airspace/sk-reservations.geojson",
           "kind": "feed",
@@ -1321,7 +1321,7 @@
         {
           "name": "Aerodromes Gist (nl.json)",
           "status": "ok",
-          "detail": "5d sen, 236 fält",
+          "detail": "6d sen, 236 fält",
           "last_modified": "2026-12-04T14:57:07.300124+00:00",
           "url": null,
           "kind": "gist",
@@ -1595,7 +1595,7 @@
         {
           "name": "Primär (geojson-static)",
           "status": "ok",
-          "detail": "hämtad 18h sen, 1512 kB",
+          "detail": "hämtad 21h sen, 1512 kB",
           "last_modified": "2026-12-09T17:54:41+00:00",
           "url": "https://pappilappi.com/airspace/ie-ed269.geojson",
           "kind": "feed",
@@ -1715,8 +1715,8 @@
         },
         {
           "name": "Länk: ANAC — Regulamentação de drones",
-          "status": "info",
-          "detail": "HTTP 403 från CI (datacenter-IP blockeras ofta) — klicka för manuell koll",
+          "status": "ok",
+          "detail": "200 OK",
           "last_modified": null,
           "url": "https://www.anac.pt/vPT/Generico/drones/legislacao_regulamentacao_uas/Paginas/LegislacaoeRegulamentacaoEspecifica.aspx",
           "kind": "link",
@@ -1733,8 +1733,8 @@
         },
         {
           "name": "Länk: ANAC — Registar como operador",
-          "status": "info",
-          "detail": "HTTP 403 från CI (datacenter-IP blockeras ofta) — klicka för manuell koll",
+          "status": "ok",
+          "detail": "200 OK",
           "last_modified": null,
           "url": "https://www.anac.pt/vPT/Generico/drones/registo_uas/Paginas/OperadoresdeUAS.aspx",
           "kind": "link",
@@ -1751,8 +1751,8 @@
         },
         {
           "name": "Länk: ANAC — Resumo das regras para drones",
-          "status": "info",
-          "detail": "HTTP 403 från CI (datacenter-IP blockeras ofta) — klicka för manuell koll",
+          "status": "ok",
+          "detail": "200 OK",
           "last_modified": null,
           "url": "https://www.anac.pt/vPT/Generico/drones/categoria_aberta/Paginas/CategoriaAberta.aspx",
           "kind": "link",
@@ -1927,7 +1927,7 @@
         {
           "name": "Feed: ee-zones",
           "status": "ok",
-          "detail": "hämtad 15h sen, 254 kB",
+          "detail": "hämtad 18h sen, 254 kB",
           "last_modified": "2026-12-09T20:36:17+00:00",
           "url": "https://pappilappi.com/airspace/ee-zones.geojson?cb=20260611a",
           "kind": "feed",
@@ -2135,7 +2135,7 @@
         {
           "name": "Feed: dk-primary",
           "status": "ok",
-          "detail": "hämtad 9 min sen, 2291 kB",
+          "detail": "hämtad 3h sen, 2291 kB",
           "last_modified": "2026-12-10T12:25:23+00:00",
           "url": "https://pappilappi.com/airspace/dk-primary.geojson?cb=20260604b",
           "kind": "feed",
@@ -2146,7 +2146,7 @@
         {
           "name": "Feed: dk-natur",
           "status": "ok",
-          "detail": "hämtad 9 min sen, 728 kB",
+          "detail": "hämtad 3h sen, 728 kB",
           "last_modified": "2026-12-10T12:25:23+00:00",
           "url": "https://pappilappi.com/airspace/dk-natur.geojson?cb=20260904a",
           "kind": "feed",
@@ -2157,7 +2157,7 @@
         {
           "name": "Feed: dk-gul",
           "status": "ok",
-          "detail": "hämtad 9 min sen, 183 kB",
+          "detail": "hämtad 3h sen, 183 kB",
           "last_modified": "2026-12-10T12:25:23+00:00",
           "url": "https://pappilappi.com/airspace/dk-gul.geojson?cb=20260815a",
           "kind": "feed",
@@ -2335,7 +2335,7 @@
         {
           "name": "Feed: ro-zones",
           "status": "ok",
-          "detail": "hämtad 17h sen, 858 kB",
+          "detail": "hämtad 19h sen, 858 kB",
           "last_modified": "2026-12-09T19:34:40+00:00",
           "url": "https://pappilappi.com/airspace/ro-zones.geojson?cb=20260827a",
           "kind": "feed",
@@ -2601,7 +2601,7 @@
         {
           "name": "Feed: de-flugbeschraenkungsgebiete",
           "status": "ok",
-          "detail": "data oförändrad sedan 37d sen, 300 kB",
+          "detail": "data oförändrad sedan 38d sen, 300 kB",
           "last_modified": "2026-11-02T12:46:28+00:00",
           "url": "https://pappilappi.com/airspace/de/flugbeschraenkungsgebiete.geojson?cb=20260714a",
           "kind": "feed",
@@ -2634,7 +2634,7 @@
         {
           "name": "Feed: de-temporaere_betriebseinschraenkungen",
           "status": "ok",
-          "detail": "data oförändrad sedan 17h sen, 123 kB",
+          "detail": "data oförändrad sedan 20h sen, 123 kB",
           "last_modified": "2026-12-09T19:28:06+00:00",
           "url": "https://pappilappi.com/airspace/de/temporaere_betriebseinschraenkungen.geojson?cb=20260714a",
           "kind": "feed",
@@ -2799,7 +2799,7 @@
         {
           "name": "Feed: de-labore",
           "status": "ok",
-          "detail": "data oförändrad sedan 37d sen, 10 kB",
+          "detail": "data oförändrad sedan 38d sen, 10 kB",
           "last_modified": "2026-11-02T12:46:28+00:00",
           "url": "https://pappilappi.com/airspace/de/labore.geojson?cb=20260714a",
           "kind": "feed",
@@ -2976,8 +2976,8 @@
         },
         {
           "name": "Länk: Droniq – TraX Drohnen-App",
-          "status": "ok",
-          "detail": "200 OK",
+          "status": "warn",
+          "detail": "HTTP 429 (trolig bot-block — verifiera i browser)",
           "last_modified": null,
           "url": "https://droniq.de/drohnenapp-trax",
           "kind": "link",
@@ -3337,7 +3337,7 @@
         {
           "name": "Feed: fi-primary",
           "status": "ok",
-          "detail": "hämtad 18h sen, 625 kB",
+          "detail": "hämtad 21h sen, 625 kB",
           "last_modified": "2026-12-09T18:31:20+00:00",
           "url": "https://pappilappi.com/airspace/fi-primary.geojson?cb=20260604a",
           "kind": "feed",
@@ -3348,7 +3348,7 @@
         {
           "name": "Feed: fi-natur",
           "status": "ok",
-          "detail": "hämtad 18h sen, 8989 kB",
+          "detail": "hämtad 21h sen, 8989 kB",
           "last_modified": "2026-12-09T18:31:20+00:00",
           "url": "https://pappilappi.com/airspace/fi-natur.geojson?cb=20260802b",
           "kind": "feed",
@@ -3359,7 +3359,7 @@
         {
           "name": "Feed: fi-permanent",
           "status": "ok",
-          "detail": "hämtad 18h sen, 181 kB",
+          "detail": "hämtad 21h sen, 181 kB",
           "last_modified": "2026-12-09T18:31:20+00:00",
           "url": "https://pappilappi.com/airspace/fi-permanent.geojson?cb=20260802a",
           "kind": "feed",
@@ -3370,7 +3370,7 @@
         {
           "name": "Feed: fi-temporary",
           "status": "ok",
-          "detail": "hämtad 18h sen, 281 kB",
+          "detail": "hämtad 21h sen, 281 kB",
           "last_modified": "2026-12-09T18:31:20+00:00",
           "url": "https://pappilappi.com/airspace/fi-temporary.geojson?cb=20260802a",
           "kind": "feed",
@@ -3381,7 +3381,7 @@
         {
           "name": "Feed: fi-advisory",
           "status": "ok",
-          "detail": "hämtad 18h sen, 170 kB",
+          "detail": "hämtad 21h sen, 170 kB",
           "last_modified": "2026-12-09T18:31:27+00:00",
           "url": "https://pappilappi.com/airspace/fi-advisory.geojson?cb=20260907a",
           "kind": "feed",
@@ -3392,7 +3392,7 @@
         {
           "name": "Aerodromes Gist (fi.json)",
           "status": "ok",
-          "detail": "5d sen, 115 fält",
+          "detail": "6d sen, 115 fält",
           "last_modified": "2026-12-04T15:16:58.808964+00:00",
           "url": null,
           "kind": "gist",
@@ -3429,8 +3429,8 @@
         },
         {
           "name": "Länk: Fintraffic Sky – Ilmatilakartta",
-          "status": "info",
-          "detail": "HTTP 403 från CI (datacenter-IP blockeras ofta) — klicka för manuell koll",
+          "status": "ok",
+          "detail": "200 OK",
           "last_modified": null,
           "url": "https://sky.fintraffic.fi/",
           "kind": "link",
@@ -3779,7 +3779,7 @@
       "iso": "NO",
       "name": "Norge",
       "flag": "🇳🇴",
-      "status": "ok",
+      "status": "fail",
       "group": "overlay",
       "has_notam": true,
       "firs": [
@@ -3811,7 +3811,7 @@
         {
           "name": "Primär (geojson-static)",
           "status": "ok",
-          "detail": "data oförändrad sedan 5d sen, 981 kB",
+          "detail": "data oförändrad sedan 6d sen, 981 kB",
           "last_modified": "2026-12-04T13:51:01+00:00",
           "url": "https://pappilappi.com/airspace/no.geojson?v=11",
           "kind": "feed",
@@ -3822,7 +3822,7 @@
         {
           "name": "Feed: no-nature",
           "status": "ok",
-          "detail": "data oförändrad sedan 5d sen, 20594 kB",
+          "detail": "data oförändrad sedan 6d sen, 20594 kB",
           "last_modified": "2026-12-04T13:51:01+00:00",
           "url": "https://pappilappi.com/airspace/no-nature.geojson?cb=20260802a",
           "kind": "feed",
@@ -3844,7 +3844,7 @@
         {
           "name": "Feed: no-nsm-sensor",
           "status": "ok",
-          "detail": "hämtad 5d sen, 279 kB",
+          "detail": "hämtad 6d sen, 279 kB",
           "last_modified": "2026-12-04T13:51:01+00:00",
           "url": "https://pappilappi.com/airspace/no-nsm-sensor.geojson",
           "kind": "feed",
@@ -3882,8 +3882,8 @@
         },
         {
           "name": "Uppströms: Miljødirektoratet",
-          "status": "ok",
-          "detail": "200 OK, 3415B",
+          "status": "fail",
+          "detail": "timeout",
           "last_modified": null,
           "url": "https://kart.miljodirektoratet.no/arcgis/rest/services/vern_restriksjonsomrader/MapServer?f=json",
           "kind": "upstream",
@@ -4127,7 +4127,7 @@
         {
           "name": "Primär (geojson-static)",
           "status": "ok",
-          "detail": "data oförändrad sedan 3d sen, 16906 kB",
+          "detail": "data oförändrad sedan 4d sen, 16906 kB",
           "last_modified": "2026-12-06T12:55:26+00:00",
           "url": "https://pappilappi.com/airspace/us.geojson",
           "kind": "feed",
@@ -4138,7 +4138,7 @@
         {
           "name": "Feed: tfrs",
           "status": "ok",
-          "detail": "data oförändrad sedan 9h sen, 426 kB",
+          "detail": "data oförändrad sedan 12h sen, 426 kB",
           "last_modified": "2026-12-10T03:00:42+00:00",
           "url": "https://pappilappi.com/tfrs/us.geojson",
           "kind": "feed",
@@ -4160,7 +4160,7 @@
         {
           "name": "Feed: classes",
           "status": "ok",
-          "detail": "data oförändrad sedan 3d sen, 2856 kB",
+          "detail": "data oförändrad sedan 4d sen, 2856 kB",
           "last_modified": "2026-12-06T14:06:05+00:00",
           "url": "https://pappilappi.com/airspace/us-classes.geojson",
           "kind": "feed",
@@ -4171,7 +4171,7 @@
         {
           "name": "Feed: sua",
           "status": "ok",
-          "detail": "data oförändrad sedan 3d sen, 1988 kB",
+          "detail": "data oförändrad sedan 4d sen, 1988 kB",
           "last_modified": "2026-12-06T13:58:34+00:00",
           "url": "https://pappilappi.com/airspace/us-sua.geojson",
           "kind": "feed",
@@ -4182,7 +4182,7 @@
         {
           "name": "Feed: heliports",
           "status": "ok",
-          "detail": "data oförändrad sedan 3d sen, 1804 kB",
+          "detail": "data oförändrad sedan 4d sen, 1804 kB",
           "last_modified": "2026-12-06T13:58:39+00:00",
           "url": "https://pappilappi.com/airspace/us-heliports.geojson",
           "kind": "feed",
@@ -4193,7 +4193,7 @@
         {
           "name": "Feed: dc-sfra",
           "status": "ok",
-          "detail": "data oförändrad sedan 3d sen, 4 kB",
+          "detail": "data oförändrad sedan 4d sen, 4 kB",
           "last_modified": "2026-12-06T13:52:41+00:00",
           "url": "https://pappilappi.com/airspace/us-dc-sfra.geojson",
           "kind": "feed",
@@ -4204,7 +4204,7 @@
         {
           "name": "Feed: nsufr",
           "status": "ok",
-          "detail": "data oförändrad sedan 3d sen, 8 kB",
+          "detail": "data oförändrad sedan 4d sen, 8 kB",
           "last_modified": "2026-12-06T13:52:46+00:00",
           "url": "https://pappilappi.com/airspace/us-nsufr.geojson",
           "kind": "feed",
@@ -4215,7 +4215,7 @@
         {
           "name": "Feed: nsufr-fulltime",
           "status": "ok",
-          "detail": "data oförändrad sedan 3d sen, 2377 kB",
+          "detail": "data oförändrad sedan 4d sen, 2377 kB",
           "last_modified": "2026-12-06T13:53:09+00:00",
           "url": "https://pappilappi.com/airspace/us-nsufr-fulltime.geojson",
           "kind": "feed",
@@ -4226,7 +4226,7 @@
         {
           "name": "Feed: wildlife-refuges",
           "status": "ok",
-          "detail": "data oförändrad sedan 3d sen, 13434 kB",
+          "detail": "data oförändrad sedan 4d sen, 13434 kB",
           "last_modified": "2026-12-06T13:57:32+00:00",
           "url": "https://pappilappi.com/airspace/us-wildlife-refuges.geojson",
           "kind": "feed",
@@ -4237,7 +4237,7 @@
         {
           "name": "Feed: fria",
           "status": "ok",
-          "detail": "data oförändrad sedan 3d sen, 3662 kB",
+          "detail": "data oförändrad sedan 4d sen, 3662 kB",
           "last_modified": "2026-12-06T13:57:47+00:00",
           "url": "https://pappilappi.com/airspace/us-fria.geojson",
           "kind": "feed",
@@ -4248,7 +4248,7 @@
         {
           "name": "Feed: rec-sites",
           "status": "ok",
-          "detail": "data oförändrad sedan 3d sen, 3436 kB",
+          "detail": "data oförändrad sedan 4d sen, 3436 kB",
           "last_modified": "2026-12-06T13:58:02+00:00",
           "url": "https://pappilappi.com/airspace/us-rec-sites.geojson",
           "kind": "feed",
@@ -4259,7 +4259,7 @@
         {
           "name": "Feed: us-wilderness",
           "status": "ok",
-          "detail": "data oförändrad sedan 3d sen, 2821 kB",
+          "detail": "data oförändrad sedan 4d sen, 2821 kB",
           "last_modified": "2026-12-06T13:53:27+00:00",
           "url": "https://pappilappi.com/airspace/us-wilderness.geojson",
           "kind": "feed",
@@ -4281,7 +4281,7 @@
         {
           "name": "Aerodromes Gist (us.json)",
           "status": "ok",
-          "detail": "5d sen, 5162 fält",
+          "detail": "6d sen, 5162 fält",
           "last_modified": "2026-12-04T15:13:15.813178+00:00",
           "url": null,
           "kind": "gist",
@@ -4465,7 +4465,7 @@
         {
           "name": "NOTAMs Gist (FIR-based)",
           "status": "ok",
-          "detail": "20h sen, 4885 NOTAMs, max cirkel 60 NM, 41 GNSS-områden i egen kanal",
+          "detail": "23h sen, 4885 NOTAMs, max cirkel 60 NM, 41 GNSS-områden i egen kanal",
           "last_modified": "2026-12-09T15:56:15.281310+00:00",
           "url": null,
           "kind": "gist",
@@ -4530,7 +4530,7 @@
         {
           "name": "cell-endpoint es/NL",
           "status": "ok",
-          "detail": "14h sen, 6 kB",
+          "detail": "16h sen, 6 kB",
           "last_modified": "2026-12-09T22:31:35+00:00",
           "url": null,
           "kind": "other"
@@ -4621,7 +4621,7 @@
         {
           "name": "Hemmadriftens puls",
           "status": "ok",
-          "detail": "senaste körning 1h sen (1 pipelines körda, 1 felade (si-nature))",
+          "detail": "senaste körning 4h sen (1 pipelines körda, 1 felade (si-nature))",
           "last_modified": "2026-12-10T11:30:21.315598+00:00",
           "url": "https://pappilappi.com/status/hemmadrift_heartbeat.json",
           "kind": "other",
@@ -4641,7 +4641,7 @@
         {
           "name": "Förvaltningsrutinens puls",
           "status": "ok",
-          "detail": "senaste avslutade körning 6h sen, 47 beslut väntar på Kristoffer",
+          "detail": "senaste avslutade körning 8h sen, 47 beslut väntar på Kristoffer",
           "last_modified": "2026-12-10T06:32:32+00:00",
           "url": "https://pappilappi.com/status/hemmadrift_heartbeat.json",
           "kind": "other",
@@ -4651,8 +4651,8 @@
         {
           "name": "Sajtens publicering",
           "status": "ok",
-          "detail": "allt i repot är publicerat — senaste publiceringen blev klar för 8 min sedan · 60 senaste publiceringarna (2,8 d): ingen föll · självläkningen påslagen",
-          "last_modified": "2026-12-10T12:26:46+00:00",
+          "detail": "allt i repot är publicerat — senaste publiceringen blev klar för 2 h 47 min sedan · 60 senaste publiceringarna (2,9 d): ingen föll · självläkningen påslagen",
+          "last_modified": "2026-12-10T12:43:30+00:00",
           "url": "https://github.com/KodKust/pappilappi.com/actions",
           "kind": "other",
           "titel": "Sajtens publicering",
@@ -4670,8 +4670,8 @@
         },
         {
           "name": "QA-regressionsvakten",
-          "status": "ok",
-          "detail": "fixade zonkontrollfynd (DK-höjder, DK-säsonger, DK-tidsfönster, EE open category, ES-parknamn, NO-forsvar + dubbletter, IS-myndigheter, FI-höjder) håller",
+          "status": "info",
+          "detail": "fixade zonkontrollfynd (DK-höjder, DK-säsonger, DK-tidsfönster, EE open category, ES-parknamn, NO-forsvar + dubbletter, IS-myndigheter, FI-höjder) håller; ej kollat här: dk-primary, no",
           "last_modified": null,
           "url": null,
           "kind": "upstream",
@@ -4731,7 +4731,7 @@
         {
           "name": "Tidsfältens kontraktsvakt",
           "status": "ok",
-          "detail": "10 feeds bekräftade skarpt mot appens parsergrenar, 1 friska redan i baslinjen (18 feeds saknas i schemabaslinjen (nya, live-bbox eller >15 MB) — ej täckta)",
+          "detail": "11 feeds bekräftade skarpt mot appens parsergrenar, 9 friska redan i baslinjen (1 feeds saknas i schemabaslinjen (nya, live-bbox eller >15 MB) — ej täckta)",
           "last_modified": null,
           "url": null,
           "kind": "feed",
@@ -4741,7 +4741,7 @@
         {
           "name": "Geometriernas framkomlighet",
           "status": "ok",
-          "detail": "62 feeds bär bara geometri appen kan rita",
+          "detail": "79 feeds bär bara geometri appen kan rita",
           "last_modified": null,
           "url": null,
           "kind": "feed",
@@ -4891,7 +4891,7 @@
         {
           "name": "Bundlar (ålder)",
           "status": "info",
-          "detail": "äldsta 188 d (fr-parcs), 3 utan _meta-datum (de-natur, ienw-ed269, si-aviation) · 3 helt utan datum (de-natur, ienw-ed269, si-aviation) · 40 bundlar totalt",
+          "detail": "äldsta 189 d (fr-parcs), 3 utan _meta-datum (de-natur, ienw-ed269, si-aviation) · 40 bundlar totalt",
           "last_modified": null,
           "url": null,
           "kind": "other",
@@ -4906,7 +4906,7 @@
         {
           "name": "basemap:standard",
           "status": "ok",
-          "detail": "200 OK z10, 15534B image/png",
+          "detail": "200 OK z10, 15471B image/png",
           "last_modified": null,
           "url": null,
           "kind": "upstream",
@@ -4954,1564 +4954,9 @@
           "explain": "Själva bakgrundskartan som appen ritar överläggen på. Vakten hämtar en riktig kartruta och kräver en bild — inte en vattenstämpel eller ett nyckelkrav. Fäller den ser användarna en förstörd karta (som CARTO:s \"API KEY REQUIRED\" 2026-09-03); adresserna byts i countries.json (Gist) utan app-release."
         }
       ]
-    },
-    {
-      "title": "Deep content-validering",
-      "checks": [
-        {
-          "name": "AIP-SUP innehåll",
-          "status": "ok",
-          "detail": "75 SUPs, schema OK, 24 drönar (32%)",
-          "last_modified": null,
-          "url": null,
-          "kind": "other"
-        },
-        {
-          "name": "AIP-SUP-portaler (länkröta)",
-          "status": "ok",
-          "detail": "17 portal-länkar svarar (403/WAF räknas levande)",
-          "last_modified": null,
-          "url": null,
-          "kind": "other"
-        },
-        {
-          "name": "Aerodromes innehåll",
-          "status": "ok",
-          "detail": "204 fält, alla med icao+lat+lon",
-          "last_modified": null,
-          "url": null,
-          "kind": "other"
-        },
-        {
-          "name": "AIP-SUP scraper",
-          "status": "ok",
-          "detail": "scraper=78, gist=75 (Δ=3)",
-          "last_modified": null,
-          "url": null,
-          "kind": "other"
-        },
-        {
-          "name": "AIP-SUP datum-sanity",
-          "status": "ok",
-          "detail": "alla 75 validFrom inom rimligt fönster",
-          "last_modified": null,
-          "url": null,
-          "kind": "other"
-        },
-        {
-          "name": "Regulations-drift (sample)",
-          "status": "warn",
-          "detail": "hash-ändringar i: SE, DE",
-          "last_modified": null,
-          "url": null,
-          "kind": "other"
-        }
-      ]
-    },
-    {
-      "title": "Schemavakt (GeoJSON-struktur)",
-      "checks": [
-        {
-          "name": "🇱🇺 LU · lu-zones",
-          "status": "warn",
-          "detail": "schema-drift: nya fält: activity, applicability, conditions, ed269_identifier, email, end_time, lowerLimit, lowerRef, phone, siteUrl, sketch, start_time, upperRef — AI: Flödet har fått ett betydligt rikare egenskapsschema där tretton nya fält tillkommit (activity, applicability, conditions, ed269_identifier, email, end_time, lowerLimit, lowerRef, phone, siteUrl, sketch, start_time, upperRef), samtidigt som geometrin fortfarande är Polygon och antalet features sjunkit från 47 till 43. Notera särskilt att det tidigare fältet identifier nu verkar ha fått en parallell i ed269_identifier: i det nya exemplet bär identifier zonnamnet (EL-UAS-S16) medan ed269_identifier bär zonkoden (SPECI16), vilket i det gamla exemplet låg i identifier — fälten kan alltså ha omfördelats. Den mest sannolika orsaken är en uppströms formatändring där leverantören anpassat feeden mot ED-269-standarden med tidsfönster (start_time/end_time, applicability), höjdreferenser (lowerRef/upperRef, lowerLimit) och kontaktuppgifter. Konsekvensen är att parsern bör fungera för de gamla nycklarna som finns kvar, men höjdintervall och aktiveringstider kan misstolkas om lowerLimit/ref inte hanteras, och om parsern läser zon-ID:t från identifier kan koderna nu bli felaktiga; de fyra färre zonerna kan dessutom försvinna från kartan, men utan detaljerad diff går orsaken till bortfallet inte att fastställa här.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/lu-zones.geojson?cb=20260611a",
-          "kind": "other"
-        },
-        {
-          "name": "🇸🇮 SI · si-aviation",
-          "status": "info",
-          "detail": "ny feed — baseline etablerad (54 features, 11 fält)",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/si-aviation.geojson?cb=20260805a",
-          "kind": "other"
-        },
-        {
-          "name": "🇸🇮 SI · si-nature",
-          "status": "info",
-          "detail": "ny feed — baseline etablerad (461 features, 6 fält)",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/si-nature.geojson?cb=20260805a",
-          "kind": "other"
-        },
-        {
-          "name": "🇨🇭 CH · luftfahrthindernis",
-          "status": "ok",
-          "detail": "14471 features, 16 fält, LineString — oförändrat schema",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/ch-luftfahrthindernis.geojson?v=20260605c",
-          "kind": "other"
-        },
-        {
-          "name": "🇨🇭 CH · ch-ctr",
-          "status": "ok",
-          "detail": "18 features, 12 fält, MultiPolygon — oförändrat schema",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/ch-ctr.geojson",
-          "kind": "other"
-        },
-        {
-          "name": "🇨🇭 CH · ch-tma",
-          "status": "ok",
-          "detail": "90 features, 12 fält, MultiPolygon — oförändrat schema",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/ch-tma.geojson",
-          "kind": "other"
-        },
-        {
-          "name": "🇨🇭 CH · ch-cta",
-          "status": "ok",
-          "detail": "2 features, 12 fält, MultiPolygon — oförändrat schema",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/ch-cta.geojson",
-          "kind": "other"
-        },
-        {
-          "name": "🇨🇭 CH · ch-uas-aktivitaetszonen",
-          "status": "warn",
-          "detail": "schema-drift: nya fält: uas_information_only; feature-antal: 73 → 34 (-53%) — AI: Strukturen är i stort oförändrad men ett nytt booleskt fält, uas_information_only, har tillkommit medan alla tidigare egenskapsnycklar och geometrytypen MultiPolygon finns kvar. Samtidigt har feature-antalet nästan halverats från 73 till 34, och datumfälten enddatetime och startdatetime verkar nu förekomma utan tidsdel (t.ex. \"2027-02-01\" istället för \"2026-10-01T22:00:00\"), vilket tyder på en ändring uppströms där dataseten har uppdaterats med nya zoner och ett nytt informationsattribut, möjligen med delvis annorlunda datumformatering. Den mest sannolika orsaken är en uppströmsuppdatering från källan (geo.admin.ch/BAZL) snarare än ett byte av fältnamn.\n\nFör parsern bör inget av de befintliga attributen sluta resolva eftersom nycklarna är intakta, men det nya fältet uas_information_only ignoreras tills det hanteras uttryckligen, och datumparsningen av start-/enddatetime kan behöva tåla både format med och utan tidsdel. Den stora minskningen i feature-antal innebär att många zoner försvinner från kartan — kontrollera om detta är en legitim uppdatering eller ett trunkerat/ofullständigt dataset.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/ch-uas-aktivitaetszonen.geojson",
-          "kind": "other"
-        },
-        {
-          "name": "🇨🇭 CH · ch-jagdbanngebiete",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: flaeche_ha, gebietsname, objektnummer, refobjblatt, typ_de, typ_en, typ_fr, typ_it; nya fält: key_name, key_obj, name, typ; feature-antal: 114 → 43 (-62%) — AI: Geometrin är oförändrad (MultiPolygon), men egenskapsschemat har byggts om: fältet gebietsname verkar ha ersatts av name respektive key_name, objektnummer av key_obj, de språkspecifika typfälten (typ_de, typ_en, typ_fr, typ_it) av ett enda typ, och flaeche_ha och refobjblatt har fallit bort helt; dessutom har label ändrat typ från sträng till heltal. Den troligaste orsaken är ett byte av uppströmskälla, vilket även sourceLayer bekräftar (från ch.bafu.bundesinventare-jagdbanngebiete till ch.bafu.schutzgebiete-aulav_jagdbanngebi), så detta är en format-/källändring snarare än en ren omdöpning. För parsern innebär det att alla läsningar av de gamla nyckelnamnen slutar resolva (yta, objektnummer och flerspråkig typtext uteblir), och om label förväntas vara text kan det brytas av att det nu är ett heltal. Feature-antalet har samtidigt fallit från 114 till 43 (-62 %), vilket tyder på ett annat eller ofullständigt dataset och att ett stort antal zoner kan försvinna från kartan.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/ch-jagdbanngebiete.geojson",
-          "kind": "other"
-        },
-        {
-          "name": "🇨🇭 CH · ch-vogelreservate",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: obj_gisflaeche, objnummer, refobjblatt, schutzebene_de, schutzebene_fr, schutzebene_it, schutzkategorie_de, schutzkategorie_fr, schutzkategorie_it, shape_area, teilgebiet; nya fält: key_name, key_obj, typ; geometrityper: MultiPolygon → MultiPolygon, Polygon; feature-antal: 106 → 35 (-67%) — AI: Flera attributfält har försvunnit eller bytt namn: schutzkategorie_de/fr/it och schutzebene_de/fr/it saknas nu och ersätts delvis av det nya fältet typ, objnummer verkar motsvara nya key_obj, medan de rent GIS-relaterade fälten obj_gisflaeche, shape_area, refobjblatt och teilgebiet tagits bort; dessutom är geometrin nu blandad MultiPolygon och Polygon istället för enbart MultiPolygon. Den mest sannolika orsaken är en uppströms formatändring där källlagret bytts (sourceLayer gick från ch.bafu.bundesinventare-vogelreservate till ch.bafu.schutzgebiete-aulav_uebrige), vilket också förklarar att feature-antalet fallit kraftigt från 106 till 35 (-67 %) — ett annat, mindre dataset snarare än bara ett namnbyte. Notera även att label ändrat typ från sträng (platsnamn) till int, vilket tyder på en semantisk förskjutning av fältets innehåll.\n\nFör parsern innebär detta att alla uppslag mot schutzkategorie_*, schutzebene_*, teilgebiet, shape_area, obj_gisflaeche och refobjblatt slutar resolvera, och att label nu ger ett heltal istället för ett namn, vilket kan ge felaktiga etiketter; eftersom två tredjedelar av features saknas är det troligt att många vogelreservat-zoner helt försvinner från kartan.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/ch-vogelreservate.geojson",
-          "kind": "other"
-        },
-        {
-          "name": "🇨🇭 CH · ch-sicherheitszonenplan",
-          "status": "ok",
-          "detail": "52 features, 29 fält, MultiPolygon — oförändrat schema",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/ch-sicherheitszonenplan.geojson",
-          "kind": "other"
-        },
-        {
-          "name": "🇨🇭 CH · ch-schiessanzeigen",
-          "status": "warn",
-          "detail": "schema-drift: nya fält: shootingPeriodsIso — AI: Ett nytt fält, shootingPeriodsIso, har tillkommit vid sidan av det befintliga shootingPeriods, medan antal features (285), geometrityp (MultiPolygon) och övriga nycklar är oförändrade. Den troligaste orsaken är en uppströms formatändring där leverantören lägger till en ISO-formaterad variant av skjuttiderna, sannolikt för att på sikt ersätta det äldre textbaserade formatet. Parsern påverkas inte strukturellt och alla zoner bör fortsätta visas på kartan, men notera att både shootingPeriods och shootingPeriodsIso i detta sample är tomma listor, så om detta gäller alla features kan själva skjuttidsinformationen sakna värden oavsett vilket fält appen läser.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/ch-schiessanzeigen.geojson",
-          "kind": "other"
-        },
-        {
-          "name": "🇸🇰 SK · sk-zones",
-          "status": "warn",
-          "detail": "schema-drift: nya fält: activity, aip_edition, aip_lateral_raw, aip_vertical_raw, ed269_restriction, end_time, geometry_source, lowerLimit, restricted_overlap, start_time, uom, upperLimit, upperRef, upper_limit_unit, url, vyska_raw; feature-antal: 100 → 314 (+214%) — AI: Feeden har utökats strukturellt: samtliga tidigare fält (_zoneType, authority, dataSource, folder, identifier, message, name) finns kvar, men sexton nya fält har tillkommit, däribland höjdangivelser (lowerLimit, upperLimit, upperRef, uom, upper_limit_unit, vyska_raw), tidsfönster (start_time, end_time), samt metadata som aip_edition, ed269_restriction och geometry_source. Samtidigt har feature-antalet ökat kraftigt från 100 till 314, medan geometrityp fortfarande enbart är Polygon. Den mest sannolika orsaken är en uppström formatändring där leverantören anpassat sig till ED-269/aktuell AIP-edition och därmed berikat datasetet med höjd- och tidsinformation samt fler zoner — inga fält tycks ha bytt namn, utan nya har lagts till.\n\nFör appens parser bör de befintliga attributen fortsätta resolvera som förut, så inga nuvarande zoner försvinner från kartan; de 214 extra zonerna kommer att dyka upp. De nya fälten kommer dock att ignoreras om parsern inte uppdateras, vilket betyder att höjdgränser och aktiveringstider inte visas trots att de nu finns i feeden.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/sk-zones.geojson?cb=20260611a",
-          "kind": "other"
-        },
-        {
-          "name": "🇸🇰 SK · sk-reservations",
-          "status": "info",
-          "detail": "ny feed — baseline etablerad (4 features, 22 fält)",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/sk-reservations.geojson",
-          "kind": "other"
-        },
-        {
-          "name": "🇳🇱 NL · ienw-ed269",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: ed269_message; nya fält: limitedApplicability, message — AI: Fältet ed269_message verkar ha bytt namn till message, eftersom det försvunna och det nya fältet bär identiskt innehåll (\"OPEN A1/2 toegestaan tot max 30m hoogte\") i exempelfeaturen. Dessutom har ett nytt fält limitedApplicability tillkommit med tidsstämplar (startDateTime), medan ed269_applicability nu bär liknande datumformat istället för tidigare {'permanent': 'YES'} — detta tyder på en uppströms formatändring av källan, troligen en övergång till en nyare ED-269-liknande schemaversion med ändrade fältnamn och tidsbaserad applicerbarhet. Antalet features har ökat marginellt (743 till 749) och geometrin är fortsatt Polygon, så inga zoner bör försvinna från kartan.\n\nPåverkan på parsern är att attribut som läser ed269_message slutar resolva och visar tomma meddelandetexter, samt att logik som tolkar ed269_applicability som {'permanent': 'YES'} kan brytas eftersom datat nu är tidsstämplat; parsern bör uppdateras till att läsa message och hantera limitedApplicability/startDateTime.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/nl-ed269.geojson?cb=20261202a",
-          "kind": "other"
-        },
-        {
-          "name": "🇳🇱 NL · pdok-natura",
-          "status": "warn",
-          "detail": "schema-drift: nya fält: objectid, shapeArea, shapeLen; geometrityper: MultiPolygon, Polygon → MultiPolygon — AI: Feedet har fått tre nya fält (objectid, shapeArea och shapeLen) medan alla tidigare egenskapsnycklar finns kvar, och geometrityperna har gått från en blandning av MultiPolygon och Polygon till enbart MultiPolygon. Antalet features är oförändrat (209), vilket tillsammans med de nya area-/längdfälten och den normaliserade geometrin tyder på en uppströms formatändring där datan exporterats om, troligen via ett GIS-verktyg som lägger till objectid och beräknade mått samt enhetligt kodar alla ytor som MultiPolygon. Eftersom inga befintliga fält bytt namn eller försvunnit bör appens attribut fortsätta lösas som vanligt, och inga zoner väntas falla bort. Om parsern däremot bara accepterade rena Polygon-geometrier kan de tidigare enkel-polygonerna nu behöva hanteras som MultiPolygon för att visas korrekt.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/nl-pdok-natura.geojson?cb=20260827a",
-          "kind": "other"
-        },
-        {
-          "name": "🇳🇱 NL · nl-lvnl-zones",
-          "status": "info",
-          "detail": "ny feed — baseline etablerad (36 features, 10 fält)",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/nl-lvnl-zones.geojson?cb=20261202a",
-          "kind": "other"
-        },
-        {
-          "name": "🇮🇪 IE · primär",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: radius; nya fält: authority, conditions, dataSource, lowerLimit, remark, siteUrl, uom, upperLimit, upperRef; geometrityper: MultiPolygon → MultiPolygon, Polygon — AI: Strukturellt har fältet radius försvunnit samtidigt som ett antal nya fält tillkommit: authority, conditions, dataSource, lowerLimit, remark, siteUrl, uom, upperLimit och upperRef, och geometrierna omfattar nu både MultiPolygon och Polygon medan antalet features minskat från 86 till 82. Det mönstret – där höjdinformation uttrycks som lowerLimit/upperLimit/upperRef/uom istället för radius och där metadatafält som dataSource och authority dyker upp – pekar mot en uppströms formatändring där feedens ED-269-struktur byggts om snarare än ett enkelt namnbyte. Appens parser kommer troligen att sluta hitta radius och eventuell logik som förutsätter enbart MultiPolygon riskerar att missa de nya Polygon-zonerna; de fyra färre features kan innebära att enstaka zoner försvinner från kartan, och nya attribut som höjdgränser och villkor förblir oanvända tills parsern uppdateras.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/ie-ed269.geojson",
-          "kind": "other"
-        },
-        {
-          "name": "🇵🇹 PT · pt-zones",
-          "status": "warn",
-          "detail": "schema-drift: nya fält: contact_email, contact_name, contact_service, email, end_time, lowerLimit, lowerRef, message_en, message_pt, other_reason_info, permanent, phone, purpose, siteUrl, start_time, upperRef — AI: Strukturellt har inga gamla fält försvunnit eller bytt namn; samtliga tidigare nycklar (_zoneType, authority, dataSource, ed269_restriction, identifier, message, name, uom, upperLimit) finns kvar, och geometrin är oförändrat Polygon. Däremot har 16 nya fält tillkommit, bland annat lowerLimit, lowerRef, upperRef, start_time, end_time, permanent, purpose samt flerspråkiga meddelanden (message_en, message_pt) och kontaktuppgifter (contact_email, phone, siteUrl med flera), samtidigt som feature-antalet ökat från 329 till 377. Den troligaste orsaken är en uppgradering av upstream-formatet mot en rikare ED-269-liknande datamodell med höjdreferenser och tidsfönster, inte en avkortning eller omdöpning. Parsern bör fortsätta fungera för befintliga attribut och zoner ska inte försvinna från kartan, men app:en kommer inte automatiskt tolka de nya fälten — höjdbegränsningen kan bli felaktig om lowerLimit/upperRef/lowerRef ignoreras och tidsstyrda zoner (start_time/end_time/permanent) kan visas utan korrekt aktiveringslogik tills parsern utökas.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/pt-zones.geojson?cb=20260611a",
-          "kind": "other"
-        },
-        {
-          "name": "🇮🇸 IS · is-zones",
-          "status": "warn",
-          "detail": "schema-drift: nya fält: lowerLimit, lowerRef, message_en, uom, upperLimit, upperRef, url — AI: Feeden har utökats med sju nya fält (lowerLimit, lowerRef, upperLimit, upperRef, uom, message_en och url), samtidigt som geometrityperna är oförändrade och antalet features ökat från 271 till 284. De befintliga nyckelnamnen finns kvar, men innehållet har flyttat: i sampeln bär \"name\" nu myndighetsnamnet \"Lögreglan á höfuðborgarsvæðinu\" (tidigare \"NFZ-1\"), \"authority\" har bytt till \"Samgöngustofa\", och \"message\" har gått från isländsk till engelsk text — vilket tyder på en uppströms formatändring där fälten omdefinierats snarare än att zoner trunkerats. Troligaste orsaken är att leverantören lagt till höjdgränser (lower/upperLimit med uom/ref) och semantiskt flyttat om innehållet i name/authority/message.\n\nParsern bör fortsätta hitta geometrierna och alla gamla nyckelnamn, så zoner lär inte försvinna från kartan, men attribut som visar zonnamn och meddelandetext kan nu rendera fel värden (myndighetsnamn i stället för identifierare, engelsk text i stället för isländsk), och eventuell höjdinformation i de nya fälten plockas inte upp förrän parsern uppdateras.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/is-zones.geojson?cb=20260611a",
-          "kind": "other"
-        },
-        {
-          "name": "🇪🇪 EE · ee-zones",
-          "status": "warn",
-          "detail": "schema-drift: nya fält: email, end_time, message_et, start_time — AI: Strukturellt har fältuppsättningen utökats med fyra nya nycklar — email, start_time, end_time och message_et (sistnämnda verkar vara en estniskspråkig version av message) — medan geometrityp (Polygon) och övriga kärnfält som identifier, name och limits är oförändrade. Samtidigt har antalet features minskat från 230 till 218, alltså tolv zoner färre. Den mest sannolika orsaken är en uppströmsförändring av feedformatet där kontakt- och tidsinformation samt lokaliserad text lagts till, möjligen kombinerat med ett partiellt eller filtrerat dataset som förklarar de saknade zonerna. Parsern påverkas främst genom att de tolv borttagna zonerna försvinner från kartan; de nya fälten resolverar inte om de inte mappas in, men inga befintliga attribut slutar fungera eftersom alla gamla nycklar utom message finns kvar.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/ee-zones.geojson?cb=20260611a",
-          "kind": "other"
-        },
-        {
-          "name": "🇦🇹 AT · at-zones",
-          "status": "warn",
-          "detail": "schema-drift: nya fält: conditions, ed269_applicability, ed269_legal_basis_url, end_time, lowerLimit, lowerRef, message_en, start_time, upperRef — AI: Strukturellt har flödet utökats med flera nya fält (conditions, ed269_applicability, ed269_legal_basis_url, start_time, end_time, message_en samt höjdfälten lowerLimit, lowerRef och upperRef), samtidigt som feature_count ökat från 241 till 287 och geometrin fortsatt är Polygon. Noterbart är att upperLimit bytt datatyp från int (\"99999\") till sträng (\"UNL\"), och att nya höjdreferenser (AGL via lowerRef/upperRef) nu kompletterar limit-värdena. Detta tyder på en uppströms formatuppgradering mot en mer fullständig ED-269-modell snarare än enbart namnbyten eller trunkering, eftersom alla gamla nycklar finns kvar.\n\nPåverkan på parsern: inga befintliga attribut tappar namn, så zoner bör fortsatt ritas ut, men en parser som förväntar sig heltal i upperLimit kan krascha eller feltolka \"UNL\", och höjd-/tidsvillkor samt engelsk text i de nya fälten kommer inte att visas förrän parsern läser in dem.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/at-zones.geojson?cb=20260611a",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇰 DK · dk-primary",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: lowerLimit, lowerRef, uom, upperLimit, upperRef; nya fält: legalDistanceM, message — AI: De fem höjdfälten lowerLimit, lowerRef, uom, upperLimit och upperRef har försvunnit, samtidigt som de nya fälten legalDistanceM och message tillkommit; notera också att bufferZoneM ändrats från 1 till 1000 i samplet. Den mest sannolika orsaken är en förändring uppströms i feedens format där höjdinformationen tagits bort eller ersatts, kombinerat med att buffert-/avståndsvärden nu anges i meter (legalDistanceM) i stället för som separata gränsvärden. I appens parser slutar därför alla attribut som läser lowerLimit/upperLimit och deras referens- och enhetsfält (lowerRef, upperRef, uom) att resolvera, vilket gör att höjdgränser för zonerna inte längre kan visas. Geometrityperna och feature-antalet (845→885) är i övrigt oförändrade i struktur, så själva zonerna bör fortfarande ritas ut på kartan men utan korrekt höjdinformation.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/dk-primary.geojson?cb=20260604b",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇰 DK · dk-natur",
-          "status": "warn",
-          "detail": "schema-drift: nya fält: seasonEnd, seasonStart, siteUrl — AI: Strukturellt har tre nya fält tillkommit: seasonStart och seasonEnd (med värden som \"02-01\" respektive \"10-31\") samt siteUrl, medan antal features (140), geometrityper och alla tidigare nycklar är oförändrade. Den mest sannolika orsaken är en uppströms formatutökning där säsongsinformationen, som tidigare bara fanns som fritext i Restriktionsperiode_ och conditions, nu även exponeras som strukturerade start/slut-fält, och siteUrl verkar dubblera URL/sourceUrl. Påverkan på parsern är begränsad: inga befintliga attribut slutar resolvera och inga zoner bör försvinna från kartan, men de tre nya fälten ignoreras tills parsern uppdateras för att utnyttja dem. Notera dock att sample-featuren nu har Aktiv \"NEJ\" mot tidigare \"JA\", vilket kan påverka om just den zonen visas som aktiv.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/dk-natur.geojson?cb=20260904a",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇰 DK · dk-gul",
-          "status": "info",
-          "detail": "ny feed — baseline etablerad (61 features, 23 fält)",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/dk-gul.geojson?cb=20260815a",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇰 DK · dk-indudflyv",
-          "status": "info",
-          "detail": "ny feed — baseline etablerad (186 features, 16 fält)",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/dk-indudflyv.geojson?cb=20260815a",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇰 DK · dk-jernbane",
-          "status": "info",
-          "detail": "ny feed — baseline etablerad (44 features, 8 fält)",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/dk-jernbane.geojson?cb=20260815a",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇰 DK · dk-veje70",
-          "status": "info",
-          "detail": "ny feed — baseline etablerad (525 features, 7 fält)",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/dk-veje70.geojson?cb=20260815a",
-          "kind": "other"
-        },
-        {
-          "name": "🇷🇴 RO · ro-zones",
-          "status": "warn",
-          "detail": "schema-drift: nya fält: borderOpacity, contact, fillOpacity — AI: Tre nya fält har tillkommit i ro-zones: borderOpacity och fillOpacity (båda float) samt contact (sträng med telefonnummer till ROMATSA), medan alla tidigare fält, geometrityper (Polygon) och antalet features (1272) är oförändrade. Den mest sannolika orsaken är en additiv uppströmsändring där leverantören lagt till stilattribut (opacitet för kantlinje/fyllning) och en separat kontaktuppgift, utan att något befintligt fält bytt namn eller tagits bort. Påverkan på parsern bör vara minimal: inga existerande attribut slutar resolva och inga zoner försvinner från kartan, men den nya contact-informationen och opacitetsvärdena kommer inte att användas förrän parsern uttryckligen läser in dem.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/ro-zones.geojson?cb=20260827a",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇪 DE · de-kontrollzonen",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit, upper_limit_alt_ref, upper_limit_altitude, upper_limit_unit; nya fält: lower_limit_ft_msl, lower_limit_m_agl, type_code_detail, upper_limit_ft_msl; geometrityper: Polygon → MultiPolygon, Polygon; feature-antal: 69 → 143 (+107%) — AI: Höjdfälten har strukturerats om: det tidigare trippelmönstret lower_limit_alt_ref/lower_limit_altitude/lower_limit_unit (och motsvarande upper_limit-fält) har ersatts av enhetsbundna fält där enhet och referens nu ligger i fältnamnet, det vill säga lower_limit_ft_msl, lower_limit_m_agl och upper_limit_ft_msl, samtidigt som ett nytt type_code_detail tillkommit. Mest sannolik orsak är ett byte av uppströmskälla eller format (external_reference och legal_ref har bytt format, geometrin innehåller nu även MultiPolygon och antalet features mer än fördubblats från 69 till 143), snarare än enbart en omdöpning av enskilda fält. Konsekvensen för parsern är att de gamla höjdattributen slutar att resolvas och att höjdgränser kan bli tomma eller felaktiga om inte ft/MSL respektive m/AGL hanteras separat; dessutom riskerar zoner att försvinna från kartan om parsern bara läser Polygon och inte MultiPolygon.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/de/kontrollzonen.geojson?cb=20260714a",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇪 DE · de-flugbeschraenkungsgebiete",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit, upper_limit_alt_ref, upper_limit_altitude, upper_limit_unit; nya fält: lower_limit_ft_msl, type_code_detail, upper_limit_fl_pa, upper_limit_ft_msl — AI: Höjdangivelserna har byggts om helt: de tidigare tredelade fälten (lower_limit_altitude/lower_limit_unit/lower_limit_alt_ref respektive upper_limit_*) har ersatts av färdignormaliserade fält lower_limit_ft_msl och upper_limit_ft_msl, plus de nya upper_limit_fl_pa och type_code_detail. Den mest sannolika orsaken är en uppströms formatändring där leverantören standardiserat höjder till fot MSL (och flygnivå/tryckhöjd) istället för att skicka råa värden med separata enhets- och referensfält; feature_count (108) och geometrin (Polygon) är oförändrade, så det rör sig inte om ett trunkerat dataset.\n\nKonsekvensen är att parsern tappar alla attribut som läser de gamla lower_limit_*/upper_limit_*-nycklarna, vilket gör att höjdgränserna slutar resolva och troligen visas som tomma eller noll. Zonerna själva bör finnas kvar på kartan eftersom geometri och antal är intakta, men höjdinformationen och ett eventuellt enhetsantagande (tidigare blandat m/ft) måste uppdateras, och upper_limit_fl_pa är i urvalet null.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/de/flugbeschraenkungsgebiete.geojson?cb=20260714a",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇪 DE · de-flughaefen",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit; nya fält: lower_limit_m_agl, type_code_detail — AI: De tre separata fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har försvunnit och ersatts av ett enda fält lower_limit_m_agl, samtidigt som det nya fältet type_code_detail tillkommit. Detta ser ut som en uppströms formatändring där den nedre höjdgränsen har slagits ihop till ett förkodat värde i meter över mark (AGL implicit i fältnamnet), medan referens och enhet inte längre anges explicit. Feature-antalet (63) och geometrityperna (Polygon) är oförändrade, så inga zoner bör försvinna från kartan, men parsern som läser lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit kommer sluta hitta dessa attribut och höjdgränsen slutar därför visas om den inte mappas om till lower_limit_m_agl. Det nya type_code_detail ignoreras tills parsern lär sig läsa det.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/de/flughaefen.geojson?cb=20260714a",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇪 DE · de-flugplaetze",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit; nya fält: lower_limit_m_agl, type_code_detail — AI: De tre separata fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har försvunnit och ersatts av ett enda fält lower_limit_m_agl, och ett nytt fält type_code_detail har tillkommit. Detta ser ut som en strukturell förändring uppströms där den nedre höjdgränsen har slagits ihop till ett förenklat heltalsvärde i meter över mark (AGL), medan enhet och referens nu är underförstådda i fältnamnet; att type_code_detail tillkommit tyder på en utökad formatversion snarare än stympad data, vilket även stöds av att antalet features ökat från 1205 till 1216. Appens parser kommer troligen att sluta hitta höjdbegränsningen eftersom den läser de gamla fältnamnen, så den nedre gränsen kan bli tom eller feltolkas, men själva zonerna bör fortfarande ritas ut eftersom geometrin (Polygon) och övriga nyckelfält är oförändrade.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/de/flugplaetze.geojson?cb=20260714a",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇪 DE · de-temporaere_betriebseinschraenkungen",
-          "status": "warn",
-          "detail": "schema-drift: feature-antal: 29 → 44 (+52%) — AI: Inga strukturella förändringar har inträffat: geometrytypen är fortfarande MultiPolygon och samtliga fjorton egenskapsnycklar (end_time, external_reference, generated_name_de/en, legal_ref, lower_limit_alt_ref/altitude/unit, name, start_time, type_code, upper_limit_alt_ref/altitude/unit) är oförändrade, liksom exempelposten. Den enda skillnaden är att antalet features ökat från 29 till 44 (+52 %), vilket mest sannolikt beror på att källan lagt till nya temporära restriktionszoner och inte på någon formatändring. Parsern bör fortsätta fungera utan problem och inga attribut förväntas sluta lösas; tvärtom tillkommer fler zoner på kartan snarare än att några försvinner.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/de/temporaere_betriebseinschraenkungen.geojson?cb=20260714a",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇪 DE · de-militaerische_anlagen",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit; nya fält: lower_limit_m_agl; geometrityper: Polygon → MultiPolygon, Polygon; feature-antal: 1637 → 904 (-45%) — AI: De tre höjdfälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har tagits bort och ersatts av ett enda fält lower_limit_m_agl, vilket tyder på att den nedre höjdgränsen nu kodas som meter över mark i ett sammanslaget fält i stället för separata värde-, enhets- och referensfält. Samtidigt förekommer nu MultiPolygon utöver Polygon, troligen en uppströms format- eller exportändring, medan feature-antalet fallit från 1637 till 904 (-45 %), vilket kan vara ett avkortat eller ofullständigt dataset. Konsekvensen för parsern är att de gamla höjdattributen slutar resolva och att höjdgränser inte kan tolkas om inte lower_limit_m_agl stöds, samt att zoner med MultiPolygon-geometri kan falla bort om bara Polygon hanteras och att nästan hälften av militärzonerna kan saknas på kartan.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/de/militaerische_anlagen.geojson?cb=20260714a",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇪 DE · de-natur",
-          "status": "ok",
-          "detail": "13847 features, 3 fält, Polygon — oförändrat schema",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/de/natur.geojson?cb=20260714a",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇪 DE · de-natur2000",
-          "status": "ok",
-          "detail": "18667 features, 3 fält, Polygon — oförändrat schema",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/de/natur2000.geojson?cb=20260714a",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇪 DE · de-windkraftanlagen",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit; nya fält: lower_limit_m_agl — AI: De tre separata höjdfälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har tagits bort och ersatts av ett enda sammanslaget fält lower_limit_m_agl, som kombinerar värde, enhet (meter) och referens (AGL) i namnet. Den mest sannolika orsaken är en uppströms formatändring där höjdangivelsen normaliserats till meter över mark istället för att delas upp i tre delar. Parsern kommer sannolikt att sluta hitta de tre gamla attributen och den nedre höjdgränsen slutar därför lösa upp sig tills den läser det nya fältet; eftersom antal features (2576) och geometrityp (Polygon) är oförändrade bör zonerna fortfarande ritas ut på kartan, men med saknad eller felaktig höjdinformation.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/de/windkraftanlagen.geojson?cb=20260714a",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇪 DE · de-freibaeder",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit; nya fält: lower_limit_m_agl — AI: De tre fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har försvunnit och ersatts av ett enda fält lower_limit_m_agl, vilket innebär att den tidigare uppdelade höjdangivelsen (värde, enhet och referens) nu verkar ha slagits ihop till ett numeriskt fält uttryckt i meter över mark. Den mest sannolika orsaken är en uppströms formatändring där höjdrepresentationen normaliserats, inte en trunkerad datamängd, eftersom antalet features till och med ökat från 6600 till 6618 och geometrityperna är oförändrade. Konsekvensen för parsern är att attributen lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit slutar resolva och ger tomma eller null-värden, medan själva zonerna sannolikt fortsatt ritas ut på kartan eftersom geometrin är intakt. Höjdlogiken behöver mappas om till lower_limit_m_agl (med underförstådd enhet meter och referens AGL) för att undre gränsvärden ska visas korrekt igen.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/de/freibaeder.geojson?cb=20260714a",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇪 DE · de-krankenhaeuser",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit; nya fält: lower_limit_m_agl — AI: De tre fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har försvunnit och ersatts av ett enda fält lower_limit_m_agl, som i exemplet bär värdet 0 – det ser ut som att höjdangivelsen slagits samman till ett fält med fast enhet (meter) och fast referens (AGL). Den troliga orsaken är en uppströms formatändring där den tidigare tredelade höjdstrukturen konsoliderats till en förenklad representation, snarare än en ren omdöpning. Geometrityp (Polygon) och antalet features är i stort sett oförändrat (2521 mot 2524), så inga zoner väntas försvinna från kartan. Parsern kommer däremot sluta kunna läsa ut den nedre höjdgränsen eftersom den letar efter de gamla fältnamnen, och måste uppdateras för att läsa lower_limit_m_agl samt anta meter och AGL implicit.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/de/krankenhaeuser.geojson?cb=20260714a",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇪 DE · de-polizei",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit; nya fält: lower_limit_m_agl — AI: De tre fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har tagits bort och ersatts av ett enda fält lower_limit_m_agl, som i exemplet har värdet int:0 — det vill säga den tidigare höjden (altitude), enheten (m) och referensen (AGL) har slagits ihop till ett förkodat meter-över-mark-fält. Den mest sannolika orsaken är en uppströms formatändring där höjdangivelsen normaliserats till en fast enhet och referens i stället för tre separata attribut. Konsekvensen är att parserns uppslag mot lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit slutar fungera och ger tomma värden, medan det nya fältet inte plockas upp alls om det inte mappas in. Geometrin är oförändrad (Polygon) och antalet features har ökat marginellt från 3708 till 3714, så själva zonerna bör fortfarande ritas ut på kartan även om deras höjdgräns kan visas felaktigt.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/de/polizei.geojson?cb=20260714a",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇪 DE · de-sicherheitsbehoerden",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit; nya fält: lower_limit_m_agl — AI: De tre fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har tagits bort och ersatts av ett enda fält lower_limit_m_agl, som i exemplet bär samma värde (int:0) som det tidigare lower_limit_altitude. Detta ser ut som en förändring uppströms där höjdangivelsen har slagits samman till en enhet (meter över mark/AGL) i stället för separata värden för höjd, enhet och referens. Feature-antalet (1922), geometrityp (Polygon) och övriga fält är oförändrade, så inga zoner försvinner från kartan. Däremot slutar parsern få träff på de tre gamla nyckelnamnen, så nedre höjdgräns, enhet och referens kan sluta resolvas om inte parsern uppdateras till att läsa lower_limit_m_agl.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/de/sicherheitsbehoerden.geojson?cb=20260714a",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇪 DE · de-behoerden",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit; nya fält: lower_limit_m_agl — AI: De tre tidigare fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har försvunnit och ersatts av ett enda fält lower_limit_m_agl, som i exemplet bär samma värde (0) men nu kodar både höjd, enhet och referens implicit (meter över mark). Den mest sannolika orsaken är en uppströms formatändring där den uttryckliga höjdangivelsen slagits samman till ett förenklat, enhetsnormaliserat fält. Parsern slutar därmed att kunna läsa ut lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit, så nedre höjdgräns för zonerna kan bli oläsbar eller tolkas som saknad om inte koden uppdateras till lower_limit_m_agl. Geometrin är oförändrad (Polygon), men antalet features har minskat något från 1524 till 1515, vilket kan innebära att ett fåtal zoner fallit bort från kartan.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/de/behoerden.geojson?cb=20260714a",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇪 DE · de-umspannwerke",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit; nya fält: lower_limit_m_agl; geometrityper: Polygon → MultiPolygon, Polygon — AI: De tre fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har tagits bort och ersatts av ett enda fält lower_limit_m_agl, som tycks slå ihop höjdvärde, enhet (meter) och referens (AGL) till en kompakt angivelse. Samtidigt förekommer nu geometrityper av både MultiPolygon och Polygon där tidigare bara Polygon fanns, och antalet features har ökat från 389 till 422, vilket tyder på en uppströms formatändring där datakällan omstrukturerat höjdmodellen och tillåter flerdelade geometrier. Den troliga påverkan är att parsern slutar hitta de gamla höjdattributen och därmed inte kan härleda nedre gräns om den inte uppdateras till det nya fältet. Dessutom riskerar zoner med MultiPolygon-geometri att inte ritas ut om parsern enbart hanterar enkla Polygoner.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/de/umspannwerke.geojson?cb=20260714a",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇪 DE · de-kraftwerke",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit; nya fält: lower_limit_m_agl — AI: De tre fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har tagits bort och ersatts av ett enda fält lower_limit_m_agl, som i exemplet bär samma värde (0) med enhet och referens (meter, AGL) nu inbakade i fältnamnet. Troligaste orsaken är en uppströms formatändring där den tredelade höjdangivelsen slagits ihop till ett förenklat fält med fast enhet och referens, snarare än ren omdöpning av ett enskilt fält. Konsekvensen är att parserns inläsning av lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit slutar matcha och ger tomma värden, vilket gör att nedre höjdgränsen för zonerna inte kan beräknas förrän parsern läser lower_limit_m_agl. Antal features (70) och geometrityp (Polygon) är oförändrade, så själva zonerna bör fortsatt ritas på kartan men riskerar att sakna korrekt höjdgräns.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/de/kraftwerke.geojson?cb=20260714a",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇪 DE · de-justizvollzugsanstalten",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit; nya fält: lower_limit_m_agl — AI: De tre tidigare fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har tagits bort och ersatts av ett enda nytt fält lower_limit_m_agl, som i exemplet har värdet int:0 — alltså verkar höjdangivelsen ha slagits ihop till ett fält med fast enhet (meter) och referens (AGL) inbyggd i namnet. Den mest sannolika orsaken är en förändring i uppströmsformatet där höjdinformationen omstrukturerats, inte ett trunkerat dataset, eftersom antalet features är oförändrat (353) och geometrin fortfarande är Polygon. Konsekvensen är att parserns uppslag av lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit slutar fungera, så den nedre höjdgränsen kan bli oläsbar eller saknas tills parsern läser lower_limit_m_agl i stället; zonerna själva bör dock finnas kvar på kartan eftersom geometri och antal är intakta.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/de/justizvollzugsanstalten.geojson?cb=20260714a",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇪 DE · de-diplomatische_vertretungen",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit; nya fält: lower_limit_m_agl — AI: De tre fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har försvunnit och ersatts av ett enda fält lower_limit_m_agl, som i exemplet bär värdet int:0 — alltså tycks den tidigare höjden, höjdreferensen (AGL) och enheten (m) ha slagits ihop till ett förkodat fält i meter över mark. Den mest sannolika orsaken är en förändring i formatet uppströms där höjdangivelsen normaliserats, inte en trunkering, eftersom feature_count till och med ökat något (303 till 305) och geometrin fortsatt är Polygon. Konsekvensen är att parserns uppslag mot lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit slutar matcha och ger tomma värden, så nedre höjdgränsen måste nu läsas från lower_limit_m_agl. Zonerna bör fortfarande ritas ut på kartan eftersom geometri och antal är intakta, men höjdinformationen riskerar att visas fel eller saknas tills parsern uppdateras.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/de/diplomatische_vertretungen.geojson?cb=20260714a",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇪 DE · de-internationale_organisationen",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit; nya fält: lower_limit_m_agl — AI: De tre fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har försvunnit och ersatts av ett enda fält lower_limit_m_agl, som i exemplet bär samma värde (int:0) som den tidigare lower_limit_altitude. Detta ser ut som en konsolidering uppströms där höjdreferens (AGL) och enhet (meter) nu bakats in i fältnamnet istället för att anges separat, alltså en förändring av källans format snarare än en ren omdöpning. Parsern slutar sannolikt att hitta de tre gamla nyckelnamnen för undre höjdgräns och måste läsa lower_limit_m_agl istället, annars riskerar undre gränsen att bli tom; geometrin är oförändrad (Polygon) och antalet features ökade från 59 till 61, så zonerna bör inte försvinna från kartan.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/de/internationale_organisationen.geojson?cb=20260714a",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇪 DE · de-labore",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit; nya fält: lower_limit_m_agl — AI: De tre tidigare fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har tagits bort och ersatts av ett enda nytt fält lower_limit_m_agl, som i exempelfeaturen bär samma värde (int:0) med enheten meter och referensen AGL nu inbakade i fältnamnet. Sannolik orsak är en uppströms formatändring där den tredelade höjdangivelsen slagits ihop till ett förenklat, enhetsnormaliserat fält; feature_count (4) och geometrityp (Polygon) är oförändrade, så datamängden verkar komplett och inte trunkerad. Konsekvensen är att parserns uppslag mot lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit slutar fungera och ger tomma höjdvärden om inte parsern uppdateras till lower_limit_m_agl. Zonerna bör dock fortsatt ritas ut på kartan eftersom geometrin och övriga nyckelfält är intakta.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/de/labore.geojson?cb=20260714a",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇪 DE · de-seewasserstrassen",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit; nya fält: lower_limit_m_agl — AI: De tre separata fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har försvunnit och ersatts av ett enda fält lower_limit_m_agl, vilket tyder på att höjdinformationen slagits samman till ett konsoliderat fält där enhet (meter) och referens (AGL) nu är inbakade i fältnamnet istället för att anges explicit. Den troligaste orsaken är en förändring i uppströmsformatet där den nedre höjdgränsens kodning gjorts om. Parsern kommer sannolikt att sluta hitta de tre gamla fälten och därmed misslyckas med att läsa ut nedre höjdgräns, enhet och referens om den inte uppdateras för det nya fältet. Dessutom har antalet features minskat från 14 till 12, så två zoner kan ha försvunnit från kartan.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/de/seewasserstrassen.geojson?cb=20260714a",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇪 DE · de-schifffahrtsanlagen",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit; nya fält: lower_limit_m_agl — AI: De tre fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har försvunnit och ersatts av ett enda fält lower_limit_m_agl, som i exemplet bär samma värde (0) med enhet och referens (meter AGL) inbakade i fältnamnet. Den troligaste orsaken är en uppströms formatförändring där den undre höjdgränsen konsoliderats till en förutbestämd enhet och referens istället för tre separata attribut. Feature-antalet (437) och geometrityperna (Polygon) är oförändrade, så inga zoner bör försvinna från kartan, men parserns läsning av lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit slutar fungera och undre höjdgränsen kommer att sakna värde tills den mappas mot lower_limit_m_agl.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/de/schifffahrtsanlagen.geojson?cb=20260714a",
-          "kind": "other"
-        },
-        {
-          "name": "🇪🇸 ES · es-parques",
-          "status": "warn",
-          "detail": "schema-drift: nya fält: park_name — AI: Ett nytt fält, park_name, har tillkommit medan alla tidigare property-nycklar finns kvar oförändrade; antalet features (27), geometrityperna (MultiPolygon, Polygon) och övriga värden är identiska. Det mest sannolika är en additiv förändring uppströms där leverantören lagt till ett extra namnfält, möjligen för att komplettera eller framtidsersätta befintliga \"Nombre\"/\"Nombre Parque\"/\"name\". Eftersom inga befintliga fält försvunnit eller bytt namn bör appens parser fortsätta lösa samma attribut som tidigare och inga zoner bör falla bort från kartan; det nya park_name ignoreras tills parsern uttryckligen mappar det.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/es-parques.geojson?cb=20260604a",
-          "kind": "other"
-        },
-        {
-          "name": "🇫🇷 FR · fr-drones",
-          "status": "info",
-          "detail": "hoppar — 16 MB > 15 MB-gräns",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/fr-drones.geojson?cb=20260609a",
-          "kind": "other"
-        },
-        {
-          "name": "🇫🇷 FR · zicad",
-          "status": "ok",
-          "detail": "511 features, 8 fält, Polygon — oförändrat schema",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/fr-zicad.geojson",
-          "kind": "other"
-        },
-        {
-          "name": "🇫🇷 FR · fr-parcs",
-          "status": "ok",
-          "detail": "34 features, 36 fält, MultiPolygon, Polygon — oförändrat schema",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/fr-parcs.geojson?cb=20260604b",
-          "kind": "other"
-        },
-        {
-          "name": "🇫🇮 FI · fi-primary",
-          "status": "ok",
-          "detail": "744 features, 14 fält, Polygon — oförändrat schema",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/fi-primary.geojson?cb=20260604a",
-          "kind": "other"
-        },
-        {
-          "name": "🇫🇮 FI · fi-natur",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: lowerLimit, lowerRef, uom, upperLimit, upperRef — AI: De fem höjdrelaterade fälten lowerLimit, lowerRef, upperLimit, upperRef och uom har försvunnit helt ur egenskapsuppsättningen, samtidigt som antalet features minskat från 2099 till 1778. Eftersom inga nya fält tillkommit som ersättning tyder detta inte på en ren omdöpning utan snarare på en förändring i uppströmsformatet där höjdinformationen tagits bort, kombinerat med ett beskuret eller delvis dataset givet de ~321 bortfallna zonerna. I appens parser slutar höjdattributen (undre/övre gräns, referens och enhet) att resolvera och kan falla tillbaka på standardvärden eller null, och de 321 zoner som saknas försvinner från kartan.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/fi-natur.geojson?cb=20260802b",
-          "kind": "other"
-        },
-        {
-          "name": "🇫🇮 FI · fi-permanent",
-          "status": "warn",
-          "detail": "schema-drift: nya fält: authority, authority_url, country, dataSource, identifier, lowerLimit, source, start_time, uom, upperLimit, upperRef, url — AI: Strukturellt har tolv nya fält tillkommit (authority, authority_url, country, dataSource, identifier, lowerLimit, source, start_time, uom, upperLimit, upperRef, url) medan samtliga tidigare fält finns kvar; geometrityp är oförändrad (Polygon) och antalet features har ökat från 233 till 245. Notera att start_time i exemplet speglar samma värde som startDate, vilket tillsammans med nya höjdfält (lowerLimit/upperLimit/upperRef/uom) och metadatafält tyder på en uppströms formatändring där feeden berikats med höjdbegränsningar och källinformation, snarare än en ren namnändring. Eftersom inga gamla nycklar försvunnit bör befintlig parsning av zoner, namn och datum fortsätta fungera och zonerna kvarstå på kartan, men den nya höjd- och myndighetsinformationen (lowerLimit, upperLimit, authority m.fl.) ignoreras tills parsern uppdateras. De tolv extra features kan vara nya zoner eller enbart tillkomna poster — detta kan inte avgöras ur fingeravtrycket.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/fi-permanent.geojson?cb=20260802a",
-          "kind": "other"
-        },
-        {
-          "name": "🇫🇮 FI · fi-temporary",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: lowerLimit; nya fält: end_time, message, start_time — AI: Fältet lowerLimit har försvunnit medan tre nya fält tillkommit: start_time, end_time och message, där start_time respektive end_time i exemplet innehåller samma värden som startDate/endDate och message speglar innehållet i notes. Detta tyder på en uppströms formatändring där tidsfälten dubblerats under nya namn och notes-innehållet speglats till message, snarare än en ren omdöpning, eftersom de gamla fälten startDate, endDate och notes finns kvar. Borttagningen av lowerLimit innebär att zonens nedre höjdgräns inte längre kan resolveras och riskerar att tolkas som noll eller saknad, vilket kan påverka höjdfiltrering i appen. Samtidigt sjönk antalet features från 314 till 299, vilket kan vara en normal variation i tillfälliga zoner men bör bevakas för att utesluta ett trunkerat dataset.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/fi-temporary.geojson?cb=20260802a",
-          "kind": "other"
-        },
-        {
-          "name": "🇫🇮 FI · fi-advisory",
-          "status": "info",
-          "detail": "ny feed — baseline etablerad (41 features, 20 fält)",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/fi-advisory.geojson?cb=20260907a",
-          "kind": "other"
-        },
-        {
-          "name": "🇸🇪 SE · se-natur",
-          "status": "info",
-          "detail": "ny feed — baseline etablerad (6016 features, 7 fält)",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/se-natur.geojson?cb=20260809a",
-          "kind": "other"
-        },
-        {
-          "name": "🇸🇪 SE · se-heliports-aip",
-          "status": "info",
-          "detail": "ny feed — baseline etablerad (5 features, 6 fält)",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/se-heliports-aip.geojson?cb=20260810a",
-          "kind": "other"
-        },
-        {
-          "name": "🇸🇪 SE · se-exes-ctr",
-          "status": "info",
-          "detail": "ny feed — baseline etablerad (4 features, 15 fält)",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/se-exes-ctr.geojson?cb=20260902b",
-          "kind": "other"
-        },
-        {
-          "name": "🇳🇴 NO · primär",
-          "status": "info",
-          "detail": "ny feed — baseline etablerad (445 features, 32 fält)",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/no.geojson?v=11",
-          "kind": "other"
-        },
-        {
-          "name": "🇳🇴 NO · no-nature",
-          "status": "info",
-          "detail": "hoppar — 20 MB > 15 MB-gräns",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/no-nature.geojson?cb=20260802a",
-          "kind": "other"
-        },
-        {
-          "name": "🇳🇴 NO · no-nve-infra",
-          "status": "warn",
-          "detail": "schema-drift: nya fält: _zoneType, authority, dataSource, municipality, name, operator, siteUrl, status, type — AI: Strukturellt har nio nya fält tillkommit (_zoneType, authority, dataSource, municipality, name, operator, siteUrl, status, type) medan samtliga gamla nycklar finns kvar, och flera av de nya speglar befintliga: name motsvarar SaksTittel, operator motsvarar Tiltakshaver, municipality motsvarar Lokalisering och siteUrl motsvarar sakslenke. Den mest sannolika orsaken är ett uppströms formatbyte där feedet berikats med ett normaliserat, app-anpassat fältskikt (_zoneType \"NO_INFRA_NVE\", dataSource \"nve\") ovanpå de råa NVE-/ESRI-fälten, snarare än en ren namnändring. Eftersom inga gamla fält försvunnit bör parsern fortsätta fungera, men den missar nu de standardiserade fälten om den bara läser de gamla nycklarna; feature_count har dessutom minskat från 36 till 35, så en zon kan ha fallit bort från kartan.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/no-nve-infra.geojson?cb=20260604a",
-          "kind": "other"
-        },
-        {
-          "name": "🇳🇴 NO · no-nsm-sensor",
-          "status": "info",
-          "detail": "ny feed — baseline etablerad (157 features, 13 fält)",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/no-nsm-sensor.geojson",
-          "kind": "other"
-        },
-        {
-          "name": "🇺🇸 US · primär",
-          "status": "info",
-          "detail": "hoppar — 17 MB > 15 MB-gräns",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/us.geojson",
-          "kind": "other"
-        },
-        {
-          "name": "🇺🇸 US · nps",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: remark, upperLimit — AI: Två egenskapsfält har försvunnit i den nya versionen: remark och upperLimit är borttagna, medan geometrityperna (Polygon och MultiPolygon) är oförändrade och antalet features endast minskat marginellt från 442 till 437. Den mest sannolika orsaken är en förändring uppströms där dessa fält tagits bort eller slagits ihop med andra, vilket också antyds av att innehållet i conditions och siteUrl har ändrat karaktär. För appens parser innebär det att attributen remark och upperLimit inte längre går att lösa upp och därför blir tomma, vilket särskilt påverkar höjdbegränsningen (upperLimit); zonerna själva bör dock fortsätta ritas ut på kartan eftersom geometrin är intakt.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/us-nps.geojson",
-          "kind": "other"
-        },
-        {
-          "name": "🇺🇸 US · classes",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: remark; geometrityper: MultiPolygon, Polygon → Polygon — AI: Fältet remark har tagits bort helt, och geometrityperna har reducerats från både MultiPolygon och Polygon till enbart Polygon; samtidigt verkar remarkens innehåll ha flyttats in i conditions (jämför gamla conditions \"See UASFM grid...\" mot nya \"Class B controlled airspace...\" som liknar den gamla remark-texten). Antalet features är oförändrat (1798), vilket tyder på en uppströms formatändring där tidigare MultiPolygon-geometrier konverterats till Polygon och fältet remark slagits ihop med eller ersatts av conditions, snarare än ett trunkerat dataset. Parsern slutar sannolikt resolva attributet remark (blir null/saknas), och om parsern förväntar sig MultiPolygon kan vissa zoner med sammansatt geometri felritas eller försvinna från kartan; dessutom har conditions nu ett annat innehåll än tidigare, vilket kan påverka texter som visas för användaren.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/us-classes.geojson",
-          "kind": "other"
-        },
-        {
-          "name": "🇺🇸 US · sua",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: remark; geometrityper: MultiPolygon, Polygon → Polygon — AI: Fältet remark har tagits bort helt ur egenskaperna, och geometrierna som tidigare innehöll både MultiPolygon och Polygon består nu enbart av Polygon; samtidigt har antalet features ökat marginellt från 1498 till 1501. Den troligaste orsaken är en uppströmsförändring i FAA-feeden där tidigare MultiPolygon-zoner delats upp i separata Polygon-features (vilket förklarar det högre antalet) och där remark-fältet slopats, möjligen sammanslaget med conditions som nu har annan textformulering. Konsekvensen är att parsern inte längre kan slå upp remark-attributet (det blir tomt/null i gränssnittet), medan logik som förutsätter MultiPolygon-geometri bör ses över; själva zonerna bör dock fortsatt visas på kartan eftersom identifier, name och geometri finns kvar.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/us-sua.geojson",
-          "kind": "other"
-        },
-        {
-          "name": "🇺🇸 US · heliports",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: remark — AI: Fältet remark saknas i den nya fingeravtrycket, och dess tidigare innehåll (\"Hospital helipad · FAA ID: AK38 · Privat\") återfinns nu i fältet conditions, vars gamla text (\"FAA does NOT mandate a specific buffer d\") försvunnit; samtidigt har siteUrl bytt värde. Detta pekar mot en uppströms formatändring där remark tagits bort och conditions återanvänts för att bära remark-texten, snarare än en ren omdöpning. Parsern kommer sluta hitta attributet remark och istället läsa helipad-beskrivningen under conditions, vilket kan förvränga visade villkorstexter; feature-antalet sjönk marginellt (1636 → 1635), så enstaka zon kan ha fallit bort men geometrin (Point) är oförändrad och zonerna bör i huvudsak finnas kvar på kartan.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/us-heliports.geojson",
-          "kind": "other"
-        },
-        {
-          "name": "🇺🇸 US · dc-sfra",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: remark — AI: Fältet remark har tagits bort från egenskaperna, medan övriga nycklar, geometrityp (Polygon) och antalet features (1) är oförändrade. Innehållet i remark verkar delvis ha flyttats över till conditions, som nu innehåller den regelhänvisning till 14 CFR part 93 subpart V som tidigare låg i remark — detta pekar på en mindre uppströms formatändring där informationen omfördelats snarare än ett namnbyte eller geometriändring. Observera även att upperLimit ändrats från \"18,000 ft MSL\" till \"18000 ft MSL\" (borttaget tusentalskomma), vilket kan störa parsning om värdet tolkas som text med specifikt format. Den sannolika effekten är att attributet remark slutar resolvas och visas som tomt i appen, men själva zonen bör fortsatt ritas ut på kartan eftersom geometrin och identifierande fält är intakta.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/us-dc-sfra.geojson",
-          "kind": "other"
-        },
-        {
-          "name": "🇺🇸 US · nsufr",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: remark; geometrityper: MultiPolygon, Polygon → Polygon — AI: Fältet remark har försvunnit helt ur egenskapsuppsättningen, och geometrityperna har reducerats från MultiPolygon och Polygon till enbart Polygon. Antalet features är oförändrat (5), vilket pekar på en uppströms formatjustering snarare än ett trunkerat dataset — troligen att remark-fältet tagits bort och att tidigare MultiPolygon-geometrier nu kodas som enskilda Polygon. Dessutom har lowerLimit i exemplet ändrat värdenotation från \"Surface\" till \"GND\", vilket kan vara en värdekodningsändring.\n\nKonsekvensen är att parserns remark-attribut slutar lösas upp och blir tomt, medan zonerna i sig bör fortsätta ritas ut eftersom Polygon stöds; om parsern specifikt förväntar sig MultiPolygon-struktur kan dock enstaka zoner falla bort. Om lowerLimit tolkas mot en fast värdelista bör mappningen för \"GND\" verifieras.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/us-nsufr.geojson",
-          "kind": "other"
-        },
-        {
-          "name": "🇺🇸 US · nsufr-fulltime",
-          "status": "info",
-          "detail": "ny feed — baseline etablerad (2234 features, 10 fält)",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/us-nsufr-fulltime.geojson",
-          "kind": "other"
-        },
-        {
-          "name": "🇺🇸 US · wildlife-refuges",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: remark — AI: Egenskapsfältet \"remark\" har tagits bort helt ur feeden, medan övriga nycklar är oförändrade; samtidigt har siteUrl bytt målformat från fws.gov till ecfr.gov och antalet features sjunkit från 1094 till 1085. Den mest sannolika orsaken är en uppströmsändring i datakällan där fältet remark utgått och länkarna pekats om, snarare än en ren namnbyte, eftersom inget nytt ersättande fält tillkommit. Konsekvensen för parsern är att alla referenser till remark slutar resolvera och kan bli tomma eller ge fel, medan geometrityperna (MultiPolygon/Polygon) är intakta så zonerna i sig bör fortsatt ritas ut. De nio features som försvunnit innebär dock att ett fåtal refugzoner kan saknas på kartan.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/us-wildlife-refuges.geojson",
-          "kind": "other"
-        },
-        {
-          "name": "🇺🇸 US · fria",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: remark — AI: Fältet remark har tagits bort från egenskaperna, medan alla övriga nycklar (authority, conditions, dataSource, identifier, licenseId, lowerLimit, name, siteUrl, type, upperLimit) kvarstår oförändrade och geometrin fortfarande är Polygon. Eftersom antalet features samtidigt ökat från 2688 till 2771 pekar detta mot en uppströms uppdatering av datakällan där remark-fältet slopats, snarare än ett trunkerat eller partiellt dataset. Konsekvensen är att parsern inte längre kan slå upp remark-attributet (eventuella beskrivningstexter eller tilläggsinfo försvinner), men zonerna själva bör fortsätta ritas ut på kartan eftersom geometri och övriga identifierande fält är intakta.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/us-fria.geojson",
-          "kind": "other"
-        },
-        {
-          "name": "🇺🇸 US · rec-sites",
-          "status": "warn",
-          "detail": "schema-drift: fält borttagna: remark — AI: Fältet remark har tagits bort helt ur egenskapsuppsättningen, medan antalet features (2172), geometrityp (Polygon) och övriga nycklar är oförändrade. Den troligaste orsaken är en mindre uppströmsändring i formatet där det beskrivande remark-fältet strukits, vilket även syns i att texterna för authority och conditions har omformulerats något. Påverkan är begränsad: parserns uppslag av remark kommer sluta ge värden och eventuell visning av det beskrivande fältet blir tomt, men eftersom geometri och antal zoner är intakta försvinner inga zoner från kartan.",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/us-rec-sites.geojson",
-          "kind": "other"
-        },
-        {
-          "name": "🇺🇸 US · us-wilderness",
-          "status": "info",
-          "detail": "ny feed — baseline etablerad (757 features, 9 fält)",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/us-wilderness.geojson",
-          "kind": "other"
-        },
-        {
-          "name": "🇺🇸 US · noaa-sanctuaries",
-          "status": "info",
-          "detail": "ny feed — baseline etablerad (7 features, 11 fält)",
-          "last_modified": null,
-          "url": "https://pappilappi.com/airspace/us-noaa-sanctuaries.geojson",
-          "kind": "other"
-        }
-      ]
-    },
-    {
-      "title": "AI-granskning",
-      "checks": [
-        {
-          "name": "🇱🇺 LU · datakälla",
-          "status": "ok",
-          "detail": "AI: ok — Luftfartsmyndighetens drönarsida med registrering, UAS-zoner, utbildning och kontaktuppgifter — korrekt resurs",
-          "last_modified": null,
-          "url": "https://dac.gouvernement.lu/en/drones.html",
-          "kind": "other"
-        },
-        {
-          "name": "🇱🇺 LU · DAC — Réglementation des drones",
-          "status": "ok",
-          "detail": "AI: ok — Officiell DAC-sida om drönare med registrering, geozoner, UAS och kontaktadresser - förväntat innehåll.",
-          "last_modified": null,
-          "url": "https://dac.gouvernement.lu/fr/drones.html",
-          "kind": "other"
-        },
-        {
-          "name": "🇱🇺 LU · DAC — S'enregistrer comme exploitant",
-          "status": "ok",
-          "detail": "AI: ok — Fullständig text om registrering av UAS-exploitant hos luxemburgska DAC, matchar förväntat innehåll",
-          "last_modified": null,
-          "url": "https://dac.gouvernement.lu/fr/drones/where-when-register.html",
-          "kind": "other"
-        },
-        {
-          "name": "🇱🇺 LU · Geoportail.lu — Carte des drones",
-          "status": "warn",
-          "detail": "AI: misstänkt — Geoportail-portalen visar mängder av kartlager men ingen drönar-/UAS-karta nämns i texten; förväntat drönarinnehåll saknas.",
-          "last_modified": null,
-          "url": "https://g-o.lu/uas",
-          "kind": "other"
-        },
-        {
-          "name": "🇱🇺 LU · DAC — Aperçu des règles",
-          "status": "ok",
-          "detail": "AI: ok — Fullständigt innehåll om DAC:s open-kategoriregler för drönare med underkategorier A1/A2/A3.",
-          "last_modified": null,
-          "url": "https://dac.gouvernement.lu/fr/drones/drones-let-me-fly/categorie-open.html",
-          "kind": "other"
-        },
-        {
-          "name": "🇸🇮 SI · datakälla",
-          "status": "info",
-          "detail": "kunde inte hämtas (RemoteDisconnected: Remote end closed connection without response) — ingen AI-bedömning",
-          "last_modified": null,
-          "url": "https://www.caa.si/geografske-omejitve-za-uas.html",
-          "kind": "other"
-        },
-        {
-          "name": "🇸🇮 SI · CAA Slovenia — Predpisi o dronih",
-          "status": "info",
-          "detail": "kunde inte hämtas (RemoteDisconnected: Remote end closed connection without response) — ingen AI-bedömning",
-          "last_modified": null,
-          "url": "https://www.caa.si/brezpilotni-zrakoplovi.html",
-          "kind": "other"
-        },
-        {
-          "name": "🇸🇮 SI · CAA Slovenia — Registracija operatorja",
-          "status": "ok",
-          "detail": "AI: ok — Innehåller UAS-operatörsregistrering, fjärrpilotutbildning och A1/A3-examen från CAA Slovenia – förväntat innehåll.",
-          "last_modified": null,
-          "url": "https://uas.caa.si",
-          "kind": "other"
-        },
-        {
-          "name": "🇨🇭 CH · datakälla",
-          "status": "ok",
-          "detail": "AI: ok — BAZL:s officiella drönarsida med flygregler, registrering, U-space och geografiska restriktioner.",
-          "last_modified": null,
-          "url": "https://www.bazl.admin.ch/drohnen",
-          "kind": "other"
-        },
-        {
-          "name": "🇨🇭 CH · FOCA — Als Betreiber registrieren",
-          "status": "ok",
-          "detail": "AI: ok — Giltig FOCA/BAZL-sida om registrering som drönaroperatör med UAS-betreibernummer och DLIS-anvisningar.",
-          "last_modified": null,
-          "url": "https://www.bazl.admin.ch/de/registrierung-drohnenbetreiber",
-          "kind": "other"
-        },
-        {
-          "name": "🇨🇭 CH · Swiss Dronemap — Luftraumkarte",
-          "status": "ok",
-          "detail": "AI: ok — Innehåller drönarkarta, NFZ, DABS, EASA-regler och flygrestriktioner för Schweiz — förväntat innehåll.",
-          "last_modified": null,
-          "url": "https://www.swiss-dronemap.ch",
-          "kind": "other"
-        },
-        {
-          "name": "🇨🇭 CH · FOCA — Regelübersicht",
-          "status": "ok",
-          "detail": "AI: ok — Giltig FOCA/BAZL-sida med detaljerade flygregler för drönare (offene Kategorie, A1/A2/A3, Remote ID).",
-          "last_modified": null,
-          "url": "https://www.bazl.admin.ch/de/flugregeln-drohnen",
-          "kind": "other"
-        },
-        {
-          "name": "🇸🇰 SK · datakälla",
-          "status": "ok",
-          "detail": "AI: ok — Slovakiens transportmyndighets drönarsida med geo-zoner, UAS-kategorier och registrering – korrekt innehåll.",
-          "last_modified": null,
-          "url": "https://letectvo.nsat.sk/en/unmanned-aviation/news/",
-          "kind": "other"
-        },
-        {
-          "name": "🇸🇰 SK · Zemepisné oblasti UAS — Dopravný úrad",
-          "status": "ok",
-          "detail": "AI: ok — Sidan visar UAS zemepisné oblasti med KML-fil och drönarinnehåll från Dopravný úrad, som förväntat.",
-          "last_modified": null,
-          "url": "https://letectvo.nsat.sk/bezpilotne-letectvo/zemepisne-oblasti-uas/",
-          "kind": "other"
-        },
-        {
-          "name": "🇸🇰 SK · Dopravný úrad — Predpisy pre drony",
-          "status": "ok",
-          "detail": "AI: ok — Fullständigt drönarinnehåll: UAS-kategorier, CTR-koordinering, pilotprov och SORA – från Dopravný úrad.",
-          "last_modified": null,
-          "url": "https://letectvo.nsat.sk/bezpilotne-letectvo/",
-          "kind": "other"
-        },
-        {
-          "name": "🇸🇰 SK · Dopravný úrad — Registrácia prevádzkovateľa",
-          "status": "ok",
-          "detail": "AI: ok — Full slovakisk text om UAS-registrering med poplatky, kategórie och Dopravný úrad-kontakt — korrekt resurs.",
-          "last_modified": null,
-          "url": "https://letectvo.nsat.sk/bezpilotne-letectvo/registracia-prevadzkovatelov-uas/",
-          "kind": "other"
-        },
-        {
-          "name": "🇸🇰 SK · LPS — Mapa vzdušného priestoru",
-          "status": "ok",
-          "detail": "AI: ok — Visar Esri-karta med LPS SR luftrum, VFR Manual och AIP-referenser — förväntad flygkarta",
-          "last_modified": null,
-          "url": "https://gis.lps.sk",
-          "kind": "other"
-        },
-        {
-          "name": "🇸🇰 SK · Dopravný úrad — Prehľad pravidiel",
-          "status": "ok",
-          "detail": "AI: ok — Innehåller detaljerade regler för drönarflygning enligt EU 2019/947, CTR-krav och förletsförberedelser — förväntat innehåll.",
-          "last_modified": null,
-          "url": "https://letectvo.nsat.sk/bezpilotne-letectvo/podmienky-vykonania-letu/",
-          "kind": "other"
-        },
-        {
-          "name": "🇳🇱 NL · datakälla",
-          "status": "ok",
-          "detail": "AI: ok — Officiell nederländsk sida med drönarregler, registrering, vliegbewijs och luftrumsnyheter.",
-          "last_modified": null,
-          "url": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/drone",
-          "kind": "other"
-        },
-        {
-          "name": "🇳🇱 NL · ILT — Droneregels",
-          "status": "ok",
-          "detail": "AI: ok — Innehåller fullständiga droneregler från ILT: risiconiveaus, categorie open/specifiek/gecertificeerd, vergunningen och EASA-info.",
-          "last_modified": null,
-          "url": "https://www.ilent.nl/onderwerpen/luchtvaart/drones-en-modelvliegtuigen",
-          "kind": "other"
-        },
-        {
-          "name": "🇳🇱 NL · RDW — Registreren als exploitant",
-          "status": "ok",
-          "detail": "AI: ok — Giltig RDW-drönarsida med exploitantnummer, vliegbewijs och registrering.",
-          "last_modified": null,
-          "url": "https://www.rdw.nl/drone",
-          "kind": "other"
-        },
-        {
-          "name": "🇳🇱 NL · ILT — Overzicht van de regels",
-          "status": "ok",
-          "detail": "AI: ok — Innehåller ILT-text om drönarregler och riskkategorier (open/specifiek/gecertificeerd), matchar förväntat innehåll",
-          "last_modified": null,
-          "url": "https://www.ilent.nl/onderwerpen/luchtvaart/drones-en-modelvliegtuigen/regels-voor-drones",
-          "kind": "other"
-        },
-        {
-          "name": "🇮🇪 IE · datakälla",
-          "status": "ok",
-          "detail": "AI: ok — Officiell IAA-sida med omfattande drönarinnehåll: drone operator registration, UAS geographic zones, drone training, airspace.",
-          "last_modified": null,
-          "url": "https://www.iaa.ie/general-aviation/drones",
-          "kind": "other"
-        },
-        {
-          "name": "🇮🇪 IE · IAA — Register as operator",
-          "status": "ok",
-          "detail": "AI: ok — Navigationen innehåller drönarregistrering (drone operator registration) och IAA-flyginnehåll, matchar förväntad resurs.",
-          "last_modified": null,
-          "url": "https://www.iaa.ie/general-aviation/drones/drone-register",
-          "kind": "other"
-        },
-        {
-          "name": "🇮🇪 IE · IAA — Geographical zones map",
-          "status": "ok",
-          "detail": "AI: ok — Navigationen innehåller UAS geographic zones och drönarsektioner, förväntat IAA-innehåll.",
-          "last_modified": null,
-          "url": "https://www.iaa.ie/general-aviation/drones/uas-geographic-zones",
-          "kind": "other"
-        },
-        {
-          "name": "🇮🇪 IE · SafeDrone — Airspace map",
-          "status": "ok",
-          "detail": "AI: ok — Innehåller drönar-/airspace-zoner, IAA-data, NOTAM och UF101 — matchar förväntad airspace map",
-          "last_modified": null,
-          "url": "https://geozone.safedrone.ie/",
-          "kind": "other"
-        },
-        {
-          "name": "🇵🇹 PT · datakälla",
-          "status": "info",
-          "detail": "kunde inte hämtas (HTTP 403 Forbidden) — ingen AI-bedömning",
-          "last_modified": null,
-          "url": "https://www.anac.pt/vPT/Generico/drones/legislacao_regulamentacao_uas/Paginas/LegislacaoeRegulamentacaoEspecifica.aspx",
-          "kind": "other"
-        },
-        {
-          "name": "🇵🇹 PT · ANAC — Mapa de geozonas UAS",
-          "status": "ok",
-          "detail": "AI: ok — Innehåller ANAC:s UAS-geozoner, kartfilter och no-fly zones enligt förväntat.",
-          "last_modified": null,
-          "url": "https://dnt.anac.pt/",
-          "kind": "other"
-        },
-        {
-          "name": "🇵🇹 PT · ANAC — Registar como operador",
-          "status": "info",
-          "detail": "kunde inte hämtas (HTTP 403 Forbidden) — ingen AI-bedömning",
-          "last_modified": null,
-          "url": "https://www.anac.pt/vPT/Generico/drones/registo_uas/Paginas/OperadoresdeUAS.aspx",
-          "kind": "other"
-        },
-        {
-          "name": "🇵🇹 PT · NAV Portugal — Informação do espaço aéreo",
-          "status": "ok",
-          "detail": "AI: ok — Officiell NAV Portugal-sida om luftrum, flygtrafiktjänst och TMA-omstrukturering – förväntat innehåll.",
-          "last_modified": null,
-          "url": "https://www.nav.pt",
-          "kind": "other"
-        },
-        {
-          "name": "🇵🇹 PT · ANAC — Resumo das regras para drones",
-          "status": "info",
-          "detail": "kunde inte hämtas (HTTP 403 Forbidden) — ingen AI-bedömning",
-          "last_modified": null,
-          "url": "https://www.anac.pt/vPT/Generico/drones/categoria_aberta/Paginas/CategoriaAberta.aspx",
-          "kind": "other"
-        },
-        {
-          "name": "🇵🇹 PT · AAN — Autorização para filmagens aéreas",
-          "status": "ok",
-          "detail": "AI: ok — Giltig AAN-sida om drönare och tillstånd för flygfotografering, med e-AAN och korrekt flygmyndighetsinnehåll.",
-          "last_modified": null,
-          "url": "https://www.aan.pt/subPagina-AAN-001.005.005-aeronaves-nao-tripuladas-drones",
-          "kind": "other"
-        },
-        {
-          "name": "🇮🇸 IS · datakälla",
-          "status": "ok",
-          "detail": "AI: ok — Isländska transportmyndighetens drönarsida med regler, drönarkarta och ansökningar – korrekt resurs",
-          "last_modified": null,
-          "url": "https://island.is/en/o/transport-authority/drones",
-          "kind": "other"
-        },
-        {
-          "name": "🇮🇸 IS · FlyDrone.is — Skráning og A1/A3-próf",
-          "status": "ok",
-          "detail": "AI: ok — Innehåller drönarregistrering, A1/A3, EASA och isländska transportmyndigheten — förväntat innehåll.",
-          "last_modified": null,
-          "url": "https://flydrone.is",
-          "kind": "other"
-        },
-        {
-          "name": "🇮🇸 IS · island.is — Skráning dróna",
-          "status": "warn",
-          "detail": "AI: misstänkt — Visar island.is generella startsida med tjänstekategorier, ingen text om dróna/drönarregistrering som förväntat.",
-          "last_modified": null,
-          "url": "https://island.is",
-          "kind": "other"
-        },
-        {
-          "name": "🇪🇪 EE · datakälla",
-          "status": "ok",
-          "detail": "AI: ok — Officiell estnisk transportmyndighet med utförlig drönarinformation (operatörsregistrering, fjärrpilotcertifikat).",
-          "last_modified": null,
-          "url": "https://transpordiamet.ee/en/drones",
-          "kind": "other"
-        },
-        {
-          "name": "🇪🇪 EE · Transpordiamet – Droonireeglid",
-          "status": "ok",
-          "detail": "AI: ok — Innehåller avsnitt 'droonide lennutamise reeglid' och full drönar-/UAS-meny från Transpordiamet.",
-          "last_modified": null,
-          "url": "https://transpordiamet.ee/lennundus-ja-lennuohutus/droonidmehitamata-ohusoidukid/droonide-lennutamise-reeglid",
-          "kind": "other"
-        },
-        {
-          "name": "🇪🇪 EE · Transpordiamet – Registreeru käitajana",
-          "status": "ok",
-          "detail": "AI: ok — Sidan visar droonide/mehitamata õhusõidukid-innehåll inkl. käitajaks registreerimine, matchar förväntad resurs.",
-          "last_modified": null,
-          "url": "https://transpordiamet.ee/lennundus-ja-lennuohutus/droonidmehitamata-ohusoidukid-mos/kaitajaks-registreerimine",
-          "kind": "other"
-        },
-        {
-          "name": "🇪🇪 EE · Estonian Drone Map (UTM)",
-          "status": "ok",
-          "detail": "AI: ok — Visar estniska UTM-drönarkartan med UAS-zoner, flygregistrering och EANS-villkor samt underhållsnotis",
-          "last_modified": null,
-          "url": "https://utm.eans.ee",
-          "kind": "other"
-        },
-        {
-          "name": "🇪🇪 EE · Transpordiamet – Reeglite ülevaade",
-          "status": "ok",
-          "detail": "AI: ok — Innehåller droonregler och avatud kategooria-sektion från Transpordiamet, matchar förväntat innehåll",
-          "last_modified": null,
-          "url": "https://transpordiamet.ee/avatud-kategooria",
-          "kind": "other"
-        },
-        {
-          "name": "🇦🇹 AT · datakälla",
-          "status": "ok",
-          "detail": "AI: ok — Austro Control dronespace-portalen med drönarregler, registrering, geo-zoner och JSON-filer – förväntat österrikiskt luftrumsinnehåll.",
-          "last_modified": null,
-          "url": "https://www.dronespace.at/",
-          "kind": "other"
-        },
-        {
-          "name": "🇦🇹 AT · Austro Control — Als Betreiber registrieren",
-          "status": "ok",
-          "detail": "AI: ok — Fullständigt registreringsinnehåll för drönaroperatörer med Austro Control-navigation och FAQ, matchar förväntad resurs.",
-          "last_modified": null,
-          "url": "https://www.dronespace.at/registrierung/allgemeine_informationen",
-          "kind": "other"
-        },
-        {
-          "name": "🇦🇹 AT · Dronespace.at — Luftraumkarte",
-          "status": "ok",
-          "detail": "AI: ok — Innehåller Austro Control dronespace-info om luftrum och UAS-regler, förväntad resurs",
-          "last_modified": null,
-          "url": "https://map.dronespace.at",
-          "kind": "other"
-        },
-        {
-          "name": "🇦🇹 AT · Austro Control — Schulung und Prüfungen",
-          "status": "ok",
-          "detail": "AI: ok — Innehåller fullständig info om drohnenführerschein, prüfungar och Austro Control — matchar förväntat innehåll.",
-          "last_modified": null,
-          "url": "https://www.dronespace.at/drohnenfuehrerschein",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇰 DK · datakälla",
-          "status": "ok",
-          "detail": "AI: ok — Innehåller danska drönarregler, dronezoner och Trafikstyrelsens kontaktuppgifter — korrekt resurs.",
-          "last_modified": null,
-          "url": "https://www.droneregler.dk/",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇰 DK · Trafikstyrelsen — Registrér som operatør",
-          "status": "ok",
-          "detail": "AI: ok — Innehållet matchar: Trafikstyrelsens sida om registrering som privat droneoperatør, med fullständig vägledning och kontaktuppgifter.",
-          "last_modified": null,
-          "url": "https://www.droneregler.dk/fritidsdroneflyvning/registrer-dig-som-privat-droneoperatoer",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇰 DK · Droneregler.dk — Kort og regler",
-          "status": "ok",
-          "detail": "AI: ok — Innehåller danska droneregler, dronezoner-kort, droneguide och Trafikstyrelsens kontaktinfo — förväntat innehåll.",
-          "last_modified": null,
-          "url": "https://www.droneregler.dk",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇰 DK · Naviair — Luftrumsinformation",
-          "status": "ok",
-          "detail": "AI: ok — Naviairs officiella sida med flyveledelse, luftrum, droner och aktuella nyheter 2026 – förväntat innehåll.",
-          "last_modified": null,
-          "url": "https://www.naviair.dk",
-          "kind": "other"
-        },
-        {
-          "name": "🇷🇴 RO · datakälla",
-          "status": "warn",
-          "detail": "AI: misstänkt — CAPTCHA-sida/botverifiering dominerar texten, inget drönar- eller luftrumsinnehåll syns",
-          "last_modified": null,
-          "url": "https://www.caa.ro/ro/pages/drone",
-          "kind": "other"
-        },
-        {
-          "name": "🇷🇴 RO · ROMATSA — Harta spațiului aerian",
-          "status": "info",
-          "detail": "kunde inte hämtas (URLError: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)) — ingen AI-bedömning",
-          "last_modified": null,
-          "url": "https://flightplan.romatsa.ro/init/drones",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇪 DE · datakälla",
-          "status": "ok",
-          "detail": "AI: ok — DIPUL WFS/WMS-sida med fullständig dokumentation av geografiska gebiete, GetCapabilities-länkar och layerlista – förväntad drönardatakälla.",
-          "last_modified": null,
-          "url": "https://dipul.de/homepage/de/informationen/geografische-gebiete/wfs-wms/",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇪 DE · dipul – Offizielle Drohnenkarte",
-          "status": "ok",
-          "detail": "AI: ok — dipul MapTool med geografiska gebiet, zoom och kartlager – korrekt dronkarta",
-          "last_modified": null,
-          "url": "https://maptool-dipul.dfs.de",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇪 DE · LBA – Registrierung & Fernpiloten-Zertifikate",
-          "status": "ok",
-          "detail": "AI: ok — LBA-sidan visar drönarinnehåll: registrering, fernpiloten-zertifikate, kompetenznachweis A1/A3 m.m.",
-          "last_modified": null,
-          "url": "https://www.lba.de/DE/Drohnen/Drohnen_node.html",
-          "kind": "other"
-        },
-        {
-          "name": "🇩🇪 DE · Droniq – TraX Drohnen-App",
-          "status": "ok",
-          "detail": "AI: ok — Visar Droniq TraX drönar-app med flygplanering, luftlage och geozon-kontroll – förväntat innehåll finns.",
-          "last_modified": null,
-          "url": "https://droniq.de/drohnenapp-trax",
-          "kind": "other"
-        },
-        {
-          "name": "🇪🇸 ES · datakälla",
-          "status": "info",
-          "detail": "geo-blockad i CI — AI-bedöms ej",
-          "last_modified": null,
-          "url": "https://drones.enaire.es",
-          "kind": "other"
-        },
-        {
-          "name": "🇪🇸 ES · AESA — Normativa de drones",
-          "status": "ok",
-          "detail": "AI: ok — Full AESA-sida med omfattande UAS/drönar-normativa, registrering och kategorier",
-          "last_modified": null,
-          "url": "https://www.seguridadaerea.gob.es/es/ambitos/drones",
-          "kind": "other"
-        },
-        {
-          "name": "🇪🇸 ES · AESA — Registro como operador",
-          "status": "ok",
-          "detail": "AI: ok — Fullständig AESA-text om registrering som drönaroperatör enligt 2019/947, matchar förväntat innehåll",
-          "last_modified": null,
-          "url": "https://www.seguridadaerea.gob.es/es/ambitos/drones/registro-de-operador-de-drones-uas",
-          "kind": "other"
-        },
-        {
-          "name": "🇫🇷 FR · datakälla",
-          "status": "ok",
-          "detail": "AI: ok — Officiell DGAC-datakälla för UAS-restriktioner med WMS/WFS-API:er, intakt och relevant drönardata",
-          "last_modified": null,
-          "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/DGAC_RESTRICTIONS-UAS",
-          "kind": "other"
-        },
-        {
-          "name": "🇫🇷 FR · DGAC — Réglementation des drones",
-          "status": "info",
-          "detail": "kunde inte hämtas (HTTP 403 Forbidden) — ingen AI-bedömning",
-          "last_modified": null,
-          "url": "https://www.ecologie.gouv.fr/politiques-publiques/exploitation-drones-categorie-ouverte",
-          "kind": "other"
-        },
-        {
-          "name": "🇫🇷 FR · AlphaTango — S'enregistrer comme exploitant",
-          "status": "ok",
-          "detail": "AI: ok — AlphaTango-portalen för drönaroperatörer med DGAC-innehåll och UAS-länkar, som förväntat",
-          "last_modified": null,
-          "url": "https://alphatango.aviation-civile.gouv.fr",
-          "kind": "other"
-        },
-        {
-          "name": "🇫🇷 FR · Règles de pilotage de drone — Service-Public.fr",
-          "status": "ok",
-          "detail": "AI: ok — Fullständig dröninnehåll om flygregler, klasser C0-C4, DGAC-registrering och utbildning — matchar förväntad resurs.",
-          "last_modified": null,
-          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34630",
-          "kind": "other"
-        },
-        {
-          "name": "🇫🇮 FI · datakälla",
-          "status": "ok",
-          "detail": "AI: ok — Traficoms officiella sida för miehittämätön ilmailu med drönarregler, UAS-ilmatilavyöhykkeet och registrering – förväntat innehåll.",
-          "last_modified": null,
-          "url": "https://www.traficom.fi/fi/miehittamaton-ilmailu",
-          "kind": "other"
-        },
-        {
-          "name": "🇫🇮 FI · Traficom – Rekisteröidy käyttäjäksi",
-          "status": "ok",
-          "detail": "AI: ok — Traficoms sida om drönarregistrering och teoriprov, matchar förväntat innehåll med operatörsregistrering och A1/A3-prov.",
-          "last_modified": null,
-          "url": "https://traficom.fi/fi/miehittamaton-ilmailu/rekisteroityminen-ja-teoriakoe",
-          "kind": "other"
-        },
-        {
-          "name": "🇫🇮 FI · Fintraffic Sky – Ilmatilakartta",
-          "status": "info",
-          "detail": "kunde inte hämtas (HTTP 403 Forbidden) — ingen AI-bedömning",
-          "last_modified": null,
-          "url": "https://sky.fintraffic.fi/",
-          "kind": "other"
-        },
-        {
-          "name": "🇫🇮 FI · Traficom – Koulutus ja kokeet",
-          "status": "ok",
-          "detail": "AI: ok — Sidan innehåller detaljerat Traficom-innehåll om verkkoteoriakoe A1/A3 för drönare, matchar förväntat ämne.",
-          "last_modified": null,
-          "url": "https://traficom.fi/fi/miehittamaton-ilmailu/verkkoteoriakoe-toiminnan-alakategoriaan-a1-ja-a3",
-          "kind": "other"
-        },
-        {
-          "name": "🇸🇪 SE · datakälla",
-          "status": "warn",
-          "detail": "AI: nästan tom sida även efter JS-rendering (17 tecken) — trolig rot",
-          "last_modified": null,
-          "url": "https://daim.lfv.se",
-          "kind": "other"
-        },
-        {
-          "name": "🇸🇪 SE · Transportstyrelsen — Drönarregler",
-          "status": "ok",
-          "detail": "AI: ok — Full drönarmeny från Transportstyrelsen med drönarflygguiden, operatörsregistrering och tillstånd; endast driftstörningsnotis men innehållet intakt",
-          "last_modified": null,
-          "url": "https://www.transportstyrelsen.se/sv/luftfart/luftfartyg-och-luftvardighet/dronare/",
-          "kind": "other"
-        },
-        {
-          "name": "🇸🇪 SE · LFV Drönarkartan — luftrum",
-          "status": "warn",
-          "detail": "AI: nästan tom sida även efter JS-rendering (12 tecken) — trolig rot",
-          "last_modified": null,
-          "url": "https://dronechart.lfv.se",
-          "kind": "other"
-        },
-        {
-          "name": "🇸🇪 SE · Operatörsregistrering (krävs ≥250 g eller kamera, 250 kr/år)",
-          "status": "ok",
-          "detail": "AI: ok — Transportstyrelsens drönarsida med operatörsregistrering och drönarkort, förväntat innehåll finns.",
-          "last_modified": null,
-          "url": "https://dronarsidan.transportstyrelsen.se/",
-          "kind": "other"
-        },
-        {
-          "name": "🇸🇪 SE · Drönarkort A1/A3 — teoriprov online (krävs ≥250 g, från 15 år)",
-          "status": "ok",
-          "detail": "AI: ok — Transportstyrelsens drönarsida med fjärrpilotutbildning och A1/A3-innehåll, bara IT-störningsnotis utöver menyer",
-          "last_modified": null,
-          "url": "https://www.transportstyrelsen.se/sv/luftfart/luftfartyg-och-luftvardighet/dronare/dronarkort-och-utbildning/",
-          "kind": "other"
-        },
-        {
-          "name": "🇳🇴 NO · datakälla",
-          "status": "ok",
-          "detail": "AI: ok — Luftfartstilsynets drönarsida med droneregler, dronesoner.no, registrering och forskrifter – förväntat innehåll.",
-          "last_modified": null,
-          "url": "https://www.luftfartstilsynet.no/droner/",
-          "kind": "other"
-        },
-        {
-          "name": "🇳🇴 NO · Avinor – Fly drone i Norge",
-          "status": "ok",
-          "detail": "AI: ok — Sidan innehåller aktuell droneinformation: regler, fem-kilometerszon och ninoxdrone2-appen vid flygplatser.",
-          "last_modified": null,
-          "url": "https://www.avinor.no/praktisk-info/drone/",
-          "kind": "other"
-        },
-        {
-          "name": "🇳🇴 NO · Avinor Dronekart",
-          "status": "ok",
-          "detail": "AI: ok — Dronekart med norska flygplatser och text om droneoperationer inom 5km, Ninox Drone-godkännande — förväntat innehåll.",
-          "last_modified": null,
-          "url": "https://experience.arcgis.com/experience/9d098dbc738e436f9525fdb4ef443f61",
-          "kind": "other"
-        },
-        {
-          "name": "🇳🇴 NO · NinoxDrone – søk tillatelse",
-          "status": "ok",
-          "detail": "AI: ok — NinoxDrone-appen från Avinor, beskriver tillstånd för drönaroperationer inom 5 km-zon – förväntat innehåll.",
-          "last_modified": null,
-          "url": "https://utm.avinor.no/avm",
-          "kind": "other"
-        },
-        {
-          "name": "🇳🇴 NO · Flydrone.no – registrering og sertifikat",
-          "status": "ok",
-          "detail": "AI: ok — Innehåller Norges officiella droneregister med registrering, gebyr och Luftfartstilsynet-info.",
-          "last_modified": null,
-          "url": "https://flydrone.no",
-          "kind": "other"
-        },
-        {
-          "name": "🇺🇸 US · datakälla",
-          "status": "ok",
-          "detail": "AI: ok — FAA:s drönarsida med regler, registrering, B4UFLY, LAANC och Part 107 – förväntat luftrumsinnehåll.",
-          "last_modified": null,
-          "url": "https://www.faa.gov/uas",
-          "kind": "other"
-        },
-        {
-          "name": "🇺🇸 US · FAA DroneZone — Registration",
-          "status": "ok",
-          "detail": "AI: ok — Officiell FAA DroneZone-sida med drönarregistrering, airspace-auktorisation och Privacy Act-text — förväntat innehåll.",
-          "last_modified": null,
-          "url": "https://faadronezone-access.faa.gov/",
-          "kind": "other"
-        },
-        {
-          "name": "🇺🇸 US · B4UFLY — Airspace check",
-          "status": "ok",
-          "detail": "AI: ok — FAA:s officiella sida om B4UFLY-appen med drönar- och luftrumsinnehåll, korrekt domän och navigering.",
-          "last_modified": null,
-          "url": "https://www.faa.gov/uas/getting_started/b4ufly",
-          "kind": "other"
-        },
-        {
-          "name": "🇺🇸 US · LAANC — Authorize via Aloft (free)",
-          "status": "ok",
-          "detail": "AI: ok — Inloggningssida för Aloft Air Control som nämner LAANC-auktorisering och airspace, matchar förväntat innehåll",
-          "last_modified": null,
-          "url": "https://air.aloft.ai/",
-          "kind": "other"
-        },
-        {
-          "name": "🇺🇸 US · TRUST — Recreational safety test",
-          "status": "ok",
-          "detail": "AI: ok — FAA:s TRUST-sida om recreational UAS safety test med relevant drönarinnehåll och navigation",
-          "last_modified": null,
-          "url": "https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates",
-          "kind": "other"
-        }
-      ]
     }
   ],
   "github_actions_24h": [
-    {
-      "name": "ASC version watch",
-      "status": "ok",
-      "detail": "1/1 OK",
-      "last_modified": null,
-      "url": null,
-      "kind": "other"
-    },
-    {
-      "name": "Airspace data source health check",
-      "status": "ok",
-      "detail": "1/1 OK",
-      "last_modified": null,
-      "url": null,
-      "kind": "other"
-    },
-    {
-      "name": "App Store sales digest",
-      "status": "ok",
-      "detail": "1/1 OK",
-      "last_modified": null,
-      "url": null,
-      "kind": "other"
-    },
-    {
-      "name": "Apple Ads keyword monitor",
-      "status": "ok",
-      "detail": "1/1 OK",
-      "last_modified": null,
-      "url": null,
-      "kind": "other"
-    },
-    {
-      "name": "Apple Ads spend digest",
-      "status": "ok",
-      "detail": "1/1 OK",
-      "last_modified": null,
-      "url": null,
-      "kind": "other"
-    },
-    {
-      "name": "Data health (all sources)",
-      "status": "ok",
-      "detail": "2/2 OK",
-      "last_modified": null,
-      "url": null,
-      "kind": "other"
-    },
-    {
-      "name": "Fetch & publish AIP Supplements",
-      "status": "ok",
-      "detail": "1/1 OK",
-      "last_modified": null,
-      "url": null,
-      "kind": "other"
-    },
-    {
-      "name": "Fetch & publish CH airspace (BAZL/BAFU/VBS via geo.admin.ch)",
-      "status": "ok",
-      "detail": "1/1 OK",
-      "last_modified": null,
-      "url": null,
-      "kind": "other"
-    },
-    {
-      "name": "Fetch & publish US TFRs (FAA WFS)",
-      "status": "ok",
-      "detail": "1/1 OK",
-      "last_modified": null,
-      "url": null,
-      "kind": "other"
-    },
-    {
-      "name": "Fetch DE airspace (dipul-spegel + BfN-natur)",
-      "status": "ok",
-      "detail": "1/1 OK",
-      "last_modified": null,
-      "url": null,
-      "kind": "other"
-    },
-    {
-      "name": "Fetch IAA ED-269 (IE airspace)",
-      "status": "ok",
-      "detail": "1/1 OK",
-      "last_modified": null,
-      "url": null,
-      "kind": "other"
-    },
-    {
-      "name": "Fetch IenW ED-269 (NL airspace)",
-      "status": "ok",
-      "detail": "1/1 OK",
-      "last_modified": null,
-      "url": null,
-      "kind": "other"
-    },
-    {
-      "name": "Fetch NOTAMs (FIR-based)",
-      "status": "ok",
-      "detail": "1/1 OK",
-      "last_modified": null,
-      "url": null,
-      "kind": "other"
-    },
-    {
-      "name": "Kör om kastade schemakörningar",
-      "status": "ok",
-      "detail": "1/1 OK",
-      "last_modified": null,
-      "url": null,
-      "kind": "other"
-    },
-    {
-      "name": "fetch-dk-airspace",
-      "status": "ok",
-      "detail": "2/2 OK",
-      "last_modified": null,
-      "url": null,
-      "kind": "other"
-    },
-    {
-      "name": "fetch-dronekoll-analytics",
-      "status": "ok",
-      "detail": "1/1 OK",
-      "last_modified": null,
-      "url": null,
-      "kind": "other"
-    },
-    {
-      "name": "fetch-ee-zones",
-      "status": "ok",
-      "detail": "1/1 OK",
-      "last_modified": null,
-      "url": null,
-      "kind": "other"
-    },
-    {
-      "name": "fetch-fi-airspace",
-      "status": "ok",
-      "detail": "1/1 OK",
-      "last_modified": null,
-      "url": null,
-      "kind": "other"
-    },
-    {
-      "name": "fetch-lu-zones",
-      "status": "ok",
-      "detail": "1/1 OK",
-      "last_modified": null,
-      "url": null,
-      "kind": "other"
-    },
-    {
-      "name": "fetch-sk-reservations",
-      "status": "ok",
-      "detail": "1/1 OK",
-      "last_modified": null,
-      "url": null,
-      "kind": "other"
-    },
-    {
-      "name": "web-optimize-airspace",
-      "status": "ok",
-      "detail": "1/1 OK",
-      "last_modified": null,
-      "url": null,
-      "kind": "other"
-    },
-    {
-      "name": "GitHub Actions (24h): täckning",
-      "status": "info",
-      "detail": "23 körningar över 21 workflows bedömda — hela dygnet täckt",
-      "last_modified": null,
-      "url": null,
-      "kind": "other"
-    },
-    {
-      "name": "Cron-pulsen",
-      "status": "ok",
-      "detail": "52 schemalagda workflows — alla tickar enligt schema",
-      "last_modified": null,
-      "url": null,
-      "kind": "other"
-    },
-    {
-      "name": "Puls: fetch-si-zones.yml",
-      "status": "info",
-      "detail": "avstängd enligt beslut — utfasad 2026-08-05 — CAA-licensen underkändes 2026-07-23, ersatt av si-aviation/si-nature/si-built",
-      "last_modified": null,
-      "url": null,
-      "kind": "other"
-    },
-    {
-      "name": "Kastade schemakörningar (7 d)",
-      "status": "ok",
-      "detail": "0 av 193 schemalagda körningar avbrutna utan senare lyckad körning",
-      "last_modified": null,
-      "url": null,
-      "kind": "other",
-      "titel": "Kastade schemakörningar",
-      "explain": "Robotarna i molnet står i en gemensam kö för att inte skriva över varandra. Kön har bara EN väntplats: kommer morgonens körningar sent knuffas de väntande ut och avbryts — och en avbruten körning gör ingenting alls, larmar inte heller. Måndagen den 31 augusti 2026 försvann åtta schemalagda hämtningar så, utan att någon rad på den här sidan såg det. Raden räknar avbrutna schemalagda körningar de senaste sju dygnen som inte redan körts om med lyckat resultat. Sedan 2 september 2026 kör en daglig robot (13:07 UTC) om dem automatiskt; gul här betyder att en hämtning uteblev och att omkörningen ännu inte lyckats."
-    },
-    {
-      "name": "Actions-minuter",
-      "status": "warn",
-      "detail": "≈936 min hittills (329 körningar, 10 dygn in). Störst: Flutter CI 240, Tools-tester 181. Prognos hela månaden ≈3046 av 3000 min. Golv: rundat per körning, GitHub debiterar per jobb. Tar potten slut stannar VARJE flöde — fetchers, den här besiktningen och därmed statussidan — och tystnaden ser ut som lugn. Höj ACTIONS_MINUTER_POTT om taket är medvetet",
-      "last_modified": null,
-      "url": null,
-      "kind": "other",
-      "titel": "Actions-minuter (molnrobotarnas budget)",
-      "explain": "Robotarna som hämtar luftrumsdata kör på GitHubs servrar, och kontot har ett tak för hur många minuter de får kosta per månad. Tar minuterna slut stannar ALLT: hämtningarna, den här besiktningen, och därmed den här sidan — utan felmeddelande. Det ser likadant ut som en lugn dag. Raden räknar förbrukningen hittills i månaden och räknar upp den till en prognos för hela månaden. Gul betyder att takten pekar mot att taket spräcks, inte att det redan har hänt. Siffran är en lägsta uppskattning — den exakta finns hos GitHub."
-    },
     {
       "name": "Shapely-vakten",
       "status": "ok",
@@ -6571,7 +5016,7 @@
     {
       "name": "SI/PT regeltexter",
       "status": "info",
-      "detail": "1 sidor oförändrade med ankare på plats, men (1 ej nådda: pt) — ej fullt bedömbar",
+      "detail": "regelsidan har ändrats sedan baselinen: PT — läs igenom och avancera baselinen om ändringen är redaktionell",
       "last_modified": null,
       "url": "https://www.anac.pt/vPT/Generico/drones/categoria_aberta/Paginas/CategoriaAberta.aspx",
       "kind": "rules",
@@ -6597,217 +5042,5 @@
     "nyckel": "e3b0c44298fc1c14",
     "titel": "📖 AIP-vakten: 0 larm",
     "larm": []
-  },
-  "schema_drift": [
-    {
-      "detected": "2026-12-10T12:27:35.987114+00:00",
-      "iso": "US",
-      "label": "rec-sites",
-      "url": "https://pappilappi.com/airspace/us-rec-sites.geojson",
-      "changes": [
-        "fält borttagna: remark"
-      ],
-      "diagnosis": "Fältet remark har tagits bort helt ur egenskapsuppsättningen, medan antalet features (2172), geometrityp (Polygon) och övriga nycklar är oförändrade. Den troligaste orsaken är en mindre uppströmsändring i formatet där det beskrivande remark-fältet strukits, vilket även syns i att texterna för authority och conditions har omformulerats något. Påverkan är begränsad: parserns uppslag av remark kommer sluta ge värden och eventuell visning av det beskrivande fältet blir tomt, men eftersom geometri och antal zoner är intakta försvinner inga zoner från kartan."
-    },
-    {
-      "detected": "2026-12-10T12:27:35.987114+00:00",
-      "iso": "US",
-      "label": "fria",
-      "url": "https://pappilappi.com/airspace/us-fria.geojson",
-      "changes": [
-        "fält borttagna: remark"
-      ],
-      "diagnosis": "Fältet remark har tagits bort från egenskaperna, medan alla övriga nycklar (authority, conditions, dataSource, identifier, licenseId, lowerLimit, name, siteUrl, type, upperLimit) kvarstår oförändrade och geometrin fortfarande är Polygon. Eftersom antalet features samtidigt ökat från 2688 till 2771 pekar detta mot en uppströms uppdatering av datakällan där remark-fältet slopats, snarare än ett trunkerat eller partiellt dataset. Konsekvensen är att parsern inte längre kan slå upp remark-attributet (eventuella beskrivningstexter eller tilläggsinfo försvinner), men zonerna själva bör fortsätta ritas ut på kartan eftersom geometri och övriga identifierande fält är intakta."
-    },
-    {
-      "detected": "2026-12-10T12:27:35.987114+00:00",
-      "iso": "US",
-      "label": "wildlife-refuges",
-      "url": "https://pappilappi.com/airspace/us-wildlife-refuges.geojson",
-      "changes": [
-        "fält borttagna: remark"
-      ],
-      "diagnosis": "Egenskapsfältet \"remark\" har tagits bort helt ur feeden, medan övriga nycklar är oförändrade; samtidigt har siteUrl bytt målformat från fws.gov till ecfr.gov och antalet features sjunkit från 1094 till 1085. Den mest sannolika orsaken är en uppströmsändring i datakällan där fältet remark utgått och länkarna pekats om, snarare än en ren namnbyte, eftersom inget nytt ersättande fält tillkommit. Konsekvensen för parsern är att alla referenser till remark slutar resolvera och kan bli tomma eller ge fel, medan geometrityperna (MultiPolygon/Polygon) är intakta så zonerna i sig bör fortsatt ritas ut. De nio features som försvunnit innebär dock att ett fåtal refugzoner kan saknas på kartan."
-    },
-    {
-      "detected": "2026-12-10T12:27:35.987114+00:00",
-      "iso": "US",
-      "label": "nsufr",
-      "url": "https://pappilappi.com/airspace/us-nsufr.geojson",
-      "changes": [
-        "fält borttagna: remark",
-        "geometrityper: MultiPolygon, Polygon → Polygon"
-      ],
-      "diagnosis": "Fältet remark har försvunnit helt ur egenskapsuppsättningen, och geometrityperna har reducerats från MultiPolygon och Polygon till enbart Polygon. Antalet features är oförändrat (5), vilket pekar på en uppströms formatjustering snarare än ett trunkerat dataset — troligen att remark-fältet tagits bort och att tidigare MultiPolygon-geometrier nu kodas som enskilda Polygon. Dessutom har lowerLimit i exemplet ändrat värdenotation från \"Surface\" till \"GND\", vilket kan vara en värdekodningsändring.\n\nKonsekvensen är att parserns remark-attribut slutar lösas upp och blir tomt, medan zonerna i sig bör fortsätta ritas ut eftersom Polygon stöds; om parsern specifikt förväntar sig MultiPolygon-struktur kan dock enstaka zoner falla bort. Om lowerLimit tolkas mot en fast värdelista bör mappningen för \"GND\" verifieras."
-    },
-    {
-      "detected": "2026-12-10T12:27:35.987114+00:00",
-      "iso": "US",
-      "label": "dc-sfra",
-      "url": "https://pappilappi.com/airspace/us-dc-sfra.geojson",
-      "changes": [
-        "fält borttagna: remark"
-      ],
-      "diagnosis": "Fältet remark har tagits bort från egenskaperna, medan övriga nycklar, geometrityp (Polygon) och antalet features (1) är oförändrade. Innehållet i remark verkar delvis ha flyttats över till conditions, som nu innehåller den regelhänvisning till 14 CFR part 93 subpart V som tidigare låg i remark — detta pekar på en mindre uppströms formatändring där informationen omfördelats snarare än ett namnbyte eller geometriändring. Observera även att upperLimit ändrats från \"18,000 ft MSL\" till \"18000 ft MSL\" (borttaget tusentalskomma), vilket kan störa parsning om värdet tolkas som text med specifikt format. Den sannolika effekten är att attributet remark slutar resolvas och visas som tomt i appen, men själva zonen bör fortsatt ritas ut på kartan eftersom geometrin och identifierande fält är intakta."
-    },
-    {
-      "detected": "2026-12-10T12:27:35.987114+00:00",
-      "iso": "US",
-      "label": "heliports",
-      "url": "https://pappilappi.com/airspace/us-heliports.geojson",
-      "changes": [
-        "fält borttagna: remark"
-      ],
-      "diagnosis": "Fältet remark saknas i den nya fingeravtrycket, och dess tidigare innehåll (\"Hospital helipad · FAA ID: AK38 · Privat\") återfinns nu i fältet conditions, vars gamla text (\"FAA does NOT mandate a specific buffer d\") försvunnit; samtidigt har siteUrl bytt värde. Detta pekar mot en uppströms formatändring där remark tagits bort och conditions återanvänts för att bära remark-texten, snarare än en ren omdöpning. Parsern kommer sluta hitta attributet remark och istället läsa helipad-beskrivningen under conditions, vilket kan förvränga visade villkorstexter; feature-antalet sjönk marginellt (1636 → 1635), så enstaka zon kan ha fallit bort men geometrin (Point) är oförändrad och zonerna bör i huvudsak finnas kvar på kartan."
-    },
-    {
-      "detected": "2026-12-10T12:27:35.987114+00:00",
-      "iso": "US",
-      "label": "sua",
-      "url": "https://pappilappi.com/airspace/us-sua.geojson",
-      "changes": [
-        "fält borttagna: remark",
-        "geometrityper: MultiPolygon, Polygon → Polygon"
-      ],
-      "diagnosis": "Fältet remark har tagits bort helt ur egenskaperna, och geometrierna som tidigare innehöll både MultiPolygon och Polygon består nu enbart av Polygon; samtidigt har antalet features ökat marginellt från 1498 till 1501. Den troligaste orsaken är en uppströmsförändring i FAA-feeden där tidigare MultiPolygon-zoner delats upp i separata Polygon-features (vilket förklarar det högre antalet) och där remark-fältet slopats, möjligen sammanslaget med conditions som nu har annan textformulering. Konsekvensen är att parsern inte längre kan slå upp remark-attributet (det blir tomt/null i gränssnittet), medan logik som förutsätter MultiPolygon-geometri bör ses över; själva zonerna bör dock fortsatt visas på kartan eftersom identifier, name och geometri finns kvar."
-    },
-    {
-      "detected": "2026-12-10T12:27:35.987114+00:00",
-      "iso": "US",
-      "label": "classes",
-      "url": "https://pappilappi.com/airspace/us-classes.geojson",
-      "changes": [
-        "fält borttagna: remark",
-        "geometrityper: MultiPolygon, Polygon → Polygon"
-      ],
-      "diagnosis": "Fältet remark har tagits bort helt, och geometrityperna har reducerats från både MultiPolygon och Polygon till enbart Polygon; samtidigt verkar remarkens innehåll ha flyttats in i conditions (jämför gamla conditions \"See UASFM grid...\" mot nya \"Class B controlled airspace...\" som liknar den gamla remark-texten). Antalet features är oförändrat (1798), vilket tyder på en uppströms formatändring där tidigare MultiPolygon-geometrier konverterats till Polygon och fältet remark slagits ihop med eller ersatts av conditions, snarare än ett trunkerat dataset. Parsern slutar sannolikt resolva attributet remark (blir null/saknas), och om parsern förväntar sig MultiPolygon kan vissa zoner med sammansatt geometri felritas eller försvinna från kartan; dessutom har conditions nu ett annat innehåll än tidigare, vilket kan påverka texter som visas för användaren."
-    },
-    {
-      "detected": "2026-12-10T12:27:35.987114+00:00",
-      "iso": "US",
-      "label": "nps",
-      "url": "https://pappilappi.com/airspace/us-nps.geojson",
-      "changes": [
-        "fält borttagna: remark, upperLimit"
-      ],
-      "diagnosis": "Två egenskapsfält har försvunnit i den nya versionen: remark och upperLimit är borttagna, medan geometrityperna (Polygon och MultiPolygon) är oförändrade och antalet features endast minskat marginellt från 442 till 437. Den mest sannolika orsaken är en förändring uppströms där dessa fält tagits bort eller slagits ihop med andra, vilket också antyds av att innehållet i conditions och siteUrl har ändrat karaktär. För appens parser innebär det att attributen remark och upperLimit inte längre går att lösa upp och därför blir tomma, vilket särskilt påverkar höjdbegränsningen (upperLimit); zonerna själva bör dock fortsätta ritas ut på kartan eftersom geometrin är intakt."
-    },
-    {
-      "detected": "2026-12-10T12:27:35.987114+00:00",
-      "iso": "NO",
-      "label": "no-nve-infra",
-      "url": "https://pappilappi.com/airspace/no-nve-infra.geojson",
-      "changes": [
-        "nya fält: _zoneType, authority, dataSource, municipality, name, operator, siteUrl, status, type"
-      ],
-      "diagnosis": "Strukturellt har nio nya fält tillkommit (_zoneType, authority, dataSource, municipality, name, operator, siteUrl, status, type) medan samtliga gamla nycklar finns kvar, och flera av de nya speglar befintliga: name motsvarar SaksTittel, operator motsvarar Tiltakshaver, municipality motsvarar Lokalisering och siteUrl motsvarar sakslenke. Den mest sannolika orsaken är ett uppströms formatbyte där feedet berikats med ett normaliserat, app-anpassat fältskikt (_zoneType \"NO_INFRA_NVE\", dataSource \"nve\") ovanpå de råa NVE-/ESRI-fälten, snarare än en ren namnändring. Eftersom inga gamla fält försvunnit bör parsern fortsätta fungera, men den missar nu de standardiserade fälten om den bara läser de gamla nycklarna; feature_count har dessutom minskat från 36 till 35, så en zon kan ha fallit bort från kartan."
-    },
-    {
-      "detected": "2026-12-10T12:27:35.987114+00:00",
-      "iso": "FI",
-      "label": "fi-temporary",
-      "url": "https://pappilappi.com/airspace/fi-temporary.geojson",
-      "changes": [
-        "fält borttagna: lowerLimit",
-        "nya fält: end_time, message, start_time"
-      ],
-      "diagnosis": "Fältet lowerLimit har försvunnit medan tre nya fält tillkommit: start_time, end_time och message, där start_time respektive end_time i exemplet innehåller samma värden som startDate/endDate och message speglar innehållet i notes. Detta tyder på en uppströms formatändring där tidsfälten dubblerats under nya namn och notes-innehållet speglats till message, snarare än en ren omdöpning, eftersom de gamla fälten startDate, endDate och notes finns kvar. Borttagningen av lowerLimit innebär att zonens nedre höjdgräns inte längre kan resolveras och riskerar att tolkas som noll eller saknad, vilket kan påverka höjdfiltrering i appen. Samtidigt sjönk antalet features från 314 till 299, vilket kan vara en normal variation i tillfälliga zoner men bör bevakas för att utesluta ett trunkerat dataset."
-    },
-    {
-      "detected": "2026-12-10T12:27:35.987114+00:00",
-      "iso": "FI",
-      "label": "fi-permanent",
-      "url": "https://pappilappi.com/airspace/fi-permanent.geojson",
-      "changes": [
-        "nya fält: authority, authority_url, country, dataSource, identifier, lowerLimit, source, start_time, uom, upperLimit, upperRef, url"
-      ],
-      "diagnosis": "Strukturellt har tolv nya fält tillkommit (authority, authority_url, country, dataSource, identifier, lowerLimit, source, start_time, uom, upperLimit, upperRef, url) medan samtliga tidigare fält finns kvar; geometrityp är oförändrad (Polygon) och antalet features har ökat från 233 till 245. Notera att start_time i exemplet speglar samma värde som startDate, vilket tillsammans med nya höjdfält (lowerLimit/upperLimit/upperRef/uom) och metadatafält tyder på en uppströms formatändring där feeden berikats med höjdbegränsningar och källinformation, snarare än en ren namnändring. Eftersom inga gamla nycklar försvunnit bör befintlig parsning av zoner, namn och datum fortsätta fungera och zonerna kvarstå på kartan, men den nya höjd- och myndighetsinformationen (lowerLimit, upperLimit, authority m.fl.) ignoreras tills parsern uppdateras. De tolv extra features kan vara nya zoner eller enbart tillkomna poster — detta kan inte avgöras ur fingeravtrycket."
-    },
-    {
-      "detected": "2026-12-10T12:27:35.987114+00:00",
-      "iso": "FI",
-      "label": "fi-natur",
-      "url": "https://pappilappi.com/airspace/fi-natur.geojson",
-      "changes": [
-        "fält borttagna: lowerLimit, lowerRef, uom, upperLimit, upperRef"
-      ],
-      "diagnosis": "De fem höjdrelaterade fälten lowerLimit, lowerRef, upperLimit, upperRef och uom har försvunnit helt ur egenskapsuppsättningen, samtidigt som antalet features minskat från 2099 till 1778. Eftersom inga nya fält tillkommit som ersättning tyder detta inte på en ren omdöpning utan snarare på en förändring i uppströmsformatet där höjdinformationen tagits bort, kombinerat med ett beskuret eller delvis dataset givet de ~321 bortfallna zonerna. I appens parser slutar höjdattributen (undre/övre gräns, referens och enhet) att resolvera och kan falla tillbaka på standardvärden eller null, och de 321 zoner som saknas försvinner från kartan."
-    },
-    {
-      "detected": "2026-12-10T12:27:35.987114+00:00",
-      "iso": "ES",
-      "label": "es-parques",
-      "url": "https://pappilappi.com/airspace/es-parques.geojson",
-      "changes": [
-        "nya fält: park_name"
-      ],
-      "diagnosis": "Ett nytt fält, park_name, har tillkommit medan alla tidigare property-nycklar finns kvar oförändrade; antalet features (27), geometrityperna (MultiPolygon, Polygon) och övriga värden är identiska. Det mest sannolika är en additiv förändring uppströms där leverantören lagt till ett extra namnfält, möjligen för att komplettera eller framtidsersätta befintliga \"Nombre\"/\"Nombre Parque\"/\"name\". Eftersom inga befintliga fält försvunnit eller bytt namn bör appens parser fortsätta lösa samma attribut som tidigare och inga zoner bör falla bort från kartan; det nya park_name ignoreras tills parsern uttryckligen mappar det."
-    },
-    {
-      "detected": "2026-12-10T12:27:35.987114+00:00",
-      "iso": "DE",
-      "label": "de-schifffahrtsanlagen",
-      "url": "https://pappilappi.com/airspace/de/schifffahrtsanlagen.geojson",
-      "changes": [
-        "fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit",
-        "nya fält: lower_limit_m_agl"
-      ],
-      "diagnosis": "De tre fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har försvunnit och ersatts av ett enda fält lower_limit_m_agl, som i exemplet bär samma värde (0) med enhet och referens (meter AGL) inbakade i fältnamnet. Den troligaste orsaken är en uppströms formatförändring där den undre höjdgränsen konsoliderats till en förutbestämd enhet och referens istället för tre separata attribut. Feature-antalet (437) och geometrityperna (Polygon) är oförändrade, så inga zoner bör försvinna från kartan, men parserns läsning av lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit slutar fungera och undre höjdgränsen kommer att sakna värde tills den mappas mot lower_limit_m_agl."
-    },
-    {
-      "detected": "2026-12-10T12:27:35.987114+00:00",
-      "iso": "DE",
-      "label": "de-seewasserstrassen",
-      "url": "https://pappilappi.com/airspace/de/seewasserstrassen.geojson",
-      "changes": [
-        "fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit",
-        "nya fält: lower_limit_m_agl"
-      ],
-      "diagnosis": "De tre separata fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har försvunnit och ersatts av ett enda fält lower_limit_m_agl, vilket tyder på att höjdinformationen slagits samman till ett konsoliderat fält där enhet (meter) och referens (AGL) nu är inbakade i fältnamnet istället för att anges explicit. Den troligaste orsaken är en förändring i uppströmsformatet där den nedre höjdgränsens kodning gjorts om. Parsern kommer sannolikt att sluta hitta de tre gamla fälten och därmed misslyckas med att läsa ut nedre höjdgräns, enhet och referens om den inte uppdateras för det nya fältet. Dessutom har antalet features minskat från 14 till 12, så två zoner kan ha försvunnit från kartan."
-    },
-    {
-      "detected": "2026-12-10T12:27:35.987114+00:00",
-      "iso": "DE",
-      "label": "de-labore",
-      "url": "https://pappilappi.com/airspace/de/labore.geojson",
-      "changes": [
-        "fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit",
-        "nya fält: lower_limit_m_agl"
-      ],
-      "diagnosis": "De tre tidigare fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har tagits bort och ersatts av ett enda nytt fält lower_limit_m_agl, som i exempelfeaturen bär samma värde (int:0) med enheten meter och referensen AGL nu inbakade i fältnamnet. Sannolik orsak är en uppströms formatändring där den tredelade höjdangivelsen slagits ihop till ett förenklat, enhetsnormaliserat fält; feature_count (4) och geometrityp (Polygon) är oförändrade, så datamängden verkar komplett och inte trunkerad. Konsekvensen är att parserns uppslag mot lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit slutar fungera och ger tomma höjdvärden om inte parsern uppdateras till lower_limit_m_agl. Zonerna bör dock fortsatt ritas ut på kartan eftersom geometrin och övriga nyckelfält är intakta."
-    },
-    {
-      "detected": "2026-12-10T12:27:35.987114+00:00",
-      "iso": "DE",
-      "label": "de-internationale_organisationen",
-      "url": "https://pappilappi.com/airspace/de/internationale_organisationen.geojson",
-      "changes": [
-        "fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit",
-        "nya fält: lower_limit_m_agl"
-      ],
-      "diagnosis": "De tre fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har försvunnit och ersatts av ett enda fält lower_limit_m_agl, som i exemplet bär samma värde (int:0) som den tidigare lower_limit_altitude. Detta ser ut som en konsolidering uppströms där höjdreferens (AGL) och enhet (meter) nu bakats in i fältnamnet istället för att anges separat, alltså en förändring av källans format snarare än en ren omdöpning. Parsern slutar sannolikt att hitta de tre gamla nyckelnamnen för undre höjdgräns och måste läsa lower_limit_m_agl istället, annars riskerar undre gränsen att bli tom; geometrin är oförändrad (Polygon) och antalet features ökade från 59 till 61, så zonerna bör inte försvinna från kartan."
-    },
-    {
-      "detected": "2026-12-10T12:27:35.987114+00:00",
-      "iso": "DE",
-      "label": "de-diplomatische_vertretungen",
-      "url": "https://pappilappi.com/airspace/de/diplomatische_vertretungen.geojson",
-      "changes": [
-        "fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit",
-        "nya fält: lower_limit_m_agl"
-      ],
-      "diagnosis": "De tre fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har försvunnit och ersatts av ett enda fält lower_limit_m_agl, som i exemplet bär värdet int:0 — alltså tycks den tidigare höjden, höjdreferensen (AGL) och enheten (m) ha slagits ihop till ett förkodat fält i meter över mark. Den mest sannolika orsaken är en förändring i formatet uppströms där höjdangivelsen normaliserats, inte en trunkering, eftersom feature_count till och med ökat något (303 till 305) och geometrin fortsatt är Polygon. Konsekvensen är att parserns uppslag mot lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit slutar matcha och ger tomma värden, så nedre höjdgränsen måste nu läsas från lower_limit_m_agl. Zonerna bör fortfarande ritas ut på kartan eftersom geometri och antal är intakta, men höjdinformationen riskerar att visas fel eller saknas tills parsern uppdateras."
-    },
-    {
-      "detected": "2026-12-10T12:27:35.987114+00:00",
-      "iso": "DE",
-      "label": "de-justizvollzugsanstalten",
-      "url": "https://pappilappi.com/airspace/de/justizvollzugsanstalten.geojson",
-      "changes": [
-        "fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit",
-        "nya fält: lower_limit_m_agl"
-      ],
-      "diagnosis": "De tre tidigare fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har tagits bort och ersatts av ett enda nytt fält lower_limit_m_agl, som i exemplet har värdet int:0 — alltså verkar höjdangivelsen ha slagits ihop till ett fält med fast enhet (meter) och referens (AGL) inbyggd i namnet. Den mest sannolika orsaken är en förändring i uppströmsformatet där höjdinformationen omstrukturerats, inte ett trunkerat dataset, eftersom antalet features är oförändrat (353) och geometrin fortfarande är Polygon. Konsekvensen är att parserns uppslag av lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit slutar fungera, så den nedre höjdgränsen kan bli oläsbar eller saknas tills parsern läser lower_limit_m_agl i stället; zonerna själva bör dock finnas kvar på kartan eftersom geometri och antal är intakta."
-    }
-  ]
+  }
 }
