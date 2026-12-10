@@ -1,11 +1,11 @@
 {
-  "generated": "2026-08-02T07:56:33.423224+00:00",
+  "generated": "2026-12-10T12:39:22.692526+00:00",
   "model": "claude-opus-4-8",
   "checks": [
     {
       "name": "🇱🇺 LU · datakälla",
       "status": "ok",
-      "detail": "AI: ok — Luxemburgs civilluftfartsmyndighets drönarsida med UAS-zoner, registrering och kontakter, uppdaterad 2025.",
+      "detail": "AI: ok — Luftfartsmyndighetens drönarsida med registrering, UAS-zoner, utbildning och kontaktuppgifter — korrekt resurs",
       "last_modified": null,
       "url": "https://dac.gouvernement.lu/en/drones.html",
       "kind": "other"
@@ -13,23 +13,39 @@
     {
       "name": "🇱🇺 LU · DAC — Réglementation des drones",
       "status": "ok",
-      "detail": "AI: ok — Innehåller drönarregler från luxemburgska DAC med UAS-info, geozoner och kontaktadresser",
+      "detail": "AI: ok — Officiell DAC-sida om drönare med registrering, geozoner, UAS och kontaktadresser - förväntat innehåll.",
       "last_modified": null,
       "url": "https://dac.gouvernement.lu/fr/drones.html",
       "kind": "other"
     },
     {
+      "name": "🇱🇺 LU · DAC — S'enregistrer comme exploitant",
+      "status": "ok",
+      "detail": "AI: ok — Fullständig text om registrering av UAS-exploitant hos luxemburgska DAC, matchar förväntat innehåll",
+      "last_modified": null,
+      "url": "https://dac.gouvernement.lu/fr/drones/where-when-register.html",
+      "kind": "other"
+    },
+    {
       "name": "🇱🇺 LU · Geoportail.lu — Carte des drones",
       "status": "warn",
-      "detail": "AI: misstänkt — Generell geoportal-startsida utan omnämnande av drönare/UAS; drönarkartan saknas i den extraherade texten",
+      "detail": "AI: misstänkt — Geoportail-portalen visar mängder av kartlager men ingen drönar-/UAS-karta nämns i texten; förväntat drönarinnehåll saknas.",
       "last_modified": null,
-      "url": "https://www.geoportail.lu",
+      "url": "https://g-o.lu/uas",
+      "kind": "other"
+    },
+    {
+      "name": "🇱🇺 LU · DAC — Aperçu des règles",
+      "status": "ok",
+      "detail": "AI: ok — Fullständigt innehåll om DAC:s open-kategoriregler för drönare med underkategorier A1/A2/A3.",
+      "last_modified": null,
+      "url": "https://dac.gouvernement.lu/fr/drones/drones-let-me-fly/categorie-open.html",
       "kind": "other"
     },
     {
       "name": "🇸🇮 SI · datakälla",
       "status": "info",
-      "detail": "kunde inte hämtas (HTTP 403 Forbidden) — ingen AI-bedömning",
+      "detail": "kunde inte hämtas (RemoteDisconnected: Remote end closed connection without response) — ingen AI-bedömning",
       "last_modified": null,
       "url": "https://www.caa.si/geografske-omejitve-za-uas.html",
       "kind": "other"
@@ -37,15 +53,15 @@
     {
       "name": "🇸🇮 SI · CAA Slovenia — Predpisi o dronih",
       "status": "info",
-      "detail": "kunde inte hämtas (HTTP 403 Forbidden) — ingen AI-bedömning",
+      "detail": "kunde inte hämtas (RemoteDisconnected: Remote end closed connection without response) — ingen AI-bedömning",
       "last_modified": null,
       "url": "https://www.caa.si/brezpilotni-zrakoplovi.html",
       "kind": "other"
     },
     {
-      "name": "🇸🇮 SI · CAA Slovenia — Registracija operaterja",
+      "name": "🇸🇮 SI · CAA Slovenia — Registracija operatorja",
       "status": "ok",
-      "detail": "AI: ok — Slovensk UAS-portal för operatörsregistrering och pilotutbildning, matchar förväntat innehåll",
+      "detail": "AI: ok — Innehåller UAS-operatörsregistrering, fjärrpilotutbildning och A1/A3-examen från CAA Slovenia – förväntat innehåll.",
       "last_modified": null,
       "url": "https://uas.caa.si",
       "kind": "other"
@@ -53,7 +69,7 @@
     {
       "name": "🇨🇭 CH · datakälla",
       "status": "ok",
-      "detail": "AI: ok — BAZL:s drönarsida med flygregler, registrering, U-Space och geografiska restriktioner - förväntat innehåll.",
+      "detail": "AI: ok — BAZL:s officiella drönarsida med flygregler, registrering, U-space och geografiska restriktioner.",
       "last_modified": null,
       "url": "https://www.bazl.admin.ch/drohnen",
       "kind": "other"
@@ -61,7 +77,7 @@
     {
       "name": "🇨🇭 CH · FOCA — Als Betreiber registrieren",
       "status": "ok",
-      "detail": "AI: ok — Fullständig BAZL-sida om registrering av drönaroperatörer med dLIS, UAS-nummer och EASA-regler.",
+      "detail": "AI: ok — Giltig FOCA/BAZL-sida om registrering som drönaroperatör med UAS-betreibernummer och DLIS-anvisningar.",
       "last_modified": null,
       "url": "https://www.bazl.admin.ch/de/registrierung-drohnenbetreiber",
       "kind": "other"
@@ -69,7 +85,7 @@
     {
       "name": "🇨🇭 CH · Swiss Dronemap — Luftraumkarte",
       "status": "ok",
-      "detail": "AI: ok — Innehåller drönarkarta, DABS, NFZ, flygrestriktioner och EASA-regler — förväntad Swiss Dronemap-resurs.",
+      "detail": "AI: ok — Innehåller drönarkarta, NFZ, DABS, EASA-regler och flygrestriktioner för Schweiz — förväntat innehåll.",
       "last_modified": null,
       "url": "https://www.swiss-dronemap.ch",
       "kind": "other"
@@ -77,31 +93,39 @@
     {
       "name": "🇨🇭 CH · FOCA — Regelübersicht",
       "status": "ok",
-      "detail": "AI: ok — BAZL-sidan visar detaljerade drönarflygregler (kategorier A1-A3, EASA, FPV) som förväntat",
+      "detail": "AI: ok — Giltig FOCA/BAZL-sida med detaljerade flygregler för drönare (offene Kategorie, A1/A2/A3, Remote ID).",
       "last_modified": null,
       "url": "https://www.bazl.admin.ch/de/flugregeln-drohnen",
       "kind": "other"
     },
     {
       "name": "🇸🇰 SK · datakälla",
-      "status": "info",
-      "detail": "kunde inte hämtas (URLError: timed out) — ingen AI-bedömning",
+      "status": "ok",
+      "detail": "AI: ok — Slovakiens transportmyndighets drönarsida med geo-zoner, UAS-kategorier och registrering – korrekt innehåll.",
       "last_modified": null,
       "url": "https://letectvo.nsat.sk/en/unmanned-aviation/news/",
       "kind": "other"
     },
     {
+      "name": "🇸🇰 SK · Zemepisné oblasti UAS — Dopravný úrad",
+      "status": "ok",
+      "detail": "AI: ok — Sidan visar UAS zemepisné oblasti med KML-fil och drönarinnehåll från Dopravný úrad, som förväntat.",
+      "last_modified": null,
+      "url": "https://letectvo.nsat.sk/bezpilotne-letectvo/zemepisne-oblasti-uas/",
+      "kind": "other"
+    },
+    {
       "name": "🇸🇰 SK · Dopravný úrad — Predpisy pre drony",
-      "status": "info",
-      "detail": "kunde inte hämtas (URLError: timed out) — ingen AI-bedömning",
+      "status": "ok",
+      "detail": "AI: ok — Fullständigt drönarinnehåll: UAS-kategorier, CTR-koordinering, pilotprov och SORA – från Dopravný úrad.",
       "last_modified": null,
       "url": "https://letectvo.nsat.sk/bezpilotne-letectvo/",
       "kind": "other"
     },
     {
       "name": "🇸🇰 SK · Dopravný úrad — Registrácia prevádzkovateľa",
-      "status": "info",
-      "detail": "kunde inte hämtas (URLError: timed out) — ingen AI-bedömning",
+      "status": "ok",
+      "detail": "AI: ok — Full slovakisk text om UAS-registrering med poplatky, kategórie och Dopravný úrad-kontakt — korrekt resurs.",
       "last_modified": null,
       "url": "https://letectvo.nsat.sk/bezpilotne-letectvo/registracia-prevadzkovatelov-uas/",
       "kind": "other"
@@ -109,15 +133,15 @@
     {
       "name": "🇸🇰 SK · LPS — Mapa vzdušného priestoru",
       "status": "ok",
-      "detail": "AI: ok — Interaktiv luftrumskarta från LPS SR med NOTAM/varningar och AIP-hänvisningar, som förväntat",
+      "detail": "AI: ok — Visar Esri-karta med LPS SR luftrum, VFR Manual och AIP-referenser — förväntad flygkarta",
       "last_modified": null,
       "url": "https://gis.lps.sk",
       "kind": "other"
     },
     {
       "name": "🇸🇰 SK · Dopravný úrad — Prehľad pravidiel",
-      "status": "info",
-      "detail": "kunde inte hämtas (URLError: timed out) — ingen AI-bedömning",
+      "status": "ok",
+      "detail": "AI: ok — Innehåller detaljerade regler för drönarflygning enligt EU 2019/947, CTR-krav och förletsförberedelser — förväntat innehåll.",
       "last_modified": null,
       "url": "https://letectvo.nsat.sk/bezpilotne-letectvo/podmienky-vykonania-letu/",
       "kind": "other"
@@ -125,15 +149,15 @@
     {
       "name": "🇳🇱 NL · datakälla",
       "status": "ok",
-      "detail": "AI: ok — Officiell nederländsk regeringssida med drönarregler, kategorier, registrering och nyheter — förväntat innehåll.",
+      "detail": "AI: ok — Officiell nederländsk sida med drönarregler, registrering, vliegbewijs och luftrumsnyheter.",
       "last_modified": null,
-      "url": "https://www.rijksoverheid.nl/onderwerpen/drone",
+      "url": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/drone",
       "kind": "other"
     },
     {
       "name": "🇳🇱 NL · ILT — Droneregels",
       "status": "ok",
-      "detail": "AI: ok — Full ILT-sida med droneregler, riskkategorier och vergunningar — förväntat innehåll.",
+      "detail": "AI: ok — Innehåller fullständiga droneregler från ILT: risiconiveaus, categorie open/specifiek/gecertificeerd, vergunningen och EASA-info.",
       "last_modified": null,
       "url": "https://www.ilent.nl/onderwerpen/luchtvaart/drones-en-modelvliegtuigen",
       "kind": "other"
@@ -141,7 +165,7 @@
     {
       "name": "🇳🇱 NL · RDW — Registreren als exploitant",
       "status": "ok",
-      "detail": "AI: ok — Sidan innehåller drönarregler och exploitantnummer-registrering från RDW, som förväntat",
+      "detail": "AI: ok — Giltig RDW-drönarsida med exploitantnummer, vliegbewijs och registrering.",
       "last_modified": null,
       "url": "https://www.rdw.nl/drone",
       "kind": "other"
@@ -149,7 +173,7 @@
     {
       "name": "🇳🇱 NL · ILT — Overzicht van de regels",
       "status": "ok",
-      "detail": "AI: ok — Innehåller drönarregler och kategorier (open, specifiek, gecertificeerd) från ILT, som förväntat",
+      "detail": "AI: ok — Innehåller ILT-text om drönarregler och riskkategorier (open/specifiek/gecertificeerd), matchar förväntat innehåll",
       "last_modified": null,
       "url": "https://www.ilent.nl/onderwerpen/luchtvaart/drones-en-modelvliegtuigen/regels-voor-drones",
       "kind": "other"
@@ -157,7 +181,7 @@
     {
       "name": "🇮🇪 IE · datakälla",
       "status": "ok",
-      "detail": "AI: ok — Innehåller drönar-/UAS-innehåll från Irish Aviation Authority: registrering, geozones, luftrum, cookiebanner är sekundär",
+      "detail": "AI: ok — Officiell IAA-sida med omfattande drönarinnehåll: drone operator registration, UAS geographic zones, drone training, airspace.",
       "last_modified": null,
       "url": "https://www.iaa.ie/general-aviation/drones",
       "kind": "other"
@@ -165,7 +189,7 @@
     {
       "name": "🇮🇪 IE · IAA — Register as operator",
       "status": "ok",
-      "detail": "AI: ok — Fullständig IAA-sida om droneoperatörsregistrering med steg-för-steg och MySRS, matchar förväntat innehåll",
+      "detail": "AI: ok — Navigationen innehåller drönarregistrering (drone operator registration) och IAA-flyginnehåll, matchar förväntad resurs.",
       "last_modified": null,
       "url": "https://www.iaa.ie/general-aviation/drones/drone-register",
       "kind": "other"
@@ -173,31 +197,39 @@
     {
       "name": "🇮🇪 IE · IAA — Geographical zones map",
       "status": "ok",
-      "detail": "AI: ok — Innehåller drönar-/UAS-geografiska zoner från IAA, korrekt aviation-innehåll trots cookiebanner",
+      "detail": "AI: ok — Navigationen innehåller UAS geographic zones och drönarsektioner, förväntat IAA-innehåll.",
       "last_modified": null,
-      "url": "https://www.iaa.ie/general-aviation/drones/faqs/geographical-zones",
+      "url": "https://www.iaa.ie/general-aviation/drones/uas-geographic-zones",
       "kind": "other"
     },
     {
       "name": "🇮🇪 IE · SafeDrone — Airspace map",
       "status": "ok",
-      "detail": "AI: ok — Innehåller drönar-/luftrumskarta med IAA GeoJSON-data, geografiska zoner och NOTAM — exakt förväntat innehåll",
+      "detail": "AI: ok — Innehåller drönar-/airspace-zoner, IAA-data, NOTAM och UF101 — matchar förväntad airspace map",
       "last_modified": null,
       "url": "https://geozone.safedrone.ie/",
       "kind": "other"
     },
     {
       "name": "🇵🇹 PT · datakälla",
-      "status": "ok",
-      "detail": "AI: ok — ANAC-sida med EU-regelverk för UAS/drönare, luftrum 'u' och EASA-material — förväntad officiell drönarreglering",
+      "status": "info",
+      "detail": "kunde inte hämtas (HTTP 403 Forbidden) — ingen AI-bedömning",
       "last_modified": null,
       "url": "https://www.anac.pt/vPT/Generico/drones/legislacao_regulamentacao_uas/Paginas/LegislacaoeRegulamentacaoEspecifica.aspx",
       "kind": "other"
     },
     {
-      "name": "🇵🇹 PT · ANAC — Registar como operador",
+      "name": "🇵🇹 PT · ANAC — Mapa de geozonas UAS",
       "status": "ok",
-      "detail": "AI: ok — Innehåller ANAC:s fullständiga registreringsinformation för UAS-operatörer med länk till uas.anac.pt, motsvarar förväntat innehåll",
+      "detail": "AI: ok — Innehåller ANAC:s UAS-geozoner, kartfilter och no-fly zones enligt förväntat.",
+      "last_modified": null,
+      "url": "https://dnt.anac.pt/",
+      "kind": "other"
+    },
+    {
+      "name": "🇵🇹 PT · ANAC — Registar como operador",
+      "status": "info",
+      "detail": "kunde inte hämtas (HTTP 403 Forbidden) — ingen AI-bedömning",
       "last_modified": null,
       "url": "https://www.anac.pt/vPT/Generico/drones/registo_uas/Paginas/OperadoresdeUAS.aspx",
       "kind": "other"
@@ -205,15 +237,15 @@
     {
       "name": "🇵🇹 PT · NAV Portugal — Informação do espaço aéreo",
       "status": "ok",
-      "detail": "AI: ok — Innehåller NAV Portugals luftrums- och flygtrafiktjänstinformation (RIV, TMA, PMS), matchar förväntat innehåll",
+      "detail": "AI: ok — Officiell NAV Portugal-sida om luftrum, flygtrafiktjänst och TMA-omstrukturering – förväntat innehåll.",
       "last_modified": null,
       "url": "https://www.nav.pt",
       "kind": "other"
     },
     {
       "name": "🇵🇹 PT · ANAC — Resumo das regras para drones",
-      "status": "ok",
-      "detail": "AI: ok — Detaljerad ANAC-text om kategori aberta (open) för drönare, med regler och EU-förordning 2019/947.",
+      "status": "info",
+      "detail": "kunde inte hämtas (HTTP 403 Forbidden) — ingen AI-bedömning",
       "last_modified": null,
       "url": "https://www.anac.pt/vPT/Generico/drones/categoria_aberta/Paginas/CategoriaAberta.aspx",
       "kind": "other"
@@ -221,31 +253,31 @@
     {
       "name": "🇵🇹 PT · AAN — Autorização para filmagens aéreas",
       "status": "ok",
-      "detail": "AI: ok — Sidan visar AAN:s innehåll om levantamentos aéreos, drönare och kontaktuppgifter enligt förväntat.",
+      "detail": "AI: ok — Giltig AAN-sida om drönare och tillstånd för flygfotografering, med e-AAN och korrekt flygmyndighetsinnehåll.",
       "last_modified": null,
-      "url": "https://www.aan.pt/subPagina-AAN-001.005-levantamentos-a-reos",
+      "url": "https://www.aan.pt/subPagina-AAN-001.005.005-aeronaves-nao-tripuladas-drones",
       "kind": "other"
     },
     {
       "name": "🇮🇸 IS · datakälla",
       "status": "ok",
-      "detail": "AI: ok — Isländska transportmyndighetens drönarsida med regler, drönarkarta och regelverk – förväntat innehåll.",
+      "detail": "AI: ok — Isländska transportmyndighetens drönarsida med regler, drönarkarta och ansökningar – korrekt resurs",
       "last_modified": null,
       "url": "https://island.is/en/o/transport-authority/drones",
       "kind": "other"
     },
     {
-      "name": "🇮🇸 IS · FlyDrone.is – Loftrýmiskort",
+      "name": "🇮🇸 IS · FlyDrone.is — Skráning og A1/A3-próf",
       "status": "ok",
-      "detail": "AI: ok — Innehåller drönarregistrering hos isländska transportmyndigheten, EASA-relaterat, förväntat flygrelaterat innehåll.",
+      "detail": "AI: ok — Innehåller drönarregistrering, A1/A3, EASA och isländska transportmyndigheten — förväntat innehåll.",
       "last_modified": null,
       "url": "https://flydrone.is",
       "kind": "other"
     },
     {
-      "name": "🇮🇸 IS · island.is – Skráning dróna",
+      "name": "🇮🇸 IS · island.is — Skráning dróna",
       "status": "warn",
-      "detail": "AI: misstänkt — Generisk island.is-portal utan omnämnande av drönare/dróna; landar på startsidan istället för drönarregistrering.",
+      "detail": "AI: misstänkt — Visar island.is generella startsida med tjänstekategorier, ingen text om dróna/drönarregistrering som förväntat.",
       "last_modified": null,
       "url": "https://island.is",
       "kind": "other"
@@ -253,23 +285,31 @@
     {
       "name": "🇪🇪 EE · datakälla",
       "status": "ok",
-      "detail": "AI: ok — Officiell estnisk transportmyndighet med detaljerat innehåll om drönarregler, operatörsregistrering och fjärrpiloter",
+      "detail": "AI: ok — Officiell estnisk transportmyndighet med utförlig drönarinformation (operatörsregistrering, fjärrpilotcertifikat).",
       "last_modified": null,
       "url": "https://transpordiamet.ee/en/drones",
       "kind": "other"
     },
     {
+      "name": "🇪🇪 EE · Transpordiamet – Droonireeglid",
+      "status": "ok",
+      "detail": "AI: ok — Innehåller avsnitt 'droonide lennutamise reeglid' och full drönar-/UAS-meny från Transpordiamet.",
+      "last_modified": null,
+      "url": "https://transpordiamet.ee/lennundus-ja-lennuohutus/droonidmehitamata-ohusoidukid/droonide-lennutamise-reeglid",
+      "kind": "other"
+    },
+    {
       "name": "🇪🇪 EE · Transpordiamet – Registreeru käitajana",
       "status": "ok",
-      "detail": "AI: ok — Sidan visar korrekt innehåll om droneoperatörsregistrering enligt EU 2019/947 hos estniska Transpordiamet",
+      "detail": "AI: ok — Sidan visar droonide/mehitamata õhusõidukid-innehåll inkl. käitajaks registreerimine, matchar förväntad resurs.",
       "last_modified": null,
-      "url": "https://transpordiamet.ee/en/aviation-and-aviation-safety/flying-drones-estonia/operator-registration",
+      "url": "https://transpordiamet.ee/lennundus-ja-lennuohutus/droonidmehitamata-ohusoidukid-mos/kaitajaks-registreerimine",
       "kind": "other"
     },
     {
       "name": "🇪🇪 EE · Estonian Drone Map (UTM)",
       "status": "ok",
-      "detail": "AI: ok — Innehåller EANS UTM-karta med UAS-zoner och flygregistrering, matchar förväntat drönarkarta",
+      "detail": "AI: ok — Visar estniska UTM-drönarkartan med UAS-zoner, flygregistrering och EANS-villkor samt underhållsnotis",
       "last_modified": null,
       "url": "https://utm.eans.ee",
       "kind": "other"
@@ -277,15 +317,15 @@
     {
       "name": "🇪🇪 EE · Transpordiamet – Reeglite ülevaade",
       "status": "ok",
-      "detail": "AI: ok — Innehåller detaljerade dröjnarregler för open category med EU-förordning 2019/947, subkategorier A1-A3 — förväntad myndighetsresurs.",
+      "detail": "AI: ok — Innehåller droonregler och avatud kategooria-sektion från Transpordiamet, matchar förväntat innehåll",
       "last_modified": null,
-      "url": "https://transpordiamet.ee/en/open-category-flights",
+      "url": "https://transpordiamet.ee/avatud-kategooria",
       "kind": "other"
     },
     {
       "name": "🇦🇹 AT · datakälla",
       "status": "ok",
-      "detail": "AI: ok — Austro Control Dronespace-portal med drönarregler, geo-zoner (JSON), registrering och luftrumsdata – förväntad österrikisk källa.",
+      "detail": "AI: ok — Austro Control dronespace-portalen med drönarregler, registrering, geo-zoner och JSON-filer – förväntat österrikiskt luftrumsinnehåll.",
       "last_modified": null,
       "url": "https://www.dronespace.at/",
       "kind": "other"
@@ -293,7 +333,7 @@
     {
       "name": "🇦🇹 AT · Austro Control — Als Betreiber registrieren",
       "status": "ok",
-      "detail": "AI: ok — Innehåller detaljerad Austro Control-registreringsinfo för drönaroperatörer, matchar förväntat innehåll",
+      "detail": "AI: ok — Fullständigt registreringsinnehåll för drönaroperatörer med Austro Control-navigation och FAQ, matchar förväntad resurs.",
       "last_modified": null,
       "url": "https://www.dronespace.at/registrierung/allgemeine_informationen",
       "kind": "other"
@@ -301,15 +341,15 @@
     {
       "name": "🇦🇹 AT · Dronespace.at — Luftraumkarte",
       "status": "ok",
-      "detail": "AI: ok — Austro Control Dronespace-portalen med drönarinfo, registrering och geo-zoner — förväntat innehåll.",
+      "detail": "AI: ok — Innehåller Austro Control dronespace-info om luftrum och UAS-regler, förväntad resurs",
       "last_modified": null,
-      "url": "https://www.dronespace.at",
+      "url": "https://map.dronespace.at",
       "kind": "other"
     },
     {
       "name": "🇦🇹 AT · Austro Control — Schulung und Prüfungen",
       "status": "ok",
-      "detail": "AI: ok — Innehåller Drohnenführerschein-info och FAQ från Austro Control, korrekt drönarresurs",
+      "detail": "AI: ok — Innehåller fullständig info om drohnenführerschein, prüfungar och Austro Control — matchar förväntat innehåll.",
       "last_modified": null,
       "url": "https://www.dronespace.at/drohnenfuehrerschein",
       "kind": "other"
@@ -317,23 +357,31 @@
     {
       "name": "🇩🇰 DK · datakälla",
       "status": "ok",
-      "detail": "AI: ok — Officiell dansk drönarsida från Trafikstyrelsen med dronezoner, regler och registrering.",
+      "detail": "AI: ok — Innehåller danska drönarregler, dronezoner och Trafikstyrelsens kontaktuppgifter — korrekt resurs.",
       "last_modified": null,
       "url": "https://www.droneregler.dk/",
       "kind": "other"
     },
     {
+      "name": "🇩🇰 DK · Trafikstyrelsen — Registrér som operatør",
+      "status": "ok",
+      "detail": "AI: ok — Innehållet matchar: Trafikstyrelsens sida om registrering som privat droneoperatør, med fullständig vägledning och kontaktuppgifter.",
+      "last_modified": null,
+      "url": "https://www.droneregler.dk/fritidsdroneflyvning/registrer-dig-som-privat-droneoperatoer",
+      "kind": "other"
+    },
+    {
       "name": "🇩🇰 DK · Droneregler.dk — Kort og regler",
       "status": "ok",
-      "detail": "AI: ok — Innehåller dronezoner, droneregler, fjernpilot och Trafikstyrelsen — förväntat droneinnehåll.",
+      "detail": "AI: ok — Innehåller danska droneregler, dronezoner-kort, droneguide och Trafikstyrelsens kontaktinfo — förväntat innehåll.",
       "last_modified": null,
       "url": "https://www.droneregler.dk",
       "kind": "other"
     },
     {
-      "name": "🇩🇰 DK · Naviair — Luftruminformation",
+      "name": "🇩🇰 DK · Naviair — Luftrumsinformation",
       "status": "ok",
-      "detail": "AI: ok — Naviairs officiella sida med luftruminformation, flyveledelse och droner samt aktuella nyheter från 2026.",
+      "detail": "AI: ok — Naviairs officiella sida med flyveledelse, luftrum, droner och aktuella nyheter 2026 – förväntat innehåll.",
       "last_modified": null,
       "url": "https://www.naviair.dk",
       "kind": "other"
@@ -341,23 +389,23 @@
     {
       "name": "🇷🇴 RO · datakälla",
       "status": "warn",
-      "detail": "AI: misstänkt — Sidan visar bara en CAPTCHA/anti-spam-verifiering, inget drönar- eller luftrumsinnehåll",
+      "detail": "AI: misstänkt — CAPTCHA-sida/botverifiering dominerar texten, inget drönar- eller luftrumsinnehåll syns",
       "last_modified": null,
-      "url": "https://www.caa.ro/page/uas",
+      "url": "https://www.caa.ro/ro/pages/drone",
       "kind": "other"
     },
     {
       "name": "🇷🇴 RO · ROMATSA — Harta spațiului aerian",
-      "status": "warn",
-      "detail": "AI: misstänkt — Sidan visar en CAPTCHA/anti-bot-verifiering med support-ID, inte luftrumskarta",
+      "status": "info",
+      "detail": "kunde inte hämtas (URLError: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)) — ingen AI-bedömning",
       "last_modified": null,
-      "url": "https://www.romatsa.ro",
+      "url": "https://flightplan.romatsa.ro/init/drones",
       "kind": "other"
     },
     {
       "name": "🇩🇪 DE · datakälla",
       "status": "ok",
-      "detail": "AI: ok — Officiell dipul-sida med WFS/WMS-tjänster för geografiska drönarområden, layers och luftrumsdata.",
+      "detail": "AI: ok — DIPUL WFS/WMS-sida med fullständig dokumentation av geografiska gebiete, GetCapabilities-länkar och layerlista – förväntad drönardatakälla.",
       "last_modified": null,
       "url": "https://dipul.de/homepage/de/informationen/geografische-gebiete/wfs-wms/",
       "kind": "other"
@@ -365,25 +413,25 @@
     {
       "name": "🇩🇪 DE · dipul – Offizielle Drohnenkarte",
       "status": "ok",
-      "detail": "AI: ok — Innehåller dipul MapTool, geozoner och kartlager – korrekt drönarkarta",
+      "detail": "AI: ok — dipul MapTool med geografiska gebiet, zoom och kartlager – korrekt dronkarta",
       "last_modified": null,
       "url": "https://maptool-dipul.dfs.de",
       "kind": "other"
     },
     {
-      "name": "🇩🇪 DE · LBA – Registrierung & Fernpilotenzeugnis",
+      "name": "🇩🇪 DE · LBA – Registrierung & Fernpiloten-Zertifikate",
       "status": "ok",
-      "detail": "AI: ok — Innehåller LBA drohnen-innehåll: betreiberregistrierung, fernpiloten, kompetenznachweis A1/A3 – matchar förväntad resurs.",
+      "detail": "AI: ok — LBA-sidan visar drönarinnehåll: registrering, fernpiloten-zertifikate, kompetenznachweis A1/A3 m.m.",
       "last_modified": null,
       "url": "https://www.lba.de/DE/Drohnen/Drohnen_node.html",
       "kind": "other"
     },
     {
-      "name": "🇩🇪 DE · Droniq – Drohnenflug-App",
+      "name": "🇩🇪 DE · Droniq – TraX Drohnen-App",
       "status": "ok",
-      "detail": "AI: ok — Droniq-drönarapp, nu rebrandad till TraX, med geozoner, luftrum och drönarflygsinfo – förväntat innehåll finns kvar.",
+      "detail": "AI: ok — Visar Droniq TraX drönar-app med flygplanering, luftlage och geozon-kontroll – förväntat innehåll finns.",
       "last_modified": null,
-      "url": "https://droniq.de/droniq-app/",
+      "url": "https://droniq.de/drohnenapp-trax",
       "kind": "other"
     },
     {
@@ -397,7 +445,7 @@
     {
       "name": "🇪🇸 ES · AESA — Normativa de drones",
       "status": "ok",
-      "detail": "AI: ok — Innehåller AESA:s drönarnormativa (UAS/drones, registro, zonas geográficas) på spanska som förväntat",
+      "detail": "AI: ok — Full AESA-sida med omfattande UAS/drönar-normativa, registrering och kategorier",
       "last_modified": null,
       "url": "https://www.seguridadaerea.gob.es/es/ambitos/drones",
       "kind": "other"
@@ -405,7 +453,7 @@
     {
       "name": "🇪🇸 ES · AESA — Registro como operador",
       "status": "ok",
-      "detail": "AI: ok — AESA-sidan om registrering av drönaroperatör med fullständig text om reglemente 2019/947 och registreringskrav",
+      "detail": "AI: ok — Fullständig AESA-text om registrering som drönaroperatör enligt 2019/947, matchar förväntat innehåll",
       "last_modified": null,
       "url": "https://www.seguridadaerea.gob.es/es/ambitos/drones/registro-de-operador-de-drones-uas",
       "kind": "other"
@@ -413,15 +461,15 @@
     {
       "name": "🇫🇷 FR · datakälla",
       "status": "ok",
-      "detail": "AI: ok — Officiell fransk UAS-karta med drönarrestriktioner (SIA/DSAC), uppdaterad juli 2025",
+      "detail": "AI: ok — Officiell DGAC-datakälla för UAS-restriktioner med WMS/WFS-API:er, intakt och relevant drönardata",
       "last_modified": null,
-      "url": "https://www.geoportail.gouv.fr/donnees/restrictions-pour-drones-de-loisir",
+      "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/DGAC_RESTRICTIONS-UAS",
       "kind": "other"
     },
     {
       "name": "🇫🇷 FR · DGAC — Réglementation des drones",
-      "status": "ok",
-      "detail": "AI: ok — Fullständig DGAC-text om drönarregler i öppen kategori, klasser C0-C4, utbildning och registrering.",
+      "status": "info",
+      "detail": "kunde inte hämtas (HTTP 403 Forbidden) — ingen AI-bedömning",
       "last_modified": null,
       "url": "https://www.ecologie.gouv.fr/politiques-publiques/exploitation-drones-categorie-ouverte",
       "kind": "other"
@@ -429,7 +477,7 @@
     {
       "name": "🇫🇷 FR · AlphaTango — S'enregistrer comme exploitant",
       "status": "ok",
-      "detail": "AI: ok — AlphaTango-portalen för dronoperatörer med DGAC, kontoregistrering och UAS-länkar – förväntat innehåll.",
+      "detail": "AI: ok — AlphaTango-portalen för drönaroperatörer med DGAC-innehåll och UAS-länkar, som förväntat",
       "last_modified": null,
       "url": "https://alphatango.aviation-civile.gouv.fr",
       "kind": "other"
@@ -437,7 +485,7 @@
     {
       "name": "🇫🇷 FR · Règles de pilotage de drone — Service-Public.fr",
       "status": "ok",
-      "detail": "AI: ok — Innehåller drönarreglering för kategori öppen, CE-klasser och pilotregler — förväntat innehåll trots cookietext",
+      "detail": "AI: ok — Fullständig dröninnehåll om flygregler, klasser C0-C4, DGAC-registrering och utbildning — matchar förväntad resurs.",
       "last_modified": null,
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34630",
       "kind": "other"
@@ -445,25 +493,33 @@
     {
       "name": "🇫🇮 FI · datakälla",
       "status": "ok",
-      "detail": "AI: ok — Traficoms sida om miehittämätön ilmailu med drönarregler, luftrumszoner och UAS-info — förväntad myndighetskälla.",
+      "detail": "AI: ok — Traficoms officiella sida för miehittämätön ilmailu med drönarregler, UAS-ilmatilavyöhykkeet och registrering – förväntat innehåll.",
       "last_modified": null,
-      "url": "https://droneinfo.fi/en/droneinfo-front-page",
+      "url": "https://www.traficom.fi/fi/miehittamaton-ilmailu",
       "kind": "other"
     },
     {
       "name": "🇫🇮 FI · Traficom – Rekisteröidy käyttäjäksi",
       "status": "ok",
-      "detail": "AI: ok — Traficoms droonisidor med registrering, teoriprov och miehittämätön ilmailu-innehåll är intakt.",
+      "detail": "AI: ok — Traficoms sida om drönarregistrering och teoriprov, matchar förväntat innehåll med operatörsregistrering och A1/A3-prov.",
       "last_modified": null,
-      "url": "https://droneinfo.fi/en/registering-drone-operator",
+      "url": "https://traficom.fi/fi/miehittamaton-ilmailu/rekisteroityminen-ja-teoriakoe",
       "kind": "other"
     },
     {
-      "name": "🇫🇮 FI · Droneinfo.fi – Ilmatilakartta",
-      "status": "ok",
-      "detail": "AI: ok — Traficoms sida om miehittämätön ilmailu med drönarregler, ilmatilavyöhykkeet och UAS-nyheter – förväntat innehåll.",
+      "name": "🇫🇮 FI · Fintraffic Sky – Ilmatilakartta",
+      "status": "info",
+      "detail": "kunde inte hämtas (HTTP 403 Forbidden) — ingen AI-bedömning",
       "last_modified": null,
-      "url": "https://www.droneinfo.fi",
+      "url": "https://sky.fintraffic.fi/",
+      "kind": "other"
+    },
+    {
+      "name": "🇫🇮 FI · Traficom – Koulutus ja kokeet",
+      "status": "ok",
+      "detail": "AI: ok — Sidan innehåller detaljerat Traficom-innehåll om verkkoteoriakoe A1/A3 för drönare, matchar förväntat ämne.",
+      "last_modified": null,
+      "url": "https://traficom.fi/fi/miehittamaton-ilmailu/verkkoteoriakoe-toiminnan-alakategoriaan-a1-ja-a3",
       "kind": "other"
     },
     {
@@ -477,7 +533,7 @@
     {
       "name": "🇸🇪 SE · Transportstyrelsen — Drönarregler",
       "status": "ok",
-      "detail": "AI: ok — Aktuellt drönarinnehåll från Transportstyrelsen med regler, avgifter och SORA-info.",
+      "detail": "AI: ok — Full drönarmeny från Transportstyrelsen med drönarflygguiden, operatörsregistrering och tillstånd; endast driftstörningsnotis men innehållet intakt",
       "last_modified": null,
       "url": "https://www.transportstyrelsen.se/sv/luftfart/luftfartyg-och-luftvardighet/dronare/",
       "kind": "other"
@@ -491,9 +547,9 @@
       "kind": "other"
     },
     {
-      "name": "🇸🇪 SE · Operatörsregistrering (krävs ≥250g eller kamera)",
+      "name": "🇸🇪 SE · Operatörsregistrering (krävs ≥250 g eller kamera, 250 kr/år)",
       "status": "ok",
-      "detail": "AI: ok — Innehåller drönarrelaterat innehåll: registrera operatör, drönarkort och guide från Transportstyrelsen",
+      "detail": "AI: ok — Transportstyrelsens drönarsida med operatörsregistrering och drönarkort, förväntat innehåll finns.",
       "last_modified": null,
       "url": "https://dronarsidan.transportstyrelsen.se/",
       "kind": "other"
@@ -501,7 +557,7 @@
     {
       "name": "🇸🇪 SE · Drönarkort A1/A3 — teoriprov online (krävs ≥250 g, från 15 år)",
       "status": "ok",
-      "detail": "AI: ok — Transportstyrelsens drönarsida med A1/A3-teoriprov online, 40 frågor, åldersgräns 15 år — matchar förväntat innehåll.",
+      "detail": "AI: ok — Transportstyrelsens drönarsida med fjärrpilotutbildning och A1/A3-innehåll, bara IT-störningsnotis utöver menyer",
       "last_modified": null,
       "url": "https://www.transportstyrelsen.se/sv/luftfart/luftfartyg-och-luftvardighet/dronare/dronarkort-och-utbildning/",
       "kind": "other"
@@ -509,7 +565,7 @@
     {
       "name": "🇳🇴 NO · datakälla",
       "status": "ok",
-      "detail": "AI: ok — Luftfartstilsynets dronesida med droneregler, registrering och forskrifter; cookiebanner men riktigt innehåll finns.",
+      "detail": "AI: ok — Luftfartstilsynets drönarsida med droneregler, dronesoner.no, registrering och forskrifter – förväntat innehåll.",
       "last_modified": null,
       "url": "https://www.luftfartstilsynet.no/droner/",
       "kind": "other"
@@ -517,23 +573,31 @@
     {
       "name": "🇳🇴 NO · Avinor – Fly drone i Norge",
       "status": "ok",
-      "detail": "AI: ok — Innehåller relevant drönarinformation från Avinor om att flyga drönare i Norge.",
+      "detail": "AI: ok — Sidan innehåller aktuell droneinformation: regler, fem-kilometerszon och ninoxdrone2-appen vid flygplatser.",
       "last_modified": null,
-      "url": "https://www.avinor.no/en/practical-info/drone/",
+      "url": "https://www.avinor.no/praktisk-info/drone/",
       "kind": "other"
     },
     {
       "name": "🇳🇴 NO · Avinor Dronekart",
-      "status": "warn",
-      "detail": "AI: misstänkt — Sidan visar en ArcGIS-inloggningssida istället för dronekartan",
+      "status": "ok",
+      "detail": "AI: ok — Dronekart med norska flygplatser och text om droneoperationer inom 5km, Ninox Drone-godkännande — förväntat innehåll.",
       "last_modified": null,
-      "url": "https://experience.arcgis.com/experience/95695705756d477d8a166150a6b7b831/page/Dronekart/",
+      "url": "https://experience.arcgis.com/experience/9d098dbc738e436f9525fdb4ef443f61",
+      "kind": "other"
+    },
+    {
+      "name": "🇳🇴 NO · NinoxDrone – søk tillatelse",
+      "status": "ok",
+      "detail": "AI: ok — NinoxDrone-appen från Avinor, beskriver tillstånd för drönaroperationer inom 5 km-zon – förväntat innehåll.",
+      "last_modified": null,
+      "url": "https://utm.avinor.no/avm",
       "kind": "other"
     },
     {
       "name": "🇳🇴 NO · Flydrone.no – registrering og sertifikat",
       "status": "ok",
-      "detail": "AI: ok — Innehåller Norges officiella droneregister med registrering, gebyr och CAA-kontaktinfo",
+      "detail": "AI: ok — Innehåller Norges officiella droneregister med registrering, gebyr och Luftfartstilsynet-info.",
       "last_modified": null,
       "url": "https://flydrone.no",
       "kind": "other"
@@ -541,7 +605,7 @@
     {
       "name": "🇺🇸 US · datakälla",
       "status": "ok",
-      "detail": "AI: ok — FAA:s drönarsida med regler, registrering, remote ID och luftrumsresurser – förväntat innehåll.",
+      "detail": "AI: ok — FAA:s drönarsida med regler, registrering, B4UFLY, LAANC och Part 107 – förväntat luftrumsinnehåll.",
       "last_modified": null,
       "url": "https://www.faa.gov/uas",
       "kind": "other"
@@ -549,7 +613,7 @@
     {
       "name": "🇺🇸 US · FAA DroneZone — Registration",
       "status": "ok",
-      "detail": "AI: ok — FAA DroneZone med drönarregistrering, kontoinloggning och sUAS-integritetstexter – förväntat innehåll.",
+      "detail": "AI: ok — Officiell FAA DroneZone-sida med drönarregistrering, airspace-auktorisation och Privacy Act-text — förväntat innehåll.",
       "last_modified": null,
       "url": "https://faadronezone-access.faa.gov/",
       "kind": "other"
@@ -557,7 +621,7 @@
     {
       "name": "🇺🇸 US · B4UFLY — Airspace check",
       "status": "ok",
-      "detail": "AI: ok — FAA:s B4UFLY-sida med drönar- och luftrumsinnehåll, korrekt navigering och rubriker.",
+      "detail": "AI: ok — FAA:s officiella sida om B4UFLY-appen med drönar- och luftrumsinnehåll, korrekt domän och navigering.",
       "last_modified": null,
       "url": "https://www.faa.gov/uas/getting_started/b4ufly",
       "kind": "other"
@@ -565,7 +629,7 @@
     {
       "name": "🇺🇸 US · LAANC — Authorize via Aloft (free)",
       "status": "ok",
-      "detail": "AI: ok — Inloggningssida för Aloft Air Control som nämner LAANC-auktoriseringar och luftrum, matchar förväntad resurs",
+      "detail": "AI: ok — Inloggningssida för Aloft Air Control som nämner LAANC-auktorisering och airspace, matchar förväntat innehåll",
       "last_modified": null,
       "url": "https://air.aloft.ai/",
       "kind": "other"
@@ -573,7 +637,7 @@
     {
       "name": "🇺🇸 US · TRUST — Recreational safety test",
       "status": "ok",
-      "detail": "AI: ok — FAA-sida om TRUST, recreational UAS safety test, med relevant drönarinnehåll och navigering",
+      "detail": "AI: ok — FAA:s TRUST-sida om recreational UAS safety test med relevant drönarinnehåll och navigation",
       "last_modified": null,
       "url": "https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates",
       "kind": "other"

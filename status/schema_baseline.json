@@ -1,12 +1,70 @@
 {
   "version": 1,
-  "generated": "2026-08-02T07:50:15.563031+00:00",
+  "generated": "2026-12-10T12:27:35.987114+00:00",
   "feeds": {
     "https://pappilappi.com/airspace/lu-zones.geojson": {
       "iso": "LU",
       "label": "lu-zones",
       "fingerprint": {
-        "feature_count": 47,
+        "feature_count": 43,
+        "geometry_types": [
+          "Polygon"
+        ],
+        "property_keys": [
+          "_zoneType",
+          "activity",
+          "applicability",
+          "authority",
+          "conditions",
+          "dataSource",
+          "ed269_identifier",
+          "ed269_restriction",
+          "email",
+          "end_time",
+          "identifier",
+          "lowerLimit",
+          "lowerRef",
+          "message",
+          "name",
+          "phone",
+          "siteUrl",
+          "sketch",
+          "start_time",
+          "uom",
+          "upperLimit",
+          "upperRef"
+        ],
+        "sample": {
+          "_zoneType": "str:RSTA",
+          "activity": "str:ACTIF",
+          "applicability": "list:[{'startDateTime': '2023-01-01T01:00:00+",
+          "authority": "str:Armée Luxembourgeoise",
+          "dataSource": "str:dac-lu",
+          "ed269_identifier": "str:SPECI16",
+          "ed269_restriction": "str:REQ_AUTHORISATION",
+          "email": "str:opscell@armee.etat.lu",
+          "end_time": "str:2031-01-01T00:59:59+01:00",
+          "identifier": "str:EL-UAS-S16",
+          "lowerLimit": "int:0",
+          "lowerRef": "str:AGL",
+          "message": "str:Activité : ACTIF\nDébut d'activité : 01/0",
+          "name": "str:Militaire - Herrenberg",
+          "siteUrl": "str:https://map.geoportail.lu/downloadpdf?fi",
+          "sketch": "str:EL-UAS-S16.pdf",
+          "start_time": "str:2023-01-01T01:00:00+01:00",
+          "uom": "str:M",
+          "upperLimit": "int:120",
+          "upperRef": "str:AGL"
+        }
+      },
+      "first_seen": "2026-07-02T04:59:52.687175+00:00",
+      "updated": "2026-12-10T12:27:35.987114+00:00"
+    },
+    "https://pappilappi.com/airspace/si-aviation.geojson": {
+      "iso": "SI",
+      "label": "si-aviation",
+      "fingerprint": {
+        "feature_count": 54,
         "geometry_types": [
           "Polygon"
         ],
@@ -14,63 +72,60 @@
           "_zoneType",
           "authority",
           "dataSource",
-          "ed269_restriction",
           "identifier",
+          "lowerLimit",
+          "lowerRef",
           "message",
           "name",
           "uom",
-          "upperLimit"
+          "upperLimit",
+          "upperRef"
         ],
         "sample": {
-          "_zoneType": "str:P",
-          "authority": "str:Direction de l'Aviation Civile",
-          "dataSource": "str:dac-lu",
-          "ed269_restriction": "str:PROHIBITED",
-          "identifier": "str:SPECI12",
-          "message": "str:Please consult https://g-o.lu/uas to che",
-          "name": "str:EL-UAS-S12",
-          "uom": "str:M",
-          "upperLimit": "int:120"
+          "_zoneType": "str:ATZ",
+          "authority": "str:OurAirports (PD) — awareness radius",
+          "dataSource": "str:ourairports",
+          "identifier": "str:LJAJ",
+          "name": "str:Ajdovščina Airfield"
         }
       },
-      "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "first_seen": "2026-12-10T12:27:35.987114+00:00",
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
-    "https://pappilappi.com/airspace/si-zones.geojson": {
+    "https://pappilappi.com/airspace/si-nature.geojson": {
       "iso": "SI",
-      "label": "si-zones",
+      "label": "si-nature",
       "fingerprint": {
-        "feature_count": 70,
+        "feature_count": 461,
         "geometry_types": [
+          "MultiPolygon",
           "Polygon"
         ],
         "property_keys": [
           "_zoneType",
           "authority",
+          "category",
           "dataSource",
           "identifier",
-          "message",
-          "name",
-          "sourceLayer"
+          "name"
         ],
         "sample": {
-          "_zoneType": "str:P",
-          "authority": "str:CAA Slovenia",
-          "dataSource": "str:caa-si",
-          "identifier": "str:JEK_PROHIBITED/1",
-          "message": "str:Preverite pogoje cone.",
-          "name": "str:Prepovedana cona - Nuklearna elektrarna ",
-          "sourceLayer": "str:JEK_PROHIBITED"
+          "_zoneType": "str:SI_NATURE",
+          "authority": "str:ARSO",
+          "category": "str:Naravni rezervat",
+          "dataSource": "str:arso-nature",
+          "identifier": "str:SI.ARSO.ZAV_OBM_POLI_661",
+          "name": "str:Naravni rezervat"
         }
       },
-      "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "first_seen": "2026-12-10T12:27:35.987114+00:00",
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/ch-luftfahrthindernis.geojson": {
       "iso": "CH",
       "label": "luftfahrthindernis",
       "fingerprint": {
-        "feature_count": 14367,
+        "feature_count": 14471,
         "geometry_types": [
           "LineString"
         ],
@@ -94,24 +149,25 @@
         ],
         "sample": {
           "_zoneType": "str:OBSTACLE_CH",
+          "airport": "str:LSZQ",
           "dataSource": "str:geo.admin.ch",
-          "effectiveDate": "str:2024-08-21",
+          "effectiveDate": "str:2011-01-01",
           "group": "str:NO",
           "lighting": "str:NONE",
           "marking": "str:NONE",
-          "maxHeightAGL": "str:35",
+          "maxHeightAGL": "str:53",
           "modified": "str:NO",
-          "name": "str:Brücke (35 m)",
+          "name": "str:Brücke (53 m)",
           "obstacleType": "str:BRIDGE",
-          "registrationnumber": "str:GR24001478",
+          "registrationnumber": "str:222JU30021",
           "small": "str:NO",
           "sourceLayer": "str:ch.bazl.luftfahrthindernis",
-          "topElevationAMSL": "str:1509.9",
-          "uuid": "str:8cdbf2a5-1303-41b6-98c2-b964dfa3bb2a"
+          "topElevationAMSL": "str:502.8",
+          "uuid": "str:58c727c7-d1e8-4c2d-b510-41cf8774d291"
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/ch-ctr.geojson": {
       "iso": "CH",
@@ -151,7 +207,7 @@
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/ch-tma.geojson": {
       "iso": "CH",
@@ -191,7 +247,7 @@
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/ch-cta.geojson": {
       "iso": "CH",
@@ -231,13 +287,13 @@
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/ch-uas-aktivitaetszonen.geojson": {
       "iso": "CH",
       "label": "ch-uas-aktivitaetszonen",
       "fingerprint": {
-        "feature_count": 73,
+        "feature_count": 34,
         "geometry_types": [
           "MultiPolygon"
         ],
@@ -257,125 +313,104 @@
           "routelocation_it",
           "sourceLayer",
           "startdatetime",
+          "uas_information_only",
           "upperlimit",
           "validity"
         ],
         "sample": {
           "_zoneType": "str:UAS_AKT_CH",
-          "coordination": "str:+41 77 268 47 00",
+          "coordination": "str:+41 58 221 98 31",
           "dataSource": "str:geo.admin.ch",
-          "description": "str:UNMANNED ACFT ACT WILL TAKE PLACE AT LSM",
-          "enddatetime": "str:2026-10-01T22:00:00",
-          "existingdetectionsystems": "str:Coordination with ATC",
-          "heightaboveground": "str:250m / 820ft",
-          "label": "str:Dübendorf LSMD",
+          "description": "str:UNMANNED DRONE BEYOND VISUAL LINE OF SIG",
+          "enddatetime": "str:2027-02-01",
+          "existingdetectionsystems": "str:Ground receivers: ADS-B IN, FLARM IN, Mo",
+          "heightaboveground": "str:115m / 377ft",
+          "label": "str:Solothurn-Hägendorf",
           "lowerlimit": "str:GND",
-          "routelocation_de": "str:Dübendorf LSMD",
-          "routelocation_en": "str:Dübendorf LSMD",
-          "routelocation_fr": "str:Dübendorf LSMD",
-          "routelocation_it": "str:Dübendorf LSMD",
+          "routelocation_de": "str:Solothurn-Hägendorf",
+          "routelocation_en": "str:Solothurn-Hägendorf",
+          "routelocation_fr": "str:Solothurn-Hägendorf",
+          "routelocation_it": "str:Solothurn-Hägendorf",
           "sourceLayer": "str:ch.bazl.uas-aktivitaetszonen",
-          "startdatetime": "str:2026-04-21T22:00:00",
-          "upperlimit": "str:775m / 2542ft",
-          "validity": "str:LSMD ATC ON, Mo-Fr"
+          "startdatetime": "str:2026-12-02",
+          "uas_information_only": "bool:True",
+          "upperlimit": "str:1123m / 3684ft",
+          "validity": "str:1745 - 0630 (LT), Daily"
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/ch-jagdbanngebiete.geojson": {
       "iso": "CH",
       "label": "ch-jagdbanngebiete",
       "fingerprint": {
-        "feature_count": 114,
+        "feature_count": 43,
         "geometry_types": [
           "MultiPolygon"
         ],
         "property_keys": [
           "_zoneType",
           "dataSource",
-          "flaeche_ha",
-          "gebietsname",
+          "key_name",
+          "key_obj",
           "label",
-          "objektnummer",
-          "refobjblatt",
+          "name",
           "sourceLayer",
-          "typ_de",
-          "typ_en",
-          "typ_fr",
-          "typ_it"
+          "typ"
         ],
         "sample": {
           "_zoneType": "str:JAGDBANN_CH",
           "dataSource": "str:geo.admin.ch",
-          "flaeche_ha": "float:2011.7",
-          "gebietsname": "str:Augstmatthorn",
-          "label": "str:Augstmatthorn",
-          "objektnummer": "str:1",
-          "refobjblatt": "str:https://api3.geo.admin.ch/featureattachm",
-          "sourceLayer": "str:ch.bafu.bundesinventare-jagdbanngebiete",
-          "typ_de": "str:Gebiet mit partiellen Schutzbestimmungen",
-          "typ_en": "str:Area with partial protection regulations",
-          "typ_fr": "str:Zones soumises à des dispositions de pro",
-          "typ_it": "str:Zone a protezione parziale"
+          "key_name": "str:Augstmatthorn",
+          "key_obj": "int:1",
+          "label": "int:1",
+          "name": "str:Augstmatthorn",
+          "sourceLayer": "str:ch.bafu.schutzgebiete-aulav_jagdbanngebi",
+          "typ": "str:Eidg. Jagdbanngebiet"
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/ch-vogelreservate.geojson": {
       "iso": "CH",
       "label": "ch-vogelreservate",
       "fingerprint": {
-        "feature_count": 106,
+        "feature_count": 35,
         "geometry_types": [
-          "MultiPolygon"
+          "MultiPolygon",
+          "Polygon"
         ],
         "property_keys": [
           "_zoneType",
           "dataSource",
+          "key_name",
+          "key_obj",
           "label",
           "name",
-          "obj_gisflaeche",
-          "objnummer",
-          "refobjblatt",
-          "schutzebene_de",
-          "schutzebene_fr",
-          "schutzebene_it",
-          "schutzkategorie_de",
-          "schutzkategorie_fr",
-          "schutzkategorie_it",
-          "shape_area",
           "sourceLayer",
-          "teilgebiet"
+          "typ"
         ],
         "sample": {
           "_zoneType": "str:VOGELRES_CH",
           "dataSource": "str:geo.admin.ch",
-          "label": "str:Ermatinger Becken (TG)",
+          "key_name": "str:Ermatinger Becken (TG)",
+          "key_obj": "int:1",
+          "label": "int:1",
           "name": "str:Ermatinger Becken (TG)",
-          "obj_gisflaeche": "float:440.9",
-          "objnummer": "int:1",
-          "refobjblatt": "str:https://api3.geo.admin.ch/featureattachm",
-          "schutzebene_de": "str:International",
-          "schutzebene_fr": "str:International",
-          "schutzebene_it": "str:Internazionale",
-          "schutzkategorie_de": "str:Wildschadenperimeter",
-          "schutzkategorie_fr": "str:Périmètre des dégats dus au gibier",
-          "schutzkategorie_it": "str:Perimetro dei canni causati dalla selvag",
-          "shape_area": "float:1220138.66425246",
-          "sourceLayer": "str:ch.bafu.bundesinventare-vogelreservate",
-          "teilgebiet": "str:V"
+          "sourceLayer": "str:ch.bafu.schutzgebiete-aulav_uebrige",
+          "typ": "str:WildUndZugvogelReservat"
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/ch-sicherheitszonenplan.geojson": {
       "iso": "CH",
       "label": "ch-sicherheitszonenplan",
       "fingerprint": {
-        "feature_count": 51,
+        "feature_count": 52,
         "geometry_types": [
           "MultiPolygon"
         ],
@@ -412,30 +447,30 @@
         ],
         "sample": {
           "_zoneType": "str:SICHERHEIT_CH",
-          "approval_date": "str:2009-07-01T00:00:00.000",
-          "canton": "str:VS",
+          "approval_date": "str:1970-04-14T00:00:00.000",
+          "canton": "str:FR",
           "dataSource": "str:geo.admin.ch",
           "doc_description": "str:",
-          "doc_id": "str:ch20bn9n00016994##ch20bn9n00016995",
-          "label": "str:ch20bn9n00016944",
-          "latest_modification": "str:2009-01-20",
+          "doc_id": "str:ch20bn9n00016986",
+          "label": "str:ch20bn9n00016943",
+          "latest_modification": "str:1970-01-01",
           "legalstatus_de": "str:in Kraft",
           "legalstatus_fr": "str:en vigueur",
           "legalstatus_it": "str:in vigore",
           "legalstatus_tid": "str:108-S-01",
-          "municipality": "str:Sion",
-          "originator": "str:Aéroport de Sion",
+          "municipality": "str:Hauterive (FR)",
+          "originator": "str:Coop-Aviation",
           "sourceLayer": "str:ch.bazl.sicherheitszonenplan",
           "status_id": "str:108-S-01",
-          "title": "str:Projet de FATO (zone sud-est) \"Aeroport ",
+          "title": "str:Plan de zone \"Aérodrome d'Ecuvillens\" 1:",
           "type_id": "str:108-T-02",
           "valid_from": "NoneType:None",
           "valid_until": "NoneType:None",
-          "weblink": "str:https://api3.geo.admin.ch/featureattachm",
-          "zone": "str:ch20bn9n00016921",
+          "weblink": "str:https://data.geo.admin.ch/ch.bazl.sicher",
+          "zone": "str:ch20bn9n00016918",
           "zone_description": "NoneType:None",
-          "zone_name": "str:Sion",
-          "zone_valid_from": "str:2009-07-01T00:00:00.000",
+          "zone_name": "str:Ecuvillens",
+          "zone_valid_from": "str:1971-09-25T00:00:00.000",
           "zonetype_de": "str:An- / Abflugfläche",
           "zonetype_fr": "str:Surface d'approche / surface de montée a",
           "zonetype_it": "str:Surface d'approche / surface de montée a",
@@ -443,7 +478,7 @@
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/ch-schiessanzeigen.geojson": {
       "iso": "CH",
@@ -461,6 +496,7 @@
           "name",
           "phone",
           "shootingPeriods",
+          "shootingPeriodsIso",
           "sourceLayer",
           "url"
         ],
@@ -471,49 +507,132 @@
           "location": "str:Geissalp (Ziel-Stellungrm/NGST)",
           "name": "str:Geissalp",
           "phone": "str:+41 58 467 19 90",
-          "shootingPeriods": "list:['2026-08-05 0700-2300', '2026-08-06 070",
+          "shootingPeriods": "list:[]",
+          "shootingPeriodsIso": "list:[]",
           "sourceLayer": "str:ch.vbs.schiessanzeigen",
           "url": "str:https://www.armee.ch/schiessanzeigen/110"
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/sk-zones.geojson": {
       "iso": "SK",
       "label": "sk-zones",
       "fingerprint": {
-        "feature_count": 100,
+        "feature_count": 314,
         "geometry_types": [
           "Polygon"
         ],
         "property_keys": [
           "_zoneType",
+          "activity",
+          "aip_edition",
+          "aip_lateral_raw",
+          "aip_vertical_raw",
           "authority",
           "dataSource",
+          "ed269_restriction",
+          "end_time",
           "folder",
+          "geometry_source",
           "identifier",
+          "lowerLimit",
           "message",
-          "name"
+          "name",
+          "restricted_overlap",
+          "start_time",
+          "uom",
+          "upperLimit",
+          "upperRef",
+          "upper_limit_unit",
+          "url",
+          "vyska_raw"
         ],
         "sample": {
-          "_zoneType": "str:CTR",
+          "_zoneType": "str:RSTA",
           "authority": "str:Dopravný úrad SR",
           "dataSource": "str:nsat-sk",
-          "folder": "str:Aktuálne/Stále/CTR",
-          "identifier": "str:RUAS001-LZIBAD-D",
-          "message": "str:Civilná prevádzka UAS je povolená len v ",
-          "name": "str:Letisko Bratislava - M. R. Štefánik"
+          "folder": "str:Aktuálne/Stále",
+          "identifier": "str:RUAS004M",
+          "lowerLimit": "str:GND",
+          "message": "str:Let UAS povolený na základe predchádzajú",
+          "name": "str:RUAS004M",
+          "uom": "str:M",
+          "upperLimit": "str:120",
+          "upperRef": "str:AGL",
+          "upper_limit_unit": "str:M",
+          "vyska_raw": "str:GND - 120m AGL"
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
+    },
+    "https://pappilappi.com/airspace/sk-reservations.geojson": {
+      "iso": "SK",
+      "label": "sk-reservations",
+      "fingerprint": {
+        "feature_count": 4,
+        "geometry_types": [
+          "Polygon"
+        ],
+        "property_keys": [
+          "_zoneType",
+          "aip_edition",
+          "authority",
+          "base_raw",
+          "conditions",
+          "dataSource",
+          "end_time",
+          "end_time_source",
+          "identifier",
+          "lowerLimit",
+          "lps_activity_code",
+          "lps_airspace_type",
+          "lps_mil_code",
+          "lps_type_code",
+          "message",
+          "name",
+          "siteUrl",
+          "start_time",
+          "top_raw",
+          "upperLimit",
+          "upperRef",
+          "upper_limit_unit"
+        ],
+        "sample": {
+          "_zoneType": "str:RSTA",
+          "aip_edition": "str:AIP_SR_EFF_26NOV2026_amdt",
+          "authority": "str:LPS SR, š. p.",
+          "base_raw": "str:0 FEET",
+          "conditions": "str:Aktívny: H24\nVstup len so súhlasom stano",
+          "dataSource": "str:lps-sr-lara-reservation",
+          "end_time": "str:2026-12-14T00:00:00Z",
+          "end_time_source": "str:2026-12-10T00:00:00Z",
+          "identifier": "str:LZR225",
+          "lowerLimit": "str:GND",
+          "lps_activity_code": "str:EXERCISE",
+          "lps_airspace_type": "str:NAM",
+          "lps_mil_code": "str:MIL",
+          "lps_type_code": "str:R",
+          "message": "str:Aktívny: H24\nVstup len so súhlasom stano",
+          "name": "str:R225",
+          "siteUrl": "str:https://aim.lps.sk/web/index.php?fn=200&",
+          "start_time": "str:2026-12-09T00:00:00Z",
+          "top_raw": "str:8000 FEET",
+          "upperLimit": "str:8000",
+          "upperRef": "str:AMSL",
+          "upper_limit_unit": "str:FT"
+        }
+      },
+      "first_seen": "2026-12-10T12:27:35.987114+00:00",
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/nl-ed269.geojson": {
       "iso": "NL",
       "label": "ienw-ed269",
       "fingerprint": {
-        "feature_count": 743,
+        "feature_count": 749,
         "geometry_types": [
           "Polygon"
         ],
@@ -524,12 +643,13 @@
           "authority_phone",
           "country",
           "ed269_applicability",
-          "ed269_message",
           "ed269_reason",
           "ed269_restriction",
           "identifier",
+          "limitedApplicability",
           "lowerLimit",
           "lowerRef",
+          "message",
           "name",
           "uom",
           "upperLimit",
@@ -537,17 +657,18 @@
         ],
         "sample": {
           "_zoneType": "str:LFA_NL",
-          "authority": "str:Regeling zonering onbemande luchtvaartui",
+          "authority": "str:Ministerie van infrastructuur en waterst",
           "authority_email": "str:droneloket@minienw.nl",
           "authority_phone": "str:",
           "country": "str:NLD",
-          "ed269_applicability": "list:[{'permanent': 'YES'}]",
-          "ed269_message": "str:OPEN A1/2 toegestaan tot max 30m hoogte ",
+          "ed269_applicability": "list:[{'startDateTime': '2024-01-01T00:00:00.",
           "ed269_reason": "str:AIR_TRAFFIC",
           "ed269_restriction": "str:CONDITIONAL",
           "identifier": "str:2.a",
+          "limitedApplicability": "list:[{'startDateTime': '2024-01-01T00:00:00.",
           "lowerLimit": "str:0",
           "lowerRef": "str:AGL",
+          "message": "str:OPEN A1/2 toegestaan tot max 30m hoogte ",
           "name": "str:Laagvliegroute 10 laagvlieggebied voor b",
           "uom": "str:M",
           "upperLimit": "str:120",
@@ -555,7 +676,7 @@
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/nl-pdok-natura.geojson": {
       "iso": "NL",
@@ -563,8 +684,7 @@
       "fingerprint": {
         "feature_count": 209,
         "geometry_types": [
-          "MultiPolygon",
-          "Polygon"
+          "MultiPolygon"
         ],
         "property_keys": [
           "_zoneType",
@@ -574,6 +694,9 @@
           "naamN2K",
           "name",
           "nr",
+          "objectid",
+          "shapeArea",
+          "shapeLen",
           "sitecodeH",
           "sitecodeV",
           "staatscour",
@@ -584,41 +707,90 @@
           "_zoneType": "str:NATURE_NL",
           "authority": "str:RVO / Rijksoverheid",
           "beschermin": "str:HR",
-          "kadaster": "str:OZ4 57913/192",
-          "naamN2K": "str:Coepelduynen",
-          "name": "str:Coepelduynen",
-          "nr": "int:96",
-          "sitecodeH": "str:NL1000030",
-          "sitecodeV": "str: ",
-          "staatscour": "str:2009/19769",
+          "kadaster": "str:OZ4 59683/192",
+          "naamN2K": "str:Abdij Lilbosch & voormalig Klooster Mari",
+          "name": "str:Abdij Lilbosch & voormalig Klooster Mari",
+          "nr": "int:151",
+          "objectid": "int:231",
+          "shapeArea": "float:148959.129440415",
+          "shapeLen": "float:2123.00978651643",
+          "sitecodeH": "str:NL2003002",
+          "sitecodeV": "str:",
+          "staatscour": "str:2011/4458",
           "status": "str:Natura 2000-besluit 2010",
           "vhnNew": "int:2"
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
+    },
+    "https://pappilappi.com/airspace/nl-lvnl-zones.geojson": {
+      "iso": "NL",
+      "label": "nl-lvnl-zones",
+      "fingerprint": {
+        "feature_count": 36,
+        "geometry_types": [
+          "MultiPolygon",
+          "Polygon"
+        ],
+        "property_keys": [
+          "authority",
+          "conditions",
+          "dataSource",
+          "identifier",
+          "licenseId",
+          "lowerLimit",
+          "name",
+          "siteUrl",
+          "type",
+          "upperLimit"
+        ],
+        "sample": {
+          "authority": "str:LVNL",
+          "conditions": "str:Valschermspringgebied volgens de AIP-dat",
+          "dataSource": "str:LVNL Airspaces_data (ArcGIS Online)",
+          "identifier": "str:LVNL:PJ:EHAAPJA014",
+          "licenseId": "str:CC BY 4.0",
+          "lowerLimit": "str:GND",
+          "name": "str:SCHIJF",
+          "siteUrl": "str:https://geoportaal.lvnl.nl/datasets/f70d",
+          "type": "str:PARAJUMP",
+          "upperLimit": "str:FL100"
+        }
+      },
+      "first_seen": "2026-12-10T12:27:35.987114+00:00",
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/ie-ed269.geojson": {
       "iso": "IE",
       "label": "primär",
       "fingerprint": {
-        "feature_count": 86,
+        "feature_count": 82,
         "geometry_types": [
-          "MultiPolygon"
+          "MultiPolygon",
+          "Polygon"
         ],
         "property_keys": [
+          "authority",
+          "conditions",
           "country",
+          "dataSource",
           "identifier",
           "limitedApplicability",
+          "lowerLimit",
           "message",
           "name",
           "otherReasonInfo",
-          "radius",
           "reason",
           "region",
           "regulationExemption",
+          "remark",
           "restrictionConditions",
+          "siteUrl",
           "type",
+          "uom",
+          "upperLimit",
+          "upperRef",
           "variant",
           "zoneAuthority"
         ],
@@ -638,47 +810,77 @@
         }
       },
       "first_seen": "2026-08-02T07:50:15.563031+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/pt-zones.geojson": {
       "iso": "PT",
       "label": "pt-zones",
       "fingerprint": {
-        "feature_count": 329,
+        "feature_count": 377,
         "geometry_types": [
           "Polygon"
         ],
         "property_keys": [
           "_zoneType",
           "authority",
+          "contact_email",
+          "contact_name",
+          "contact_service",
           "dataSource",
           "ed269_restriction",
+          "email",
+          "end_time",
           "identifier",
+          "lowerLimit",
+          "lowerRef",
           "message",
+          "message_en",
+          "message_pt",
           "name",
+          "other_reason_info",
+          "permanent",
+          "phone",
+          "purpose",
+          "siteUrl",
+          "start_time",
           "uom",
-          "upperLimit"
+          "upperLimit",
+          "upperRef"
         ],
         "sample": {
           "_zoneType": "str:P",
           "authority": "str:ANAC - Autoridade Nacional da Aviação Ci",
+          "contact_email": "str:uas.spec@anac.pt",
+          "contact_name": "str:Officer on Duty",
+          "contact_service": "str:Direção de Aviação Ligeira",
           "dataSource": "str:anac-pt",
           "ed269_restriction": "str:PROHIBITED",
+          "email": "str:uas.spec@anac.pt",
           "identifier": "str:1001UA",
+          "lowerLimit": "int:0",
+          "lowerRef": "str:AGL",
           "message": "str:PT-Categoria aberta: todos os voos proib",
+          "message_en": "str:Open category: all flights prohibited in",
+          "message_pt": "str:Categoria aberta: todos os voos proibido",
           "name": "str:Heliporto hospitalar de Abrantes",
+          "other_reason_info": "str:Hospital Helipad",
+          "permanent": "str:YES",
+          "phone": "str:351212842226",
+          "purpose": "str:INFORMATION",
+          "siteUrl": "str:https://www.anac.pt/",
           "uom": "str:M",
-          "upperLimit": "int:120"
+          "upperLimit": "int:120",
+          "upperRef": "str:AGL"
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/is-zones.geojson": {
       "iso": "IS",
       "label": "is-zones",
       "fingerprint": {
-        "feature_count": 271,
+        "feature_count": 284,
         "geometry_types": [
           "MultiPolygon",
           "Polygon"
@@ -688,26 +890,33 @@
           "authority",
           "dataSource",
           "identifier",
+          "lowerLimit",
+          "lowerRef",
           "message",
-          "name"
+          "message_en",
+          "name",
+          "uom",
+          "upperLimit",
+          "upperRef",
+          "url"
         ],
         "sample": {
           "_zoneType": "str:RSTA",
-          "authority": "str:Lögreglan á höfuðborgarsvæðinu",
+          "authority": "str:Samgöngustofa",
           "dataSource": "str:samgongustofa-is",
           "identifier": "str:NFZ-1",
-          "message": "str:Dróna­bann — leyfi þarf frá Lögreglan á ",
-          "name": "str:NFZ-1"
+          "message": "str:No drone flights allowed in this area.",
+          "name": "str:Lögreglan á höfuðborgarsvæðinu"
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/ee-zones.geojson": {
       "iso": "EE",
       "label": "ee-zones",
       "fingerprint": {
-        "feature_count": 230,
+        "feature_count": 218,
         "geometry_types": [
           "Polygon"
         ],
@@ -716,10 +925,14 @@
           "authority",
           "dataSource",
           "ed269_restriction",
+          "email",
+          "end_time",
           "identifier",
           "lowerLimit",
           "message",
+          "message_et",
           "name",
+          "start_time",
           "uom",
           "upperLimit"
         ],
@@ -731,53 +944,70 @@
           "identifier": "str:EEGZ24S",
           "lowerLimit": "int:51",
           "message": "str:Operations higher than 50 metres (165 fe",
+          "message_et": "str:Mehitamata õhusõidukite lennud maapinnas",
           "name": "str:EEGZ24",
           "uom": "str:M",
           "upperLimit": "int:120"
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/at-zones.geojson": {
       "iso": "AT",
       "label": "at-zones",
       "fingerprint": {
-        "feature_count": 241,
+        "feature_count": 287,
         "geometry_types": [
           "Polygon"
         ],
         "property_keys": [
           "_zoneType",
           "authority",
+          "conditions",
           "dataSource",
+          "ed269_applicability",
+          "ed269_legal_basis_url",
           "ed269_restriction",
+          "end_time",
           "identifier",
+          "lowerLimit",
+          "lowerRef",
           "message",
+          "message_en",
           "name",
+          "start_time",
           "uom",
-          "upperLimit"
+          "upperLimit",
+          "upperRef"
         ],
         "sample": {
-          "_zoneType": "str:CTR",
+          "_zoneType": "str:ATZ",
           "authority": "str:Austro Control GmbH - Drone Competence C",
+          "conditions": "str:Luftverkehrsregeln 2014 i.d.g.F, § 18b A",
           "dataSource": "str:austrocontrol-at",
+          "ed269_applicability": "list:[{'permanent': 'YES'}]",
+          "ed269_legal_basis_url": "str:https://www.ris.bka.gv.at/GeltendeFassun",
           "ed269_restriction": "str:REQ_AUTHORISATION",
           "identifier": "str:acg_1",
+          "lowerLimit": "int:0",
+          "lowerRef": "str:AGL",
           "message": "str:Flugplatz Ottenschlag (LOAA): Bescheidpf",
+          "message_en": "str:Ottenschlag Airfield (LOAA): Authorizati",
           "name": "str:LOAA",
           "uom": "str:M",
-          "upperLimit": "int:99999"
+          "upperLimit": "str:UNL",
+          "upperRef": "str:AGL"
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/dk-primary.geojson": {
       "iso": "DK",
       "label": "dk-primary",
       "fingerprint": {
-        "feature_count": 845,
+        "feature_count": 885,
         "geometry_types": [
           "MultiPolygon",
           "Polygon"
@@ -812,15 +1042,12 @@
           "datoTidSTART",
           "deaktiveretDato",
           "kontaktMail",
-          "lowerLimit",
-          "lowerRef",
+          "legalDistanceM",
+          "message",
           "name",
           "title",
           "typeId",
           "undtagelsesText",
-          "uom",
-          "upperLimit",
-          "upperRef",
           "zoneKategori"
         ],
         "sample": {
@@ -847,17 +1074,17 @@
           "Type": "str:3",
           "Version": "int:2025",
           "_zoneType": "str:ROD_FLYG_DK",
-          "bufferZoneM": "int:1",
+          "bufferZoneM": "int:1000",
           "datoTidSLUT": "NoneType:None",
           "datoTidSTART": "NoneType:None",
           "deaktiveretDato": "NoneType:None",
           "kontaktMail": "NoneType:None",
-          "lowerLimit": "str:0",
-          "lowerRef": "str:AGL"
+          "legalDistanceM": "int:1000",
+          "message": "str:Droneflyvning er IKKE tilladt, medmindre"
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/dk-natur.geojson": {
       "iso": "DK",
@@ -887,12 +1114,15 @@
           "conditions",
           "identifier",
           "name",
+          "seasonEnd",
+          "seasonStart",
+          "siteUrl",
           "sourceUrl",
           "theme",
           "Årsag__"
         ],
         "sample": {
-          "Aktiv": "str:JA",
+          "Aktiv": "str:NEJ",
           "Fnr": "str:F29",
           "Fuglebeskyttelsesområder_og_Hab": "str:Flyndersø og Skalle Sø",
           "InPoly_FID": "int:1",
@@ -900,8 +1130,8 @@
           "MinSimpTol": "int:50",
           "OBJECTID": "int:1",
           "Restriktionsperiode_": "str:1. februar – 31. oktober",
-          "Shape__Area": "float:8345701.2763671875",
-          "Shape__Length": "float:35734.52742976416",
+          "Shape__Area": "float:8345701.277587891",
+          "Shape__Length": "float:35734.52742973687",
           "SimPgnFlag": "int:0",
           "Temanavn": "str:NATURA 2000 - Fuglebeskyttelse",
           "URL": "str:https://mst.dk/erhverv/rig-natur/naturin",
@@ -910,13 +1140,187 @@
           "conditions": "str:Restriktionsperiode: 1. februar – 31. ok",
           "identifier": "str:F29",
           "name": "str:Flyndersø og Skalle Sø",
+          "seasonEnd": "str:10-31",
+          "seasonStart": "str:02-01",
+          "siteUrl": "str:https://mst.dk/erhverv/rig-natur/naturin",
           "sourceUrl": "str:https://mst.dk/erhverv/rig-natur/naturin",
           "theme": "str:NATURA 2000 - Fuglebeskyttelse",
           "Årsag__": "str:Ynglende rovfugle + andre ynglefugle + t"
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
+    },
+    "https://pappilappi.com/airspace/dk-gul.geojson": {
+      "iso": "DK",
+      "label": "dk-gul",
+      "fingerprint": {
+        "feature_count": 61,
+        "geometry_types": [
+          "Polygon"
+        ],
+        "property_keys": [
+          "Centerpoint",
+          "EndDate",
+          "LimitFod",
+          "LimitMeter",
+          "NOTAMtxt",
+          "OBJECTID",
+          "SHAPE__Area",
+          "SHAPE__Length",
+          "StartDate",
+          "Status",
+          "_zoneType",
+          "description",
+          "end_time",
+          "link",
+          "message",
+          "name",
+          "notams",
+          "siteUrl",
+          "start_time",
+          "timeSchedule",
+          "type",
+          "uom",
+          "upperLimit"
+        ],
+        "sample": {
+          "Centerpoint": "str:11.31974077608628, 56.03726842744095",
+          "EndDate": "NoneType:None",
+          "LimitFod": "NoneType:None",
+          "LimitMeter": "NoneType:None",
+          "NOTAMtxt": "NoneType:None",
+          "OBJECTID": "int:1",
+          "SHAPE__Area": "float:218805818.546875",
+          "SHAPE__Length": "float:59654.31471649509",
+          "StartDate": "NoneType:None",
+          "Status": "str:DISABLED",
+          "_zoneType": "str:GUL_RSTA_DK",
+          "description": "str:EK R12 GNIBEN",
+          "link": "str:https://briefing.naviair.dk/app/map?lat=",
+          "message": "str:EK R12 GNIBEN",
+          "name": "str:EK R12",
+          "notams": "str:[]",
+          "siteUrl": "str:https://briefing.naviair.dk/app/map?lat=",
+          "timeSchedule": "NoneType:None",
+          "type": "str:RESTRICTED"
+        }
+      },
+      "first_seen": "2026-12-10T12:27:35.987114+00:00",
+      "updated": "2026-12-10T12:27:35.987114+00:00"
+    },
+    "https://pappilappi.com/airspace/dk-indudflyv.geojson": {
+      "iso": "DK",
+      "label": "dk-indudflyv",
+      "fingerprint": {
+        "feature_count": 186,
+        "geometry_types": [
+          "MultiPolygon",
+          "Polygon"
+        ],
+        "property_keys": [
+          "FID",
+          "Shape__Area",
+          "Shape__Length",
+          "_zoneType",
+          "airportClass",
+          "airportClassLabel",
+          "gml_id",
+          "icaokode",
+          "ikrafttr",
+          "legalBasis",
+          "link",
+          "lufthavn",
+          "name",
+          "shape_leng",
+          "siteUrl",
+          "type"
+        ],
+        "sample": {
+          "FID": "int:4",
+          "Shape__Area": "float:1622499.9855957031",
+          "Shape__Length": "float:7068.248328419224",
+          "_zoneType": "str:INDFLYV_DK",
+          "airportClass": "str:VMC",
+          "airportClassLabel": "str:offentlig godkendt flyveplads (VMC)",
+          "gml_id": "str:tbb_indflyvningszoner_region.4",
+          "icaokode": "str:EKAT",
+          "ikrafttr": "NoneType:None",
+          "legalBasis": "str:§ 9 a",
+          "link": "str:http://www.trafikstyrelsen.dk/DA/Luftfar",
+          "lufthavn": "str:Anholt",
+          "name": "str:Ind- og udflyvning Anholt (EKAT) · offen",
+          "shape_leng": "float:7068.24832834",
+          "siteUrl": "str:http://www.trafikstyrelsen.dk/DA/Luftfar",
+          "type": "str:Indflyvningsflade"
+        }
+      },
+      "first_seen": "2026-12-10T12:27:35.987114+00:00",
+      "updated": "2026-12-10T12:27:35.987114+00:00"
+    },
+    "https://pappilappi.com/airspace/dk-jernbane.geojson": {
+      "iso": "DK",
+      "label": "dk-jernbane",
+      "fingerprint": {
+        "feature_count": 44,
+        "geometry_types": [
+          "LineString",
+          "MultiLineString"
+        ],
+        "property_keys": [
+          "OBJECTID",
+          "Shape__Length",
+          "_zoneType",
+          "ejerjernbane",
+          "legalDistanceM",
+          "name",
+          "sportype",
+          "togtype"
+        ],
+        "sample": {
+          "OBJECTID": "int:1",
+          "Shape__Length": "float:1107.1028821516395",
+          "_zoneType": "str:JERNBANE_DK",
+          "ejerjernbane": "str:Ikke tildelt",
+          "legalDistanceM": "int:15",
+          "name": "str:Jernbane — Gennemgående spor",
+          "sportype": "str:Gennemgående spor",
+          "togtype": "str:Ingen tog"
+        }
+      },
+      "first_seen": "2026-12-10T12:27:35.987114+00:00",
+      "updated": "2026-12-10T12:27:35.987114+00:00"
+    },
+    "https://pappilappi.com/airspace/dk-veje70.geojson": {
+      "iso": "DK",
+      "label": "dk-veje70",
+      "fingerprint": {
+        "feature_count": 525,
+        "geometry_types": [
+          "LineString",
+          "MultiLineString"
+        ],
+        "property_keys": [
+          "CPR_VEJNAVN",
+          "HAST_GAELDENDE_HAST",
+          "OBJECTID",
+          "Shape__Length",
+          "VEJTYPESKILTET",
+          "_zoneType",
+          "name"
+        ],
+        "sample": {
+          "CPR_VEJNAVN": "NoneType:None",
+          "HAST_GAELDENDE_HAST": "int:80",
+          "OBJECTID": "int:1",
+          "Shape__Length": "float:3915.014426558535",
+          "VEJTYPESKILTET": "str:Motortrafikvej",
+          "_zoneType": "str:VEJ70_DK",
+          "name": "str:Motortrafikvej (80 km/t)"
+        }
+      },
+      "first_seen": "2026-12-10T12:27:35.987114+00:00",
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/ro-zones.geojson": {
       "iso": "RO",
@@ -929,7 +1333,10 @@
         "property_keys": [
           "_zoneType",
           "authority",
+          "borderOpacity",
+          "contact",
           "dataSource",
+          "fillOpacity",
           "identifier",
           "lowerLimit",
           "message",
@@ -939,7 +1346,10 @@
         "sample": {
           "_zoneType": "str:RSTA",
           "authority": "str:ROMATSA",
+          "borderOpacity": "float:0.5",
+          "contact": "str:ROMATSA +40257 255 706 +40734 222 926 tw",
           "dataSource": "str:romatsa-ro",
+          "fillOpacity": "float:0.35",
           "identifier": "str:RZ 1001",
           "lowerLimit": "str:GND",
           "message": "str:Restricționat GND–120M AGL. Contact: ROM",
@@ -948,14 +1358,15 @@
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/de/kontrollzonen.geojson": {
       "iso": "DE",
       "label": "de-kontrollzonen",
       "fingerprint": {
-        "feature_count": 69,
+        "feature_count": 143,
         "geometry_types": [
+          "MultiPolygon",
           "Polygon"
         ],
         "property_keys": [
@@ -963,32 +1374,28 @@
           "generated_name_DE",
           "generated_name_EN",
           "legal_ref",
-          "lower_limit_alt_ref",
-          "lower_limit_altitude",
-          "lower_limit_unit",
+          "lower_limit_ft_msl",
+          "lower_limit_m_agl",
           "name",
           "type_code",
-          "upper_limit_alt_ref",
-          "upper_limit_altitude",
-          "upper_limit_unit"
+          "type_code_detail",
+          "upper_limit_ft_msl"
         ],
         "sample": {
-          "external_reference": "str:2069",
-          "generated_name_DE": "str:MOENCHENGLADBACH (CTR)",
-          "generated_name_EN": "str:MOENCHENGLADBACH (CTR)",
-          "legal_ref": "str:§ 21h, Abs. 3 (9.) LuftVO",
-          "lower_limit_alt_ref": "str:AGL",
-          "lower_limit_altitude": "int:0",
-          "lower_limit_unit": "str:m",
-          "name": "str:MOENCHENGLADBACH (CTR)",
+          "external_reference": "str:DFSDEFPFHXX52365301135044640000220",
+          "generated_name_DE": "str:Berlin Brandenburg (EDDB) Zone 1",
+          "generated_name_EN": "str:Berlin Brandenburg (EDDB) zone 1",
+          "legal_ref": "str:NfL 2026-1-3960",
+          "lower_limit_ft_msl": "float:155.8",
+          "lower_limit_m_agl": "int:0",
+          "name": "str:Berlin Brandenburg (EDDB) Zone 1",
           "type_code": "str:KONTROLLZONE",
-          "upper_limit_alt_ref": "str:MSL",
-          "upper_limit_altitude": "int:2000",
-          "upper_limit_unit": "str:ft"
+          "type_code_detail": "str:U_CONTROL_ZONE_1",
+          "upper_limit_ft_msl": "int:2500"
         }
       },
       "first_seen": "2026-08-02T07:50:15.563031+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/de/flugbeschraenkungsgebiete.geojson": {
       "iso": "DE",
@@ -1003,32 +1410,28 @@
           "generated_name_DE",
           "generated_name_EN",
           "legal_ref",
-          "lower_limit_alt_ref",
-          "lower_limit_altitude",
-          "lower_limit_unit",
+          "lower_limit_ft_msl",
           "name",
           "type_code",
-          "upper_limit_alt_ref",
-          "upper_limit_altitude",
-          "upper_limit_unit"
+          "type_code_detail",
+          "upper_limit_fl_pa",
+          "upper_limit_ft_msl"
         ],
         "sample": {
           "external_reference": "str:653",
-          "generated_name_DE": "str:HOLZDORF",
-          "generated_name_EN": "str:HOLZDORF",
+          "generated_name_DE": "str:Holzdorf",
+          "generated_name_EN": "str:Holzdorf",
           "legal_ref": "str:§ 17, Abs. 1 LuftVO",
-          "lower_limit_alt_ref": "str:AGL",
-          "lower_limit_altitude": "int:0",
-          "lower_limit_unit": "str:m",
-          "name": "str:HOLZDORF",
+          "lower_limit_ft_msl": "int:0",
+          "name": "str:Holzdorf",
           "type_code": "str:FLUGBESCHRAENKUNGSGEBIET",
-          "upper_limit_alt_ref": "str:MSL",
-          "upper_limit_altitude": "int:1500",
-          "upper_limit_unit": "str:ft"
+          "type_code_detail": "str:RESTRICTED",
+          "upper_limit_fl_pa": "NoneType:None",
+          "upper_limit_ft_msl": "int:1500"
         }
       },
       "first_seen": "2026-08-02T07:50:15.563031+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/de/flughaefen.geojson": {
       "iso": "DE",
@@ -1043,32 +1446,30 @@
           "generated_name_DE",
           "generated_name_EN",
           "legal_ref",
-          "lower_limit_alt_ref",
-          "lower_limit_altitude",
-          "lower_limit_unit",
+          "lower_limit_m_agl",
           "name",
-          "type_code"
+          "type_code",
+          "type_code_detail"
         ],
         "sample": {
-          "external_reference": "str:1PCFQKA",
-          "generated_name_DE": "str:Neubrandenburg",
-          "generated_name_EN": "str:Neubrandenburg",
+          "external_reference": "str:aYCVkKA",
+          "generated_name_DE": "str:Int.Verkehrsflughafen Saarbrücken",
+          "generated_name_EN": "str:Int.Verkehrsflughafen Saarbrücken",
           "legal_ref": "str:§ 21h, Abs. 3 (2.) LuftVO",
-          "lower_limit_alt_ref": "str:AGL",
-          "lower_limit_altitude": "int:0",
-          "lower_limit_unit": "str:m",
-          "name": "str:Neubrandenburg",
-          "type_code": "str:FLUGHAFEN"
+          "lower_limit_m_agl": "int:0",
+          "name": "str:Int.Verkehrsflughafen Saarbrücken",
+          "type_code": "str:FLUGHAFEN",
+          "type_code_detail": "str:INT_APT"
         }
       },
       "first_seen": "2026-08-02T07:50:15.563031+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/de/flugplaetze.geojson": {
       "iso": "DE",
       "label": "de-flugplaetze",
       "fingerprint": {
-        "feature_count": 1205,
+        "feature_count": 1216,
         "geometry_types": [
           "Polygon"
         ],
@@ -1077,32 +1478,30 @@
           "generated_name_DE",
           "generated_name_EN",
           "legal_ref",
-          "lower_limit_alt_ref",
-          "lower_limit_altitude",
-          "lower_limit_unit",
+          "lower_limit_m_agl",
           "name",
-          "type_code"
+          "type_code",
+          "type_code_detail"
         ],
         "sample": {
-          "external_reference": "str:lwTjAKA",
-          "generated_name_DE": "str:HALLE-KROELLWITZ UNIVERSITAETSKLINIKUM",
-          "generated_name_EN": "str:HALLE-KROELLWITZ UNIVERSITAETSKLINIKUM",
+          "external_reference": "str:xbMqaKA",
+          "generated_name_DE": "str:DOLWIN EPSILON",
+          "generated_name_EN": "str:DOLWIN EPSILON",
           "legal_ref": "str:§ 21h, Abs. 3 (1.) LuftVO",
-          "lower_limit_alt_ref": "str:AGL",
-          "lower_limit_altitude": "int:0",
-          "lower_limit_unit": "str:m",
-          "name": "str:HALLE-KROELLWITZ UNIVERSITAETSKLINIKUM",
-          "type_code": "str:FLUGPLATZ"
+          "lower_limit_m_agl": "int:0",
+          "name": "str:DOLWIN EPSILON",
+          "type_code": "str:FLUGPLATZ",
+          "type_code_detail": "str:HELIPORT"
         }
       },
       "first_seen": "2026-08-02T07:50:15.563031+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/de/temporaere_betriebseinschraenkungen.geojson": {
       "iso": "DE",
       "label": "de-temporaere_betriebseinschraenkungen",
       "fingerprint": {
-        "feature_count": 29,
+        "feature_count": 44,
         "geometry_types": [
           "MultiPolygon"
         ],
@@ -1140,14 +1539,15 @@
         }
       },
       "first_seen": "2026-08-02T07:50:15.563031+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/de/militaerische_anlagen.geojson": {
       "iso": "DE",
       "label": "de-militaerische_anlagen",
       "fingerprint": {
-        "feature_count": 1637,
+        "feature_count": 904,
         "geometry_types": [
+          "MultiPolygon",
           "Polygon"
         ],
         "property_keys": [
@@ -1155,32 +1555,28 @@
           "generated_name_DE",
           "generated_name_EN",
           "legal_ref",
-          "lower_limit_alt_ref",
-          "lower_limit_altitude",
-          "lower_limit_unit",
+          "lower_limit_m_agl",
           "name",
           "type_code"
         ],
         "sample": {
-          "external_reference": "str:iDYaMTA",
+          "external_reference": "str:qDgLSA",
           "generated_name_DE": "str:Militärische Anlage",
           "generated_name_EN": "str:Military facility",
           "legal_ref": "str:§ 21h, Abs. 3 (3.) LuftVO",
-          "lower_limit_alt_ref": "str:AGL",
-          "lower_limit_altitude": "int:0",
-          "lower_limit_unit": "str:m",
+          "lower_limit_m_agl": "int:0",
           "name": "str:Militärische Anlage",
           "type_code": "str:MILITAERISCHE_ANLAGE"
         }
       },
       "first_seen": "2026-08-02T07:50:15.563031+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/de/natur.geojson": {
       "iso": "DE",
       "label": "de-natur",
       "fingerprint": {
-        "feature_count": 13800,
+        "feature_count": 13847,
         "geometry_types": [
           "Polygon"
         ],
@@ -1192,17 +1588,17 @@
         "sample": {
           "_zoneType": "str:DE_NATURE",
           "dataSource": "str:BfN",
-          "name": "str:Elsteraue bei Arnsnesta"
+          "name": "str:Borkum Riffgrund"
         }
       },
       "first_seen": "2026-08-02T07:50:15.563031+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/de/natur2000.geojson": {
       "iso": "DE",
       "label": "de-natur2000",
       "fingerprint": {
-        "feature_count": 18567,
+        "feature_count": 18667,
         "geometry_types": [
           "Polygon"
         ],
@@ -1214,11 +1610,11 @@
         "sample": {
           "_zoneType": "str:DE_NATURE_2000",
           "dataSource": "str:BfN",
-          "name": "str:"
+          "name": "str:Spreckenser Moor"
         }
       },
       "first_seen": "2026-08-02T07:50:15.563031+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/de/windkraftanlagen.geojson": {
       "iso": "DE",
@@ -1233,32 +1629,28 @@
           "generated_name_DE",
           "generated_name_EN",
           "legal_ref",
-          "lower_limit_alt_ref",
-          "lower_limit_altitude",
-          "lower_limit_unit",
+          "lower_limit_m_agl",
           "name",
           "type_code"
         ],
         "sample": {
-          "external_reference": "str:hlEtkhA",
-          "generated_name_DE": "str:1600002 Grevenbroich",
-          "generated_name_EN": "str:1600002 Grevenbroich",
+          "external_reference": "str:qoL5ZhA",
+          "generated_name_DE": "str:WEA 5(20);WEA1(16)",
+          "generated_name_EN": "str:WEA 5(20);WEA1(16)",
           "legal_ref": "str:§ 21h, Abs. 3 (3.) LuftVO",
-          "lower_limit_alt_ref": "str:AGL",
-          "lower_limit_altitude": "int:0",
-          "lower_limit_unit": "str:m",
-          "name": "str:1600002 Grevenbroich",
+          "lower_limit_m_agl": "int:0",
+          "name": "str:WEA 5(20);WEA1(16)",
           "type_code": "str:WINDKRAFTANLAGE"
         }
       },
       "first_seen": "2026-08-02T07:50:15.563031+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/de/freibaeder.geojson": {
       "iso": "DE",
       "label": "de-freibaeder",
       "fingerprint": {
-        "feature_count": 6600,
+        "feature_count": 6618,
         "geometry_types": [
           "MultiPolygon",
           "Polygon"
@@ -1268,32 +1660,28 @@
           "generated_name_DE",
           "generated_name_EN",
           "legal_ref",
-          "lower_limit_alt_ref",
-          "lower_limit_altitude",
-          "lower_limit_unit",
+          "lower_limit_m_agl",
           "name",
           "type_code"
         ],
         "sample": {
-          "external_reference": "str:aFUNJBA",
-          "generated_name_DE": "str:BÜHLOT-BAD",
-          "generated_name_EN": "str:BÜHLOT-BAD",
+          "external_reference": "str:TnkmRBA",
+          "generated_name_DE": "str:FREIBAD MEMMINGEN",
+          "generated_name_EN": "str:FREIBAD MEMMINGEN",
           "legal_ref": "str:§ 21h, Abs. 3 (8.) LuftVO",
-          "lower_limit_alt_ref": "str:AGL",
-          "lower_limit_altitude": "int:0",
-          "lower_limit_unit": "str:m",
-          "name": "str:BÜHLOT-BAD",
+          "lower_limit_m_agl": "int:0",
+          "name": "str:FREIBAD MEMMINGEN",
           "type_code": "str:FREIBAD"
         }
       },
       "first_seen": "2026-08-02T07:50:15.563031+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/de/krankenhaeuser.geojson": {
       "iso": "DE",
       "label": "de-krankenhaeuser",
       "fingerprint": {
-        "feature_count": 2521,
+        "feature_count": 2524,
         "geometry_types": [
           "Polygon"
         ],
@@ -1302,32 +1690,28 @@
           "generated_name_DE",
           "generated_name_EN",
           "legal_ref",
-          "lower_limit_alt_ref",
-          "lower_limit_altitude",
-          "lower_limit_unit",
+          "lower_limit_m_agl",
           "name",
           "type_code"
         ],
         "sample": {
-          "external_reference": "str:bgEKcQA",
-          "generated_name_DE": "str:Universitätsklinikum Heidelberg",
-          "generated_name_EN": "str:Universitätsklinikum Heidelberg",
+          "external_reference": "str:ccYSSQA",
+          "generated_name_DE": "str:Krankenhaus Schwabach gGmbH",
+          "generated_name_EN": "str:Krankenhaus Schwabach gGmbH",
           "legal_ref": "str:§ 21h, Abs. 3 (10.) LuftVO",
-          "lower_limit_alt_ref": "str:AGL",
-          "lower_limit_altitude": "int:0",
-          "lower_limit_unit": "str:m",
-          "name": "str:Universitätsklinikum Heidelberg",
+          "lower_limit_m_agl": "int:0",
+          "name": "str:Krankenhaus Schwabach gGmbH",
           "type_code": "str:KRANKENHAUS"
         }
       },
       "first_seen": "2026-08-02T07:50:15.563031+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/de/polizei.geojson": {
       "iso": "DE",
       "label": "de-polizei",
       "fingerprint": {
-        "feature_count": 3708,
+        "feature_count": 3714,
         "geometry_types": [
           "Polygon"
         ],
@@ -1336,26 +1720,22 @@
           "generated_name_DE",
           "generated_name_EN",
           "legal_ref",
-          "lower_limit_alt_ref",
-          "lower_limit_altitude",
-          "lower_limit_unit",
+          "lower_limit_m_agl",
           "name",
           "type_code"
         ],
         "sample": {
-          "external_reference": "str:0AaNDYA",
-          "generated_name_DE": "str:Polizeistation Aumühle",
-          "generated_name_EN": "str:Polizeistation Aumühle",
+          "external_reference": "str:TtUPQYA",
+          "generated_name_DE": "str:Kriminalkommissariat Biberach;Polizeirev",
+          "generated_name_EN": "str:Kriminalkommissariat Biberach;Polizeirev",
           "legal_ref": "str:§ 21h, Abs. 3 (4.) LuftVO",
-          "lower_limit_alt_ref": "str:AGL",
-          "lower_limit_altitude": "int:0",
-          "lower_limit_unit": "str:m",
-          "name": "str:Polizeistation Aumühle",
+          "lower_limit_m_agl": "int:0",
+          "name": "str:Kriminalkommissariat Biberach;Polizeirev",
           "type_code": "str:POLIZEI"
         }
       },
       "first_seen": "2026-08-02T07:50:15.563031+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/de/sicherheitsbehoerden.geojson": {
       "iso": "DE",
@@ -1370,9 +1750,7 @@
           "generated_name_DE",
           "generated_name_EN",
           "legal_ref",
-          "lower_limit_alt_ref",
-          "lower_limit_altitude",
-          "lower_limit_unit",
+          "lower_limit_m_agl",
           "name",
           "type_code"
         ],
@@ -1381,21 +1759,19 @@
           "generated_name_DE": "str:Berufsfeuerwehr Hamburg - Feuer- und Ret",
           "generated_name_EN": "str:Berufsfeuerwehr Hamburg - Feuer- und Ret",
           "legal_ref": "str:§ 21h, Abs. 3 (4.) LuftVO",
-          "lower_limit_alt_ref": "str:AGL",
-          "lower_limit_altitude": "int:0",
-          "lower_limit_unit": "str:m",
+          "lower_limit_m_agl": "int:0",
           "name": "str:Berufsfeuerwehr Hamburg - Feuer- und Ret",
           "type_code": "str:SICHERHEITSBEHOERDE"
         }
       },
       "first_seen": "2026-08-02T07:50:15.563031+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/de/behoerden.geojson": {
       "iso": "DE",
       "label": "de-behoerden",
       "fingerprint": {
-        "feature_count": 1524,
+        "feature_count": 1515,
         "geometry_types": [
           "Polygon"
         ],
@@ -1404,33 +1780,30 @@
           "generated_name_DE",
           "generated_name_EN",
           "legal_ref",
-          "lower_limit_alt_ref",
-          "lower_limit_altitude",
-          "lower_limit_unit",
+          "lower_limit_m_agl",
           "name",
           "type_code"
         ],
         "sample": {
-          "external_reference": "str:b4T0JeA",
-          "generated_name_DE": "str:Deutscher Wetterdienst - Bildungszentrum",
-          "generated_name_EN": "str:Deutscher Wetterdienst - Bildungszentrum",
+          "external_reference": "str:mYQfkeA",
+          "generated_name_DE": "str:Ausbildungszentrum Bobritzsch",
+          "generated_name_EN": "str:Ausbildungszentrum Bobritzsch",
           "legal_ref": "str:§ 21h, Abs. 3 (4.) LuftVO",
-          "lower_limit_alt_ref": "str:AGL",
-          "lower_limit_altitude": "int:0",
-          "lower_limit_unit": "str:m",
-          "name": "str:Deutscher Wetterdienst - Bildungszentrum",
+          "lower_limit_m_agl": "int:0",
+          "name": "str:Ausbildungszentrum Bobritzsch",
           "type_code": "str:BEHOERDE"
         }
       },
       "first_seen": "2026-08-02T07:50:15.563031+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/de/umspannwerke.geojson": {
       "iso": "DE",
       "label": "de-umspannwerke",
       "fingerprint": {
-        "feature_count": 389,
+        "feature_count": 422,
         "geometry_types": [
+          "MultiPolygon",
           "Polygon"
         ],
         "property_keys": [
@@ -1438,26 +1811,22 @@
           "generated_name_DE",
           "generated_name_EN",
           "legal_ref",
-          "lower_limit_alt_ref",
-          "lower_limit_altitude",
-          "lower_limit_unit",
+          "lower_limit_m_agl",
           "name",
           "type_code"
         ],
         "sample": {
-          "external_reference": "str:1bSAAdA",
+          "external_reference": "str:j4TjCdA",
           "generated_name_DE": "str:Umspannwerk (HS)",
-          "generated_name_EN": "str:Umspannwerk (HS)",
+          "generated_name_EN": "str:Transformer station (HV)",
           "legal_ref": "str:§ 21h, Abs. 3 (3.) LuftVO",
-          "lower_limit_alt_ref": "str:AGL",
-          "lower_limit_altitude": "int:0",
-          "lower_limit_unit": "str:m",
+          "lower_limit_m_agl": "int:0",
           "name": "str:Umspannwerk (HS)",
           "type_code": "str:UMSPANNWERK"
         }
       },
       "first_seen": "2026-08-02T07:50:15.563031+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/de/kraftwerke.geojson": {
       "iso": "DE",
@@ -1472,26 +1841,22 @@
           "generated_name_DE",
           "generated_name_EN",
           "legal_ref",
-          "lower_limit_alt_ref",
-          "lower_limit_altitude",
-          "lower_limit_unit",
+          "lower_limit_m_agl",
           "name",
           "type_code"
         ],
         "sample": {
-          "external_reference": "str:ZfAWjIA",
-          "generated_name_DE": "str:AVA Velsen ",
-          "generated_name_EN": "str:AVA Velsen ",
+          "external_reference": "str:i6BUjIA",
+          "generated_name_DE": "str:Trianel Kohlekraftwerk Lünen ",
+          "generated_name_EN": "str:Trianel Kohlekraftwerk Lünen ",
           "legal_ref": "str:§ 21h, Abs. 3 (3.) LuftVO",
-          "lower_limit_alt_ref": "str:AGL",
-          "lower_limit_altitude": "int:0",
-          "lower_limit_unit": "str:m",
-          "name": "str:AVA Velsen ",
+          "lower_limit_m_agl": "int:0",
+          "name": "str:Trianel Kohlekraftwerk Lünen ",
           "type_code": "str:KRAFTWERK"
         }
       },
       "first_seen": "2026-08-02T07:50:15.563031+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/de/justizvollzugsanstalten.geojson": {
       "iso": "DE",
@@ -1506,32 +1871,28 @@
           "generated_name_DE",
           "generated_name_EN",
           "legal_ref",
-          "lower_limit_alt_ref",
-          "lower_limit_altitude",
-          "lower_limit_unit",
+          "lower_limit_m_agl",
           "name",
           "type_code"
         ],
         "sample": {
-          "external_reference": "str:TogGRPA",
-          "generated_name_DE": "str:Justizvollzugsanstalt Rottweil",
-          "generated_name_EN": "str:Justizvollzugsanstalt Rottweil",
+          "external_reference": "str:jsITQPA",
+          "generated_name_DE": "str:Justizvollzugsanstalt Kassel I - Zweigan",
+          "generated_name_EN": "str:Justizvollzugsanstalt Kassel I - Zweigan",
           "legal_ref": "str:§ 21h, Abs. 3 (3.) LuftVO",
-          "lower_limit_alt_ref": "str:AGL",
-          "lower_limit_altitude": "int:0",
-          "lower_limit_unit": "str:m",
-          "name": "str:Justizvollzugsanstalt Rottweil",
+          "lower_limit_m_agl": "int:0",
+          "name": "str:Justizvollzugsanstalt Kassel I - Zweigan",
           "type_code": "str:JUSTIZVOLLZUGSANSTALT"
         }
       },
       "first_seen": "2026-08-02T07:50:15.563031+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/de/diplomatische_vertretungen.geojson": {
       "iso": "DE",
       "label": "de-diplomatische_vertretungen",
       "fingerprint": {
-        "feature_count": 303,
+        "feature_count": 305,
         "geometry_types": [
           "Polygon"
         ],
@@ -1540,32 +1901,28 @@
           "generated_name_DE",
           "generated_name_EN",
           "legal_ref",
-          "lower_limit_alt_ref",
-          "lower_limit_altitude",
-          "lower_limit_unit",
+          "lower_limit_m_agl",
           "name",
           "type_code"
         ],
         "sample": {
-          "external_reference": "str:huEfSEA",
-          "generated_name_DE": "str:Generalkonsulat der Hellenischen Republi",
-          "generated_name_EN": "str:Generalkonsulat der Hellenischen Republi",
+          "external_reference": "str:tfUvYEA",
+          "generated_name_DE": "str:Botschaft der Portugiesischen Republik",
+          "generated_name_EN": "str:Botschaft der Portugiesischen Republik",
           "legal_ref": "str:§ 21h, Abs. 3 (4.) LuftVO",
-          "lower_limit_alt_ref": "str:AGL",
-          "lower_limit_altitude": "int:0",
-          "lower_limit_unit": "str:m",
-          "name": "str:Generalkonsulat der Hellenischen Republi",
+          "lower_limit_m_agl": "int:0",
+          "name": "str:Botschaft der Portugiesischen Republik",
           "type_code": "str:DIPLOMATISCHE_VERTRETUNG"
         }
       },
       "first_seen": "2026-08-02T07:50:15.563031+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/de/internationale_organisationen.geojson": {
       "iso": "DE",
       "label": "de-internationale_organisationen",
       "fingerprint": {
-        "feature_count": 59,
+        "feature_count": 61,
         "geometry_types": [
           "Polygon"
         ],
@@ -1574,26 +1931,22 @@
           "generated_name_DE",
           "generated_name_EN",
           "legal_ref",
-          "lower_limit_alt_ref",
-          "lower_limit_altitude",
-          "lower_limit_unit",
+          "lower_limit_m_agl",
           "name",
           "type_code"
         ],
         "sample": {
-          "external_reference": "str:tfcEiOA",
-          "generated_name_DE": "str:Organisation für wirtschaftliche Zusamme",
-          "generated_name_EN": "str:Organisation für wirtschaftliche Zusamme",
+          "external_reference": "str:iQUAQOA",
+          "generated_name_DE": "str:Deutsche Welthungerhilfe e.V.",
+          "generated_name_EN": "str:Deutsche Welthungerhilfe e.V.",
           "legal_ref": "str:§ 21h, Abs. 3 (4.) LuftVO",
-          "lower_limit_alt_ref": "str:AGL",
-          "lower_limit_altitude": "int:0",
-          "lower_limit_unit": "str:m",
-          "name": "str:Organisation für wirtschaftliche Zusamme",
+          "lower_limit_m_agl": "int:0",
+          "name": "str:Deutsche Welthungerhilfe e.V.",
           "type_code": "str:INTERNATIONALE_ORGANISATION"
         }
       },
       "first_seen": "2026-08-02T07:50:15.563031+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/de/labore.geojson": {
       "iso": "DE",
@@ -1608,9 +1961,7 @@
           "generated_name_DE",
           "generated_name_EN",
           "legal_ref",
-          "lower_limit_alt_ref",
-          "lower_limit_altitude",
-          "lower_limit_unit",
+          "lower_limit_m_agl",
           "name",
           "type_code"
         ],
@@ -1619,21 +1970,19 @@
           "generated_name_DE": "str:Bernhard-Nocht-Institut für Tropenmedizi",
           "generated_name_EN": "str:Bernhard-Nocht-Institut für Tropenmedizi",
           "legal_ref": "str:§ 21h, Abs. 3 (3.) LuftVO",
-          "lower_limit_alt_ref": "str:AGL",
-          "lower_limit_altitude": "int:0",
-          "lower_limit_unit": "str:m",
+          "lower_limit_m_agl": "int:0",
           "name": "str:Bernhard-Nocht-Institut für Tropenmedizi",
           "type_code": "str:BSL-4-LABOR"
         }
       },
       "first_seen": "2026-08-02T07:50:15.563031+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/de/seewasserstrassen.geojson": {
       "iso": "DE",
       "label": "de-seewasserstrassen",
       "fingerprint": {
-        "feature_count": 14,
+        "feature_count": 12,
         "geometry_types": [
           "Polygon"
         ],
@@ -1642,26 +1991,22 @@
           "generated_name_DE",
           "generated_name_EN",
           "legal_ref",
-          "lower_limit_alt_ref",
-          "lower_limit_altitude",
-          "lower_limit_unit",
+          "lower_limit_m_agl",
           "name",
           "type_code"
         ],
         "sample": {
-          "external_reference": "str:1sChgcA",
-          "generated_name_DE": "str:Seewasserstraße",
-          "generated_name_EN": "str:Sea waterway",
+          "external_reference": "str:yaJrDcA",
+          "generated_name_DE": "str:Nordsee",
+          "generated_name_EN": "str:Nordsee",
           "legal_ref": "str:§ 21h, Abs. 3 (5.) LuftVO",
-          "lower_limit_alt_ref": "str:AGL",
-          "lower_limit_altitude": "int:0",
-          "lower_limit_unit": "str:m",
-          "name": "str:Seewasserstraße",
+          "lower_limit_m_agl": "int:0",
+          "name": "str:Nordsee",
           "type_code": "str:SEEWASSERSTRASSE"
         }
       },
       "first_seen": "2026-08-02T07:50:15.563031+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/de/schifffahrtsanlagen.geojson": {
       "iso": "DE",
@@ -1676,26 +2021,22 @@
           "generated_name_DE",
           "generated_name_EN",
           "legal_ref",
-          "lower_limit_alt_ref",
-          "lower_limit_altitude",
-          "lower_limit_unit",
+          "lower_limit_m_agl",
           "name",
           "type_code"
         ],
         "sample": {
-          "external_reference": "str:baT6BaA",
-          "generated_name_DE": "str:Staustufe Neckarzimmern",
-          "generated_name_EN": "str:Staustufe Neckarzimmern",
+          "external_reference": "str:tnQ-KaA",
+          "generated_name_DE": "str:Schifffahrtsanlage",
+          "generated_name_EN": "str:Shipping facility",
           "legal_ref": "str:§ 21h, Abs. 3 (5.) LuftVO",
-          "lower_limit_alt_ref": "str:AGL",
-          "lower_limit_altitude": "int:0",
-          "lower_limit_unit": "str:m",
-          "name": "str:Staustufe Neckarzimmern",
+          "lower_limit_m_agl": "int:0",
+          "name": "str:Schifffahrtsanlage",
           "type_code": "str:SCHIFFFAHRTSANLAGE"
         }
       },
       "first_seen": "2026-08-02T07:50:15.563031+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/es-parques.geojson": {
       "iso": "ES",
@@ -1729,6 +2070,7 @@
           "declaration_date",
           "legal_reference",
           "name",
+          "park_name",
           "protection_level"
         ],
         "sample": {
@@ -1755,7 +2097,7 @@
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/fr-drones.geojson": {
       "iso": "FR",
@@ -1812,7 +2154,7 @@
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/fr-parcs.geojson": {
       "iso": "FR",
@@ -1886,13 +2228,13 @@
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/fi-primary.geojson": {
       "iso": "FI",
       "label": "fi-primary",
       "fingerprint": {
-        "feature_count": 723,
+        "feature_count": 744,
         "geometry_types": [
           "Polygon"
         ],
@@ -1915,7 +2257,7 @@
         "sample": {
           "_zoneType": "str:CTR_FI",
           "authority": "str:Traficom",
-          "authority_url": "str:https://www.droneinfo.fi/fi/uas-ilmatila",
+          "authority_url": "str:",
           "country": "str:FIN",
           "ed269_applicability": "list:[{'permanent': 'YES', 'startDateTime': '",
           "ed269_reason": "str:AIR_TRAFFIC",
@@ -1930,13 +2272,13 @@
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/fi-natur.geojson": {
       "iso": "FI",
       "label": "fi-natur",
       "fingerprint": {
-        "feature_count": 2099,
+        "feature_count": 1778,
         "geometry_types": [
           "MultiPolygon",
           "Polygon"
@@ -1950,16 +2292,11 @@
           "decisionDate",
           "hectares",
           "identifier",
-          "lowerLimit",
-          "lowerRef",
           "name",
           "nameSwedish",
           "seasonEnd",
           "seasonStart",
-          "sourceType",
-          "uom",
-          "upperLimit",
-          "upperRef"
+          "sourceType"
         ],
         "sample": {
           "_zoneType": "str:GRON_NATUR_FI",
@@ -1970,26 +2307,21 @@
           "decisionDate": "str:2015-03-27T00:00:00Z",
           "hectares": "str:282",
           "identifier": "str:FI0100001",
-          "lowerLimit": "str:0",
-          "lowerRef": "str:AGL",
           "name": "str:Bölsviken-Stormossen",
           "nameSwedish": "str:Bölsviken-Stormossen",
-          "seasonEnd": "str:08-31",
-          "seasonStart": "str:03-15",
-          "sourceType": "str:SAC",
-          "uom": "str:M",
-          "upperLimit": "str:120",
-          "upperRef": "str:AGL"
+          "seasonEnd": "str:10-31",
+          "seasonStart": "str:03-01",
+          "sourceType": "str:SAC"
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/fi-permanent.geojson": {
       "iso": "FI",
       "label": "fi-permanent",
       "fingerprint": {
-        "feature_count": 233,
+        "feature_count": 245,
         "geometry_types": [
           "Polygon"
         ],
@@ -1998,16 +2330,28 @@
           "activity",
           "airRiskLevel",
           "atsAreaType",
+          "authority",
+          "authority_url",
+          "country",
+          "dataSource",
           "endDate",
           "gmlId",
           "groundRiskDensity",
           "id",
+          "identifier",
+          "lowerLimit",
           "name",
           "notes",
           "permanentReserveType",
+          "source",
           "startDate",
+          "start_time",
           "temporaryReserveType",
-          "uasReserveType"
+          "uasReserveType",
+          "uom",
+          "upperLimit",
+          "upperRef",
+          "url"
         ],
         "sample": {
           "_zoneType": "str:EFR_FI",
@@ -2022,18 +2366,19 @@
           "notes": "str:",
           "permanentReserveType": "str:Rajoitusalue",
           "startDate": "str:2014-11-13T00:00:00",
+          "start_time": "str:2014-11-13T00:00:00",
           "temporaryReserveType": "NoneType:None",
           "uasReserveType": "NoneType:None"
         }
       },
       "first_seen": "2026-08-02T07:50:15.563031+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/fi-temporary.geojson": {
       "iso": "FI",
       "label": "fi-temporary",
       "fingerprint": {
-        "feature_count": 314,
+        "feature_count": 299,
         "geometry_types": [
           "Polygon"
         ],
@@ -2043,14 +2388,16 @@
           "airRiskLevel",
           "atsAreaType",
           "endDate",
+          "end_time",
           "gmlId",
           "groundRiskDensity",
           "id",
-          "lowerLimit",
+          "message",
           "name",
           "notes",
           "permanentReserveType",
           "startDate",
+          "start_time",
           "temporaryReserveType",
           "uasReserveType",
           "uom",
@@ -2058,31 +2405,251 @@
         ],
         "sample": {
           "_zoneType": "str:EFD_FI",
-          "activity": "str:PARAGLIDER",
+          "activity": "str:UAV",
           "airRiskLevel": "NoneType:None",
           "atsAreaType": "NoneType:None",
-          "endDate": "str:2026-10-26T22:00:00",
-          "gmlId": "str:8725cff0-1eba-4d56-aaae-857a646de8ba",
+          "endDate": "str:2027-04-14T23:59:00",
+          "end_time": "str:2027-04-14T23:59:00",
+          "gmlId": "str:936443f2-6aeb-49e2-9e26-397dff2d2f32",
           "groundRiskDensity": "NoneType:None",
-          "id": "int:146993",
-          "name": "str:TAMPERE-LIELAHTI",
-          "notes": "str:REMARK: ACTIVATED BY NOTAM:\n09 JAN 2026 ",
+          "id": "int:147045",
+          "message": "str:REMARK: ACTIVATED BY NOTAM:\n13 FEB 2026 ",
+          "name": "str:KELLUU-MERIALUE ETELAINEN",
+          "notes": "str:REMARK: ACTIVATED BY NOTAM:\n13 FEB 2026 ",
           "permanentReserveType": "NoneType:None",
-          "startDate": "str:2026-01-09T02:00:00",
+          "startDate": "str:2026-02-13T00:00:00",
+          "start_time": "str:2026-02-13T00:00:00",
           "temporaryReserveType": "str:D",
           "uasReserveType": "NoneType:None",
           "uom": "str:FT",
-          "upperLimit": "int:3500"
+          "upperLimit": "int:2500"
         }
       },
       "first_seen": "2026-08-02T07:50:15.563031+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
+    },
+    "https://pappilappi.com/airspace/fi-advisory.geojson": {
+      "iso": "FI",
+      "label": "fi-advisory",
+      "fingerprint": {
+        "feature_count": 41,
+        "geometry_types": [
+          "Polygon"
+        ],
+        "property_keys": [
+          "_zoneType",
+          "aip_section",
+          "authority",
+          "authority_url",
+          "conditions",
+          "country",
+          "dataSource",
+          "hazard_type",
+          "identifier",
+          "info_authority",
+          "lateral_limits",
+          "lowerLimit",
+          "message",
+          "message_fi",
+          "name",
+          "source",
+          "uom",
+          "upperLimit",
+          "upperRef",
+          "url"
+        ],
+        "sample": {
+          "_zoneType": "str:DNGA_ADVISORY",
+          "aip_section": "str:5.3.1.1",
+          "authority": "str:AIS Finland (Fintraffic ANS)",
+          "authority_url": "str:https://www.ais.fi/",
+          "conditions": "str:H24",
+          "country": "str:FIN",
+          "dataSource": "str:ais-fi-enr53",
+          "hazard_type": "str:laser",
+          "identifier": "str:EFLZ01",
+          "lateral_limits": "str:Circular area centered on 624417N 027323",
+          "lowerLimit": "str:SFC",
+          "message": "str:The areas where laser beams may cause ha",
+          "message_fi": "str:Alla olevassa taulukossa on esitetty alu",
+          "name": "str:EFLZ01 KUOPIO",
+          "source": "str:EF-ENR 5.3",
+          "upperLimit": "str:UNL",
+          "url": "str:https://www.ais.fi/eaip/006-2026_2026_11"
+        }
+      },
+      "first_seen": "2026-12-10T12:27:35.987114+00:00",
+      "updated": "2026-12-10T12:27:35.987114+00:00"
+    },
+    "https://pappilappi.com/airspace/se-natur.geojson": {
+      "iso": "SE",
+      "label": "se-natur",
+      "fingerprint": {
+        "feature_count": 6016,
+        "geometry_types": [
+          "MultiPolygon",
+          "Polygon"
+        ],
+        "property_keys": [
+          "_zoneType",
+          "authority",
+          "dataSource",
+          "identifier",
+          "name",
+          "siteUrl",
+          "url"
+        ],
+        "sample": {
+          "_zoneType": "str:SE_NP",
+          "authority": "str:Länsstyrelsen i Jämtlands län",
+          "dataSource": "str:Naturvårdsverket (Naturvårdsregistret, C",
+          "identifier": "str:2000934",
+          "name": "str:Sånfjället",
+          "siteUrl": "str:https://skyddadnatur.naturvardsverket.se",
+          "url": "str:https://www.lansstyrelsen.se/jamtland.ht"
+        }
+      },
+      "first_seen": "2026-12-10T12:27:35.987114+00:00",
+      "updated": "2026-12-10T12:27:35.987114+00:00"
+    },
+    "https://pappilappi.com/airspace/se-heliports-aip.geojson": {
+      "iso": "SE",
+      "label": "se-heliports-aip",
+      "fingerprint": {
+        "feature_count": 5,
+        "geometry_types": [
+          "Point"
+        ],
+        "property_keys": [
+          "_zoneType",
+          "authority",
+          "dataSource",
+          "identifier",
+          "message",
+          "name"
+        ],
+        "sample": {
+          "_zoneType": "str:HKP1K",
+          "authority": "str:LFV / Transportstyrelsen (AIP AD 1.1 mom",
+          "dataSource": "str:lfv-aip-ad11",
+          "identifier": "str:ESEB",
+          "message": "str:Non-licensed helicopter AD County counci",
+          "name": "str:BORÅS/BORÅS SJUKHUS"
+        }
+      },
+      "first_seen": "2026-12-10T12:27:35.987114+00:00",
+      "updated": "2026-12-10T12:27:35.987114+00:00"
+    },
+    "https://pappilappi.com/airspace/se-exes-ctr.geojson": {
+      "iso": "SE",
+      "label": "se-exes-ctr",
+      "fingerprint": {
+        "feature_count": 4,
+        "geometry_types": [
+          "Polygon"
+        ],
+        "property_keys": [
+          "_zoneType",
+          "airspaceClass",
+          "authority",
+          "identifier",
+          "location",
+          "lowerLimit",
+          "name",
+          "rule",
+          "runwaySource",
+          "siteUrl",
+          "sourceIdnr",
+          "sourceLayer",
+          "uom",
+          "upperLimit",
+          "wef"
+        ],
+        "sample": {
+          "_zoneType": "str:CTR",
+          "airspaceClass": "str:C",
+          "authority": "str:LFV",
+          "identifier": "str:ESNJ",
+          "location": "str:JOKKMOKK CTR",
+          "lowerLimit": "str:GND",
+          "name": "str:ESNJ JOKKMOKK CTR",
+          "siteUrl": "str:https://daim.lfv.se/echarts/dronechart/",
+          "sourceIdnr": "int:26038",
+          "sourceLayer": "str:mais:EXES",
+          "uom": "str:FT",
+          "upperLimit": "str:2600",
+          "wef": "str:2026-11-26"
+        }
+      },
+      "first_seen": "2026-12-10T12:27:35.987114+00:00",
+      "updated": "2026-12-10T12:27:35.987114+00:00"
+    },
+    "https://pappilappi.com/airspace/no.geojson": {
+      "iso": "NO",
+      "label": "primär",
+      "fingerprint": {
+        "feature_count": 445,
+        "geometry_types": [
+          "Polygon"
+        ],
+        "property_keys": [
+          "activation",
+          "authority",
+          "conditions",
+          "contact",
+          "country",
+          "ctr_tiz",
+          "dataSource",
+          "datafangstdato",
+          "description",
+          "dormant",
+          "iata",
+          "icao",
+          "info_en",
+          "info_no",
+          "lowerLimit",
+          "lower_alt",
+          "name",
+          "navn",
+          "opphav",
+          "r_number",
+          "radius_m",
+          "radius_nm",
+          "range_type",
+          "region",
+          "sikkerhetsniva",
+          "siteUrl",
+          "status",
+          "type",
+          "upperLimit",
+          "upper_alt",
+          "zone_class",
+          "zone_type"
+        ],
+        "sample": {
+          "authority": "str:Avinor",
+          "contact": "str:(+47) 67 03 20 31",
+          "ctr_tiz": "str:TIZ",
+          "dataSource": "str:avinor",
+          "description": "str:For å kunne fly innenfor 5km fra lufthav",
+          "iata": "str:SDN",
+          "icao": "str:ENSD",
+          "info_en": "str:In order to be able to fly within 5km of",
+          "info_no": "str:For å kunne fly innenfor 5km fra lufthav",
+          "name": "str:Sandane lufthamn, Anda",
+          "siteUrl": "str:https://utm.avinor.no/avm/",
+          "type": "str:NO_NFZ_AERODROME",
+          "zone_type": "str:5km"
+        }
+      },
+      "first_seen": "2026-12-10T12:27:35.987114+00:00",
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/no-nve-infra.geojson": {
       "iso": "NO",
       "label": "no-nve-infra",
       "fingerprint": {
-        "feature_count": 36,
+        "feature_count": 35,
         "geometry_types": [
           "Polygon"
         ],
@@ -2100,19 +2667,28 @@
           "SaksKategoriId",
           "SaksTittel",
           "Tiltakshaver",
+          "_zoneType",
           "anleggsNr",
+          "authority",
           "brukersattKonsesjonStatus",
           "brukersattKonsesjonStatusDato",
+          "dataSource",
           "datafangstdato",
           "malemetode",
+          "municipality",
+          "name",
           "noyaktighet",
           "objektType",
+          "operator",
           "saksid",
           "sakslenke",
-          "stadiumTekst"
+          "siteUrl",
+          "stadiumTekst",
+          "status",
+          "type"
         ],
         "sample": {
-          "ESRI_OID": "int:143",
+          "ESRI_OID": "int:1",
           "Effekt_MW": "float:159.1",
           "Forventet_produksjon_GWh": "float:540.94",
           "GDB_ARCHIVE_OID": "int:23",
@@ -2125,20 +2701,69 @@
           "SaksKategoriId": "int:2",
           "SaksTittel": "str:Bjerkreim vindkraftverk ",
           "Tiltakshaver": "str:BJERKREIM VIND AS",
+          "_zoneType": "str:NO_INFRA_NVE",
           "anleggsNr": "int:9726",
+          "authority": "str:NVE (Norges vassdrags- og energidirektor",
           "brukersattKonsesjonStatus": "int:9",
           "brukersattKonsesjonStatusDato": "int:1481846400000",
+          "dataSource": "str:nve",
           "datafangstdato": "int:1473897600000",
           "malemetode": "int:82",
+          "municipality": "str:1114",
+          "name": "str:Bjerkreim vindkraftverk",
           "noyaktighet": "int:1500",
           "objektType": "str:Vindkraftpark",
+          "operator": "str:BJERKREIM VIND AS",
           "saksid": "int:32",
           "sakslenke": "str:https://www.nve.no/konsesjon/konsesjonss",
+          "siteUrl": "str:https://www.nve.no/konsesjon/konsesjonss",
           "stadiumTekst": "str:Annet vedtak"
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
+    },
+    "https://pappilappi.com/airspace/no-nsm-sensor.geojson": {
+      "iso": "NO",
+      "label": "no-nsm-sensor",
+      "fingerprint": {
+        "feature_count": 157,
+        "geometry_types": [
+          "Polygon"
+        ],
+        "property_keys": [
+          "_zoneType",
+          "authority",
+          "conditions",
+          "dataSource",
+          "identifier",
+          "licenseId",
+          "lowerLimit",
+          "name",
+          "objectid",
+          "refnr",
+          "siteUrl",
+          "type",
+          "typeforbud"
+        ],
+        "sample": {
+          "_zoneType": "str:NO_NSM_SENSOR",
+          "authority": "str:Nasjonal sikkerhetsmyndighet (NSM)",
+          "conditions": "str:NSM forbudsområde 0077 «Høyfjell»: Alle ",
+          "dataSource": "str:NSM Forbudsområder for luftbårne sensors",
+          "identifier": "str:NSM:0077",
+          "licenseId": "str:Åpne data — noConditionsApply (Geonorge ",
+          "lowerLimit": "str:GND",
+          "name": "str:Høyfjell",
+          "objectid": "int:14",
+          "refnr": "str:0077",
+          "siteUrl": "str:https://nsm.no/tjenester/kart-over-forbu",
+          "type": "str:NO_NSM_SENSOR",
+          "typeforbud": "str:Alle sensorer. (Inkludert foto/video)."
+        }
+      },
+      "first_seen": "2026-12-10T12:27:35.987114+00:00",
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/us.geojson": {
       "iso": "US",
@@ -2182,7 +2807,7 @@
       "iso": "US",
       "label": "nps",
       "fingerprint": {
-        "feature_count": 442,
+        "feature_count": 437,
         "geometry_types": [
           "MultiPolygon",
           "Polygon"
@@ -2195,27 +2820,23 @@
           "licenseId",
           "lowerLimit",
           "name",
-          "remark",
           "siteUrl",
-          "type",
-          "upperLimit"
+          "type"
         ],
         "sample": {
           "authority": "str:National Park Service",
-          "conditions": "str:Violations may result in citations, fine",
+          "conditions": "str:NPS Policy Memorandum 14-05 (June 2014) ",
           "dataSource": "str:NPS Park Boundaries",
           "identifier": "str:NPS:HALE",
           "licenseId": "str:Public domain (US Gov work)",
           "lowerLimit": "str:GND",
           "name": "str:Haleakala National Park (National Parks)",
-          "remark": "str:Drone flying prohibited under 36 CFR §2.",
-          "siteUrl": "str:https://www.nps.gov/aboutus/news/release",
-          "type": "str:NPS_PARK",
-          "upperLimit": "str:UNL (entire airspace)"
+          "siteUrl": "str:https://www.nps.gov/articles/unmanned-ai",
+          "type": "str:NPS_PARK"
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/us-classes.geojson": {
       "iso": "US",
@@ -2223,7 +2844,6 @@
       "fingerprint": {
         "feature_count": 1798,
         "geometry_types": [
-          "MultiPolygon",
           "Polygon"
         ],
         "property_keys": [
@@ -2234,35 +2854,32 @@
           "licenseId",
           "lowerLimit",
           "name",
-          "remark",
           "siteUrl",
           "type",
           "upperLimit"
         ],
         "sample": {
           "authority": "str:FAA Air Traffic Organization",
-          "conditions": "str:See UASFM grid for drone-specific altitu",
+          "conditions": "str:Class B controlled airspace. 14 CFR 107.",
           "dataSource": "str:FAA Class_Airspace",
           "identifier": "str:FAA-CLASS_B:KBOS",
           "licenseId": "str:Public domain (US Gov work)",
           "lowerLimit": "str:GND",
           "name": "str:BOSTON CLASS B",
-          "remark": "str:Class B controlled airspace. Drone opera",
           "siteUrl": "str:https://www.faa.gov/air_traffic/publicat",
           "type": "str:CLASS_B",
-          "upperLimit": "str:7,000 ft MSL"
+          "upperLimit": "str:7000 ft MSL"
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/us-sua.geojson": {
       "iso": "US",
       "label": "sua",
       "fingerprint": {
-        "feature_count": 1498,
+        "feature_count": 1501,
         "geometry_types": [
-          "MultiPolygon",
           "Polygon"
         ],
         "property_keys": [
@@ -2273,33 +2890,31 @@
           "licenseId",
           "lowerLimit",
           "name",
-          "remark",
           "siteUrl",
           "type",
           "upperLimit"
         ],
         "sample": {
           "authority": "str:FAA Air Traffic Organization",
-          "conditions": "str:Prohibited Area — flight prohibited at a",
+          "conditions": "str:Prohibited Area (14 CFR part 73): airspa",
           "dataSource": "str:FAA Special_Use_Airspace",
           "identifier": "str:FAA-SUA_PROHIBITED:P-204",
           "licenseId": "str:Public domain (US Gov work)",
           "lowerLimit": "str:GND",
           "name": "str:P-204 (MN)",
-          "remark": "str:P-204 · SUPERIOR ROADLESS AREA, SUPERIOR",
           "siteUrl": "str:https://www.faa.gov/air_traffic/publicat",
           "type": "str:SUA_PROHIBITED",
-          "upperLimit": "str:4,000 ft MSL"
+          "upperLimit": "str:4000 ft MSL"
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/us-heliports.geojson": {
       "iso": "US",
       "label": "heliports",
       "fingerprint": {
-        "feature_count": 1636,
+        "feature_count": 1635,
         "geometry_types": [
           "Point"
         ],
@@ -2310,24 +2925,22 @@
           "identifier",
           "licenseId",
           "name",
-          "remark",
           "siteUrl",
           "type"
         ],
         "sample": {
           "authority": "str:FAA Air Traffic Organization",
-          "conditions": "str:FAA does NOT mandate a specific buffer d",
+          "conditions": "str:Hospital helipad · FAA ID: AK38 · Privat",
           "dataSource": "str:FAA US_Airport (HP)",
           "identifier": "str:FAA-HELIPORT:AK38",
           "licenseId": "str:Public domain (US Gov work)",
           "name": "str:Providence Hospital (ANCHORAGE, AK)",
-          "remark": "str:Hospital helipad · FAA ID: AK38 · Privat",
-          "siteUrl": "str:https://www.faa.gov/airports/airport_saf",
+          "siteUrl": "str:https://adip.faa.gov/agis/public/",
           "type": "str:HELIPORT_HOSPITAL"
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/us-dc-sfra.geojson": {
       "iso": "US",
@@ -2345,27 +2958,25 @@
           "licenseId",
           "lowerLimit",
           "name",
-          "remark",
           "siteUrl",
           "type",
           "upperLimit"
         ],
         "sample": {
           "authority": "str:FAA / TSA",
-          "conditions": "str:Drone flight is effectively PROHIBITED t",
+          "conditions": "str:14 CFR part 93, subpart V. The ring draw",
           "dataSource": "str:FAA DC SFRA (14 CFR 93 Subpart V, geomet",
           "identifier": "str:FAA-SFRA_DC:washington-dc-sfra",
           "licenseId": "str:Public domain (US Gov work)",
           "lowerLimit": "str:GND",
           "name": "str:Washington DC Special Flight Rules Area ",
-          "remark": "str:14 CFR 93 Subpart V — 30 NM radius from ",
           "siteUrl": "str:https://www.faa.gov/uas/resources/commun",
           "type": "str:SFRA_DC",
-          "upperLimit": "str:18,000 ft MSL"
+          "upperLimit": "str:18000 ft MSL"
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/us-nsufr.geojson": {
       "iso": "US",
@@ -2373,7 +2984,6 @@
       "fingerprint": {
         "feature_count": 5,
         "geometry_types": [
-          "MultiPolygon",
           "Polygon"
         ],
         "property_keys": [
@@ -2384,7 +2994,6 @@
           "licenseId",
           "lowerLimit",
           "name",
-          "remark",
           "siteUrl",
           "type",
           "upperLimit"
@@ -2395,22 +3004,21 @@
           "dataSource": "str:FAA Part_Time_National_Security_UAS_Flig",
           "identifier": "str:FAA-NSUFR_US:Military Ocean Terminal Con",
           "licenseId": "str:Public domain (US Gov work)",
-          "lowerLimit": "str:Surface",
+          "lowerLimit": "str:GND",
           "name": "str:Military Ocean Terminal Concord (CA)",
-          "remark": "str:Military Ocean Terminal Concord · Milita",
           "siteUrl": "str:https://www.faa.gov/uas/getting_started/",
           "type": "str:NSUFR_US",
           "upperLimit": "str:400' AGL"
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
-    "https://pappilappi.com/airspace/us-wildlife-refuges.geojson": {
+    "https://pappilappi.com/airspace/us-nsufr-fulltime.geojson": {
       "iso": "US",
-      "label": "wildlife-refuges",
+      "label": "nsufr-fulltime",
       "fingerprint": {
-        "feature_count": 1094,
+        "feature_count": 2234,
         "geometry_types": [
           "MultiPolygon",
           "Polygon"
@@ -2423,7 +3031,43 @@
           "licenseId",
           "lowerLimit",
           "name",
-          "remark",
+          "siteUrl",
+          "type",
+          "upperLimit"
+        ],
+        "sample": {
+          "authority": "str:USMC",
+          "conditions": "str:Full-time National Security UAS Flight R",
+          "dataSource": "str:FAA National_Security_UAS_Flight_Restric",
+          "identifier": "str:FAA-NSUFR-FT:20170410-DOD-New River-MCAS",
+          "licenseId": "str:Public domain (US Gov work)",
+          "lowerLimit": "str:GND",
+          "name": "str:Marine Corps Air Station New River (NC)",
+          "siteUrl": "str:https://www.faa.gov/uas/getting_started/",
+          "type": "str:NSUFR_US",
+          "upperLimit": "str:400 ft AGL"
+        }
+      },
+      "first_seen": "2026-12-10T12:27:35.987114+00:00",
+      "updated": "2026-12-10T12:27:35.987114+00:00"
+    },
+    "https://pappilappi.com/airspace/us-wildlife-refuges.geojson": {
+      "iso": "US",
+      "label": "wildlife-refuges",
+      "fingerprint": {
+        "feature_count": 1085,
+        "geometry_types": [
+          "MultiPolygon",
+          "Polygon"
+        ],
+        "property_keys": [
+          "authority",
+          "conditions",
+          "dataSource",
+          "identifier",
+          "licenseId",
+          "lowerLimit",
+          "name",
           "siteUrl",
           "type"
         ],
@@ -2435,19 +3079,18 @@
           "licenseId": "str:Public domain (US Gov work)",
           "lowerLimit": "str:GND",
           "name": "str:YUKON DELTA NATIONAL WILDLIFE REFUGE",
-          "remark": "str:YUKON DELTA NATIONAL WILDLIFE REFUGE",
-          "siteUrl": "str:https://www.fws.gov/program/national-wil",
+          "siteUrl": "str:https://www.ecfr.gov/current/title-50/se",
           "type": "str:USFWS_REFUGE"
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/us-fria.geojson": {
       "iso": "US",
       "label": "fria",
       "fingerprint": {
-        "feature_count": 2688,
+        "feature_count": 2771,
         "geometry_types": [
           "Polygon"
         ],
@@ -2459,7 +3102,6 @@
           "licenseId",
           "lowerLimit",
           "name",
-          "remark",
           "siteUrl",
           "type",
           "upperLimit"
@@ -2468,18 +3110,17 @@
           "authority": "str:FAA (FRIA program)",
           "conditions": "str:FAA-Recognized Identification Area (FRIA",
           "dataSource": "str:FAA FAA_Recognized_Identification_Areas",
-          "identifier": "str:FAA-FRIA_US:2023-CBO-03107-FRIA-A1",
+          "identifier": "str:FAA-FRIA_US:2024-EDU-00603-FRIA",
           "licenseId": "str:Public domain (US Gov work)",
           "lowerLimit": "str:GND",
-          "name": "str:Harford County RC Modelers, Inc. #1287",
-          "remark": "str:Harford County RC Modelers, Inc. #1287 ·",
+          "name": "str:Cedar Valley High School Flight Zone",
           "siteUrl": "str:https://www.faa.gov/uas/getting_started/",
           "type": "str:FRIA_US",
           "upperLimit": "str:400 ft AGL"
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     },
     "https://pappilappi.com/airspace/us-rec-sites.geojson": {
       "iso": "US",
@@ -2497,59 +3138,310 @@
           "licenseId",
           "lowerLimit",
           "name",
-          "remark",
           "siteUrl",
           "type",
           "upperLimit"
         ],
         "sample": {
-          "authority": "str:FAA (Recreational Fixed Sites / CBO)",
-          "conditions": "str:FAA-approved recreational flying fixed s",
+          "authority": "str:FAA (Recreational Flyer Fixed Sites)",
+          "conditions": "str:FAA-published fixed site for recreationa",
           "dataSource": "str:FAA Recreational_Flyer_Fixed_Sites",
           "identifier": "str:FAA-REC_FIXED_SITE_US:Arizona Model Pilo",
           "licenseId": "str:Public domain (US Gov work)",
           "lowerLimit": "str:GND",
           "name": "str:Arizona Model Pilots Society Amps 2",
-          "remark": "str:Arizona Model Pilots Society Amps 2 · Gl",
           "siteUrl": "str:https://www.faa.gov/uas/recreational_fly",
           "type": "str:REC_FIXED_SITE_US",
           "upperLimit": "str:200 ft AGL"
         }
       },
       "first_seen": "2026-07-02T04:59:52.687175+00:00",
-      "updated": "2026-08-02T07:50:15.563031+00:00"
+      "updated": "2026-12-10T12:27:35.987114+00:00"
+    },
+    "https://pappilappi.com/airspace/us-wilderness.geojson": {
+      "iso": "US",
+      "label": "us-wilderness",
+      "fingerprint": {
+        "feature_count": 757,
+        "geometry_types": [
+          "MultiPolygon",
+          "Polygon"
+        ],
+        "property_keys": [
+          "authority",
+          "conditions",
+          "dataSource",
+          "identifier",
+          "licenseId",
+          "lowerLimit",
+          "name",
+          "siteUrl",
+          "type"
+        ],
+        "sample": {
+          "authority": "str:US Forest Service",
+          "conditions": "str:US Forest Service National Wilderness Ar",
+          "dataSource": "str:USFS EDW National Wilderness Areas",
+          "identifier": "str:USFS-WILD:1-1",
+          "licenseId": "str:Public domain (US Gov work)",
+          "lowerLimit": "str:GND",
+          "name": "str:Absaroka-Beartooth Wilderness",
+          "siteUrl": "str:https://www.fs.usda.gov/managing-land/fi",
+          "type": "str:WILDERNESS_US"
+        }
+      },
+      "first_seen": "2026-12-10T12:27:35.987114+00:00",
+      "updated": "2026-12-10T12:27:35.987114+00:00"
+    },
+    "https://pappilappi.com/airspace/us-noaa-sanctuaries.geojson": {
+      "iso": "US",
+      "label": "noaa-sanctuaries",
+      "fingerprint": {
+        "feature_count": 7,
+        "geometry_types": [
+          "Polygon"
+        ],
+        "property_keys": [
+          "authority",
+          "conditions",
+          "dataSource",
+          "identifier",
+          "licenseId",
+          "lowerLimit",
+          "name",
+          "remark",
+          "siteUrl",
+          "type",
+          "upperLimit"
+        ],
+        "sample": {
+          "authority": "str:NOAA Office of National Marine Sanctuari",
+          "conditions": "str:NOAA: the prohibition covers \"model airc",
+          "dataSource": "str:NOAA ONMS — Special Wildlife Protection ",
+          "identifier": "str:NOAA:GFNMS:SWPZ6",
+          "licenseId": "str:Public domain (U.S. Government work, 17 ",
+          "lowerLimit": "str:GND",
+          "name": "str:Special Wildlife Protection Zone 6 — Gre",
+          "remark": "str:15 CFR 922.82(a)(11) prohibits \"Disturbi",
+          "siteUrl": "str:https://sanctuaries.noaa.gov/flight/",
+          "type": "str:RSTA",
+          "upperLimit": "str:1000 ft AGL"
+        }
+      },
+      "first_seen": "2026-12-10T12:27:35.987114+00:00",
+      "updated": "2026-12-10T12:27:35.987114+00:00"
     }
   },
   "history": [
     {
-      "detected": "2026-08-02T07:50:15.563031+00:00",
-      "iso": "EE",
-      "label": "ee-zones",
-      "url": "https://pappilappi.com/airspace/ee-zones.geojson",
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "US",
+      "label": "rec-sites",
+      "url": "https://pappilappi.com/airspace/us-rec-sites.geojson",
       "changes": [
-        "nya fält: uom"
+        "fält borttagna: remark"
       ],
-      "diagnosis": "Ett nytt fält \"uom\" har tillkommit i property-nycklarna (med värdet \"M\" i exempelfeaturen), medan alla tidigare fält är oförändrade och geometrin fortsatt är Polygon. Sannolik orsak är en uppströms formatändring där leverantören lagt till en explicit måttenhet (unit of measure) för höjdgränserna lowerLimit och upperLimit. Eftersom befintliga fält behålls och antalet features ökat från 217 till 230 bör parsern fortsätta fungera och inga zoner försvinna; den enda risken är att appen tolkar lowerLimit/upperLimit som en fast enhet och därför missar den nya \"uom\"-informationen om enheten framöver skulle variera."
+      "diagnosis": "Fältet remark har tagits bort helt ur egenskapsuppsättningen, medan antalet features (2172), geometrityp (Polygon) och övriga nycklar är oförändrade. Den troligaste orsaken är en mindre uppströmsändring i formatet där det beskrivande remark-fältet strukits, vilket även syns i att texterna för authority och conditions har omformulerats något. Påverkan är begränsad: parserns uppslag av remark kommer sluta ge värden och eventuell visning av det beskrivande fältet blir tomt, men eftersom geometri och antal zoner är intakta försvinner inga zoner från kartan."
     },
     {
-      "detected": "2026-08-02T07:50:15.563031+00:00",
-      "iso": "IS",
-      "label": "is-zones",
-      "url": "https://pappilappi.com/airspace/is-zones.geojson",
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "US",
+      "label": "fria",
+      "url": "https://pappilappi.com/airspace/us-fria.geojson",
       "changes": [
-        "geometrityper: MultiPolygon → MultiPolygon, Polygon"
+        "fält borttagna: remark"
       ],
-      "diagnosis": "Den enda strukturella förändringen är att geometrityperna utökats från enbart MultiPolygon till både MultiPolygon och Polygon, medan antalet features (271) och samtliga egenskapsnycklar (_zoneType, authority, dataSource, identifier, message, name) är oförändrade. Mest troligt har uppströmskällan börjat koda enklare zoner som Polygon istället för att paketera dem som MultiPolygon, vilket är en geometrikodningsändring snarare än fältbyte eller trunkering. Egenskapsattributen bör fortsätta lösas ut som vanligt, men om appens parser bara hanterar MultiPolygon riskerar de nya Polygon-features att inte ritas ut och därmed försvinna från kartan."
+      "diagnosis": "Fältet remark har tagits bort från egenskaperna, medan alla övriga nycklar (authority, conditions, dataSource, identifier, licenseId, lowerLimit, name, siteUrl, type, upperLimit) kvarstår oförändrade och geometrin fortfarande är Polygon. Eftersom antalet features samtidigt ökat från 2688 till 2771 pekar detta mot en uppströms uppdatering av datakällan där remark-fältet slopats, snarare än ett trunkerat eller partiellt dataset. Konsekvensen är att parsern inte längre kan slå upp remark-attributet (eventuella beskrivningstexter eller tilläggsinfo försvinner), men zonerna själva bör fortsätta ritas ut på kartan eftersom geometri och övriga identifierande fält är intakta."
     },
     {
-      "detected": "2026-08-02T07:50:15.563031+00:00",
-      "iso": "CH",
-      "label": "luftfahrthindernis",
-      "url": "https://pappilappi.com/airspace/ch-luftfahrthindernis.geojson",
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "US",
+      "label": "wildlife-refuges",
+      "url": "https://pappilappi.com/airspace/us-wildlife-refuges.geojson",
       "changes": [
-        "geometrityper: LineString, Point → LineString"
+        "fält borttagna: remark"
       ],
-      "diagnosis": "Den strukturella förändringen är att geometrityperna gått från LineString och Point till enbart LineString, medan antalet features ökat något (14336 → 14367). Egenskapsnycklarna är oförändrade, men i exempelfeaturen saknas nu ett värde för fältet \"airport\" som tidigare fanns (str:LSZQ). Den mest sannolika orsaken är en uppströms formatändring där punktbaserade hinder antingen tagits bort eller kodats om till LineString-geometri, eventuellt i samband med en datauppdatering (effectiveDate har flyttats från 2011 till 2024). Effekten för parsern är att alla hinder som tidigare var Point-geometrier riskerar att inte längre ritas ut som förväntat om koden särbehandlar punkter, och attributet \"airport\" kan sluta resolvera för vissa features, vilket kan göra att enskilda hinderzoner försvinner eller visas felaktigt på kartan."
+      "diagnosis": "Egenskapsfältet \"remark\" har tagits bort helt ur feeden, medan övriga nycklar är oförändrade; samtidigt har siteUrl bytt målformat från fws.gov till ecfr.gov och antalet features sjunkit från 1094 till 1085. Den mest sannolika orsaken är en uppströmsändring i datakällan där fältet remark utgått och länkarna pekats om, snarare än en ren namnbyte, eftersom inget nytt ersättande fält tillkommit. Konsekvensen för parsern är att alla referenser till remark slutar resolvera och kan bli tomma eller ge fel, medan geometrityperna (MultiPolygon/Polygon) är intakta så zonerna i sig bör fortsatt ritas ut. De nio features som försvunnit innebär dock att ett fåtal refugzoner kan saknas på kartan."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "US",
+      "label": "nsufr",
+      "url": "https://pappilappi.com/airspace/us-nsufr.geojson",
+      "changes": [
+        "fält borttagna: remark",
+        "geometrityper: MultiPolygon, Polygon → Polygon"
+      ],
+      "diagnosis": "Fältet remark har försvunnit helt ur egenskapsuppsättningen, och geometrityperna har reducerats från MultiPolygon och Polygon till enbart Polygon. Antalet features är oförändrat (5), vilket pekar på en uppströms formatjustering snarare än ett trunkerat dataset — troligen att remark-fältet tagits bort och att tidigare MultiPolygon-geometrier nu kodas som enskilda Polygon. Dessutom har lowerLimit i exemplet ändrat värdenotation från \"Surface\" till \"GND\", vilket kan vara en värdekodningsändring.\n\nKonsekvensen är att parserns remark-attribut slutar lösas upp och blir tomt, medan zonerna i sig bör fortsätta ritas ut eftersom Polygon stöds; om parsern specifikt förväntar sig MultiPolygon-struktur kan dock enstaka zoner falla bort. Om lowerLimit tolkas mot en fast värdelista bör mappningen för \"GND\" verifieras."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "US",
+      "label": "dc-sfra",
+      "url": "https://pappilappi.com/airspace/us-dc-sfra.geojson",
+      "changes": [
+        "fält borttagna: remark"
+      ],
+      "diagnosis": "Fältet remark har tagits bort från egenskaperna, medan övriga nycklar, geometrityp (Polygon) och antalet features (1) är oförändrade. Innehållet i remark verkar delvis ha flyttats över till conditions, som nu innehåller den regelhänvisning till 14 CFR part 93 subpart V som tidigare låg i remark — detta pekar på en mindre uppströms formatändring där informationen omfördelats snarare än ett namnbyte eller geometriändring. Observera även att upperLimit ändrats från \"18,000 ft MSL\" till \"18000 ft MSL\" (borttaget tusentalskomma), vilket kan störa parsning om värdet tolkas som text med specifikt format. Den sannolika effekten är att attributet remark slutar resolvas och visas som tomt i appen, men själva zonen bör fortsatt ritas ut på kartan eftersom geometrin och identifierande fält är intakta."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "US",
+      "label": "heliports",
+      "url": "https://pappilappi.com/airspace/us-heliports.geojson",
+      "changes": [
+        "fält borttagna: remark"
+      ],
+      "diagnosis": "Fältet remark saknas i den nya fingeravtrycket, och dess tidigare innehåll (\"Hospital helipad · FAA ID: AK38 · Privat\") återfinns nu i fältet conditions, vars gamla text (\"FAA does NOT mandate a specific buffer d\") försvunnit; samtidigt har siteUrl bytt värde. Detta pekar mot en uppströms formatändring där remark tagits bort och conditions återanvänts för att bära remark-texten, snarare än en ren omdöpning. Parsern kommer sluta hitta attributet remark och istället läsa helipad-beskrivningen under conditions, vilket kan förvränga visade villkorstexter; feature-antalet sjönk marginellt (1636 → 1635), så enstaka zon kan ha fallit bort men geometrin (Point) är oförändrad och zonerna bör i huvudsak finnas kvar på kartan."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "US",
+      "label": "sua",
+      "url": "https://pappilappi.com/airspace/us-sua.geojson",
+      "changes": [
+        "fält borttagna: remark",
+        "geometrityper: MultiPolygon, Polygon → Polygon"
+      ],
+      "diagnosis": "Fältet remark har tagits bort helt ur egenskaperna, och geometrierna som tidigare innehöll både MultiPolygon och Polygon består nu enbart av Polygon; samtidigt har antalet features ökat marginellt från 1498 till 1501. Den troligaste orsaken är en uppströmsförändring i FAA-feeden där tidigare MultiPolygon-zoner delats upp i separata Polygon-features (vilket förklarar det högre antalet) och där remark-fältet slopats, möjligen sammanslaget med conditions som nu har annan textformulering. Konsekvensen är att parsern inte längre kan slå upp remark-attributet (det blir tomt/null i gränssnittet), medan logik som förutsätter MultiPolygon-geometri bör ses över; själva zonerna bör dock fortsatt visas på kartan eftersom identifier, name och geometri finns kvar."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "US",
+      "label": "classes",
+      "url": "https://pappilappi.com/airspace/us-classes.geojson",
+      "changes": [
+        "fält borttagna: remark",
+        "geometrityper: MultiPolygon, Polygon → Polygon"
+      ],
+      "diagnosis": "Fältet remark har tagits bort helt, och geometrityperna har reducerats från både MultiPolygon och Polygon till enbart Polygon; samtidigt verkar remarkens innehåll ha flyttats in i conditions (jämför gamla conditions \"See UASFM grid...\" mot nya \"Class B controlled airspace...\" som liknar den gamla remark-texten). Antalet features är oförändrat (1798), vilket tyder på en uppströms formatändring där tidigare MultiPolygon-geometrier konverterats till Polygon och fältet remark slagits ihop med eller ersatts av conditions, snarare än ett trunkerat dataset. Parsern slutar sannolikt resolva attributet remark (blir null/saknas), och om parsern förväntar sig MultiPolygon kan vissa zoner med sammansatt geometri felritas eller försvinna från kartan; dessutom har conditions nu ett annat innehåll än tidigare, vilket kan påverka texter som visas för användaren."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "US",
+      "label": "nps",
+      "url": "https://pappilappi.com/airspace/us-nps.geojson",
+      "changes": [
+        "fält borttagna: remark, upperLimit"
+      ],
+      "diagnosis": "Två egenskapsfält har försvunnit i den nya versionen: remark och upperLimit är borttagna, medan geometrityperna (Polygon och MultiPolygon) är oförändrade och antalet features endast minskat marginellt från 442 till 437. Den mest sannolika orsaken är en förändring uppströms där dessa fält tagits bort eller slagits ihop med andra, vilket också antyds av att innehållet i conditions och siteUrl har ändrat karaktär. För appens parser innebär det att attributen remark och upperLimit inte längre går att lösa upp och därför blir tomma, vilket särskilt påverkar höjdbegränsningen (upperLimit); zonerna själva bör dock fortsätta ritas ut på kartan eftersom geometrin är intakt."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "NO",
+      "label": "no-nve-infra",
+      "url": "https://pappilappi.com/airspace/no-nve-infra.geojson",
+      "changes": [
+        "nya fält: _zoneType, authority, dataSource, municipality, name, operator, siteUrl, status, type"
+      ],
+      "diagnosis": "Strukturellt har nio nya fält tillkommit (_zoneType, authority, dataSource, municipality, name, operator, siteUrl, status, type) medan samtliga gamla nycklar finns kvar, och flera av de nya speglar befintliga: name motsvarar SaksTittel, operator motsvarar Tiltakshaver, municipality motsvarar Lokalisering och siteUrl motsvarar sakslenke. Den mest sannolika orsaken är ett uppströms formatbyte där feedet berikats med ett normaliserat, app-anpassat fältskikt (_zoneType \"NO_INFRA_NVE\", dataSource \"nve\") ovanpå de råa NVE-/ESRI-fälten, snarare än en ren namnändring. Eftersom inga gamla fält försvunnit bör parsern fortsätta fungera, men den missar nu de standardiserade fälten om den bara läser de gamla nycklarna; feature_count har dessutom minskat från 36 till 35, så en zon kan ha fallit bort från kartan."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "FI",
+      "label": "fi-temporary",
+      "url": "https://pappilappi.com/airspace/fi-temporary.geojson",
+      "changes": [
+        "fält borttagna: lowerLimit",
+        "nya fält: end_time, message, start_time"
+      ],
+      "diagnosis": "Fältet lowerLimit har försvunnit medan tre nya fält tillkommit: start_time, end_time och message, där start_time respektive end_time i exemplet innehåller samma värden som startDate/endDate och message speglar innehållet i notes. Detta tyder på en uppströms formatändring där tidsfälten dubblerats under nya namn och notes-innehållet speglats till message, snarare än en ren omdöpning, eftersom de gamla fälten startDate, endDate och notes finns kvar. Borttagningen av lowerLimit innebär att zonens nedre höjdgräns inte längre kan resolveras och riskerar att tolkas som noll eller saknad, vilket kan påverka höjdfiltrering i appen. Samtidigt sjönk antalet features från 314 till 299, vilket kan vara en normal variation i tillfälliga zoner men bör bevakas för att utesluta ett trunkerat dataset."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "FI",
+      "label": "fi-permanent",
+      "url": "https://pappilappi.com/airspace/fi-permanent.geojson",
+      "changes": [
+        "nya fält: authority, authority_url, country, dataSource, identifier, lowerLimit, source, start_time, uom, upperLimit, upperRef, url"
+      ],
+      "diagnosis": "Strukturellt har tolv nya fält tillkommit (authority, authority_url, country, dataSource, identifier, lowerLimit, source, start_time, uom, upperLimit, upperRef, url) medan samtliga tidigare fält finns kvar; geometrityp är oförändrad (Polygon) och antalet features har ökat från 233 till 245. Notera att start_time i exemplet speglar samma värde som startDate, vilket tillsammans med nya höjdfält (lowerLimit/upperLimit/upperRef/uom) och metadatafält tyder på en uppströms formatändring där feeden berikats med höjdbegränsningar och källinformation, snarare än en ren namnändring. Eftersom inga gamla nycklar försvunnit bör befintlig parsning av zoner, namn och datum fortsätta fungera och zonerna kvarstå på kartan, men den nya höjd- och myndighetsinformationen (lowerLimit, upperLimit, authority m.fl.) ignoreras tills parsern uppdateras. De tolv extra features kan vara nya zoner eller enbart tillkomna poster — detta kan inte avgöras ur fingeravtrycket."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "FI",
+      "label": "fi-natur",
+      "url": "https://pappilappi.com/airspace/fi-natur.geojson",
+      "changes": [
+        "fält borttagna: lowerLimit, lowerRef, uom, upperLimit, upperRef"
+      ],
+      "diagnosis": "De fem höjdrelaterade fälten lowerLimit, lowerRef, upperLimit, upperRef och uom har försvunnit helt ur egenskapsuppsättningen, samtidigt som antalet features minskat från 2099 till 1778. Eftersom inga nya fält tillkommit som ersättning tyder detta inte på en ren omdöpning utan snarare på en förändring i uppströmsformatet där höjdinformationen tagits bort, kombinerat med ett beskuret eller delvis dataset givet de ~321 bortfallna zonerna. I appens parser slutar höjdattributen (undre/övre gräns, referens och enhet) att resolvera och kan falla tillbaka på standardvärden eller null, och de 321 zoner som saknas försvinner från kartan."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "ES",
+      "label": "es-parques",
+      "url": "https://pappilappi.com/airspace/es-parques.geojson",
+      "changes": [
+        "nya fält: park_name"
+      ],
+      "diagnosis": "Ett nytt fält, park_name, har tillkommit medan alla tidigare property-nycklar finns kvar oförändrade; antalet features (27), geometrityperna (MultiPolygon, Polygon) och övriga värden är identiska. Det mest sannolika är en additiv förändring uppströms där leverantören lagt till ett extra namnfält, möjligen för att komplettera eller framtidsersätta befintliga \"Nombre\"/\"Nombre Parque\"/\"name\". Eftersom inga befintliga fält försvunnit eller bytt namn bör appens parser fortsätta lösa samma attribut som tidigare och inga zoner bör falla bort från kartan; det nya park_name ignoreras tills parsern uttryckligen mappar det."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "DE",
+      "label": "de-schifffahrtsanlagen",
+      "url": "https://pappilappi.com/airspace/de/schifffahrtsanlagen.geojson",
+      "changes": [
+        "fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit",
+        "nya fält: lower_limit_m_agl"
+      ],
+      "diagnosis": "De tre fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har försvunnit och ersatts av ett enda fält lower_limit_m_agl, som i exemplet bär samma värde (0) med enhet och referens (meter AGL) inbakade i fältnamnet. Den troligaste orsaken är en uppströms formatförändring där den undre höjdgränsen konsoliderats till en förutbestämd enhet och referens istället för tre separata attribut. Feature-antalet (437) och geometrityperna (Polygon) är oförändrade, så inga zoner bör försvinna från kartan, men parserns läsning av lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit slutar fungera och undre höjdgränsen kommer att sakna värde tills den mappas mot lower_limit_m_agl."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "DE",
+      "label": "de-seewasserstrassen",
+      "url": "https://pappilappi.com/airspace/de/seewasserstrassen.geojson",
+      "changes": [
+        "fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit",
+        "nya fält: lower_limit_m_agl"
+      ],
+      "diagnosis": "De tre separata fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har försvunnit och ersatts av ett enda fält lower_limit_m_agl, vilket tyder på att höjdinformationen slagits samman till ett konsoliderat fält där enhet (meter) och referens (AGL) nu är inbakade i fältnamnet istället för att anges explicit. Den troligaste orsaken är en förändring i uppströmsformatet där den nedre höjdgränsens kodning gjorts om. Parsern kommer sannolikt att sluta hitta de tre gamla fälten och därmed misslyckas med att läsa ut nedre höjdgräns, enhet och referens om den inte uppdateras för det nya fältet. Dessutom har antalet features minskat från 14 till 12, så två zoner kan ha försvunnit från kartan."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "DE",
+      "label": "de-labore",
+      "url": "https://pappilappi.com/airspace/de/labore.geojson",
+      "changes": [
+        "fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit",
+        "nya fält: lower_limit_m_agl"
+      ],
+      "diagnosis": "De tre tidigare fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har tagits bort och ersatts av ett enda nytt fält lower_limit_m_agl, som i exempelfeaturen bär samma värde (int:0) med enheten meter och referensen AGL nu inbakade i fältnamnet. Sannolik orsak är en uppströms formatändring där den tredelade höjdangivelsen slagits ihop till ett förenklat, enhetsnormaliserat fält; feature_count (4) och geometrityp (Polygon) är oförändrade, så datamängden verkar komplett och inte trunkerad. Konsekvensen är att parserns uppslag mot lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit slutar fungera och ger tomma höjdvärden om inte parsern uppdateras till lower_limit_m_agl. Zonerna bör dock fortsatt ritas ut på kartan eftersom geometrin och övriga nyckelfält är intakta."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "DE",
+      "label": "de-internationale_organisationen",
+      "url": "https://pappilappi.com/airspace/de/internationale_organisationen.geojson",
+      "changes": [
+        "fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit",
+        "nya fält: lower_limit_m_agl"
+      ],
+      "diagnosis": "De tre fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har försvunnit och ersatts av ett enda fält lower_limit_m_agl, som i exemplet bär samma värde (int:0) som den tidigare lower_limit_altitude. Detta ser ut som en konsolidering uppströms där höjdreferens (AGL) och enhet (meter) nu bakats in i fältnamnet istället för att anges separat, alltså en förändring av källans format snarare än en ren omdöpning. Parsern slutar sannolikt att hitta de tre gamla nyckelnamnen för undre höjdgräns och måste läsa lower_limit_m_agl istället, annars riskerar undre gränsen att bli tom; geometrin är oförändrad (Polygon) och antalet features ökade från 59 till 61, så zonerna bör inte försvinna från kartan."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "DE",
+      "label": "de-diplomatische_vertretungen",
+      "url": "https://pappilappi.com/airspace/de/diplomatische_vertretungen.geojson",
+      "changes": [
+        "fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit",
+        "nya fält: lower_limit_m_agl"
+      ],
+      "diagnosis": "De tre fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har försvunnit och ersatts av ett enda fält lower_limit_m_agl, som i exemplet bär värdet int:0 — alltså tycks den tidigare höjden, höjdreferensen (AGL) och enheten (m) ha slagits ihop till ett förkodat fält i meter över mark. Den mest sannolika orsaken är en förändring i formatet uppströms där höjdangivelsen normaliserats, inte en trunkering, eftersom feature_count till och med ökat något (303 till 305) och geometrin fortsatt är Polygon. Konsekvensen är att parserns uppslag mot lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit slutar matcha och ger tomma värden, så nedre höjdgränsen måste nu läsas från lower_limit_m_agl. Zonerna bör fortfarande ritas ut på kartan eftersom geometri och antal är intakta, men höjdinformationen riskerar att visas fel eller saknas tills parsern uppdateras."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "DE",
+      "label": "de-justizvollzugsanstalten",
+      "url": "https://pappilappi.com/airspace/de/justizvollzugsanstalten.geojson",
+      "changes": [
+        "fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit",
+        "nya fält: lower_limit_m_agl"
+      ],
+      "diagnosis": "De tre tidigare fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har tagits bort och ersatts av ett enda nytt fält lower_limit_m_agl, som i exemplet har värdet int:0 — alltså verkar höjdangivelsen ha slagits ihop till ett fält med fast enhet (meter) och referens (AGL) inbyggd i namnet. Den mest sannolika orsaken är en förändring i uppströmsformatet där höjdinformationen omstrukturerats, inte ett trunkerat dataset, eftersom antalet features är oförändrat (353) och geometrin fortfarande är Polygon. Konsekvensen är att parserns uppslag av lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit slutar fungera, så den nedre höjdgränsen kan bli oläsbar eller saknas tills parsern läser lower_limit_m_agl i stället; zonerna själva bör dock finnas kvar på kartan eftersom geometri och antal är intakta."
     }
   ]
 }
