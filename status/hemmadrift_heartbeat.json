@@ -1,16 +1,19 @@
 {
   "schema": 1,
   "runner": "hemmadrift (tools/ops_runner.py)",
-  "stamped_at": "2026-12-10T15:30:14.695391+00:00",
-  "started_at": "2026-12-10T15:30:05.679104+00:00",
-  "duration_s": 9,
+  "stamped_at": "2026-12-10T19:43:42.586409+00:00",
+  "started_at": "2026-12-10T19:42:29.975171+00:00",
+  "duration_s": 72,
   "slept_s": 0,
   "mode": "--due --publish --status --notify",
-  "pipelines_ok": [],
+  "pipelines_ok": [
+    "es-zones",
+    "notams-gist",
+    "sk-reservations"
+  ],
   "pipelines_failed": [],
   "pipelines_skipped_not_due": [
     "ro-zones",
-    "es-zones",
     "es-parques",
     "fr-parcs",
     "se-natur",
@@ -23,7 +26,6 @@
     "fi-airspace",
     "de-temporaere",
     "us-tfr",
-    "notams-gist",
     "aip-sup-gist",
     "nl-lvnl-snapshot",
     "nl-lvnl-zones",
@@ -37,7 +39,6 @@
     "si-aviation",
     "si-nature",
     "sk-zones",
-    "sk-reservations",
     "fr-drones",
     "fi-reservations",
     "fi-enr53",
@@ -64,7 +65,7 @@
     "de-full"
   ],
   "pipelines_skipped_wip": [],
-  "nothing_due": true,
+  "nothing_due": false,
   "forvaltning": {
     "source": "/Users/kristoffernordgren/.claude/scheduled-tasks/daglig-forvaltning/STATE.json",
     "last_run_at": "2026-12-10T06:32:32Z",
@@ -78,7 +79,7 @@
     "orsak": null,
     "main_sha": "ad40043a0ae0551e04d3d89cf7b06a69e4fa46fe",
     "forsokt_sha": null,
-    "kontrollerad": "2026-12-10T15:30:04+00:00",
+    "kontrollerad": "2026-12-10T19:42:28+00:00",
     "varningar": [],
     "sparrad": null,
     "start_blob": "5e991f2713f0be9dead62fb012c46c7b82ae05ee",
