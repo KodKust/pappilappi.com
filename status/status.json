@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-12T11:13:52.621199+00:00",
+  "generated": "2026-12-12T11:32:46.571241+00:00",
   "summary": {
     "fail": 0,
-    "warn": 9,
-    "ok": 257,
+    "warn": 8,
+    "ok": 258,
     "total_checks": 363,
     "countries_total": 55,
-    "countries_ok": 51
+    "countries_ok": 52
   },
   "countries": [
     {
@@ -623,7 +623,7 @@
         {
           "name": "Feed: lu-zones",
           "status": "ok",
-          "detail": "hämtad 15h sen, 88 kB",
+          "detail": "hämtad 16h sen, 88 kB",
           "last_modified": "2026-12-11T19:24:35+00:00",
           "url": "https://pappilappi.com/airspace/lu-zones.geojson?cb=20260611a",
           "kind": "feed",
@@ -773,7 +773,7 @@
         {
           "name": "Feed: si-nature",
           "status": "ok",
-          "detail": "data oförändrad sedan 46d sen, 2205 kB",
+          "detail": "data oförändrad sedan 47d sen, 2205 kB",
           "last_modified": "2026-10-26T11:16:13+00:00",
           "url": "https://pappilappi.com/airspace/si-nature.geojson?cb=20260805a",
           "kind": "feed",
@@ -1310,7 +1310,7 @@
         {
           "name": "Feed: nl-lvnl-zones",
           "status": "ok",
-          "detail": "hämtad 10h sen, 80 kB",
+          "detail": "hämtad 11h sen, 80 kB",
           "last_modified": "2026-12-12T00:25:00+00:00",
           "url": "https://pappilappi.com/airspace/nl-lvnl-zones.geojson?cb=20261202a",
           "kind": "feed",
@@ -1927,7 +1927,7 @@
         {
           "name": "Feed: ee-zones",
           "status": "ok",
-          "detail": "hämtad 11h sen, 254 kB",
+          "detail": "hämtad 12h sen, 254 kB",
           "last_modified": "2026-12-11T23:15:19+00:00",
           "url": "https://pappilappi.com/airspace/ee-zones.geojson?cb=20260611a",
           "kind": "feed",
@@ -2135,7 +2135,7 @@
         {
           "name": "Feed: dk-primary",
           "status": "ok",
-          "detail": "hämtad 13h sen, 2291 kB",
+          "detail": "hämtad 14h sen, 2291 kB",
           "last_modified": "2026-12-11T21:16:49+00:00",
           "url": "https://pappilappi.com/airspace/dk-primary.geojson?cb=20260604b",
           "kind": "feed",
@@ -2146,7 +2146,7 @@
         {
           "name": "Feed: dk-natur",
           "status": "ok",
-          "detail": "hämtad 13h sen, 728 kB",
+          "detail": "hämtad 14h sen, 728 kB",
           "last_modified": "2026-12-11T21:16:49+00:00",
           "url": "https://pappilappi.com/airspace/dk-natur.geojson?cb=20260904a",
           "kind": "feed",
@@ -2157,7 +2157,7 @@
         {
           "name": "Feed: dk-gul",
           "status": "ok",
-          "detail": "hämtad 13h sen, 59 kB",
+          "detail": "hämtad 14h sen, 59 kB",
           "last_modified": "2026-12-11T21:16:49+00:00",
           "url": "https://pappilappi.com/airspace/dk-gul.geojson?cb=20260815a",
           "kind": "feed",
@@ -2316,7 +2316,7 @@
       "iso": "RO",
       "name": "Romania",
       "flag": "🇷🇴",
-      "status": "warn",
+      "status": "ok",
       "group": "overlay",
       "has_notam": true,
       "firs": [
@@ -2393,8 +2393,8 @@
         },
         {
           "name": "Länk: ROMATSA — Harta spațiului aerian",
-          "status": "warn",
-          "detail": "URLError: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1000) — reservvägen utan certkontroll föll på TimeoutError: The read operation timed out (flaky — verifiera i browser)",
+          "status": "ok",
+          "detail": "200 OK",
           "last_modified": null,
           "url": "https://flightplan.romatsa.ro/init/drones",
           "kind": "link",
@@ -2634,7 +2634,7 @@
         {
           "name": "Feed: de-temporaere_betriebseinschraenkungen",
           "status": "ok",
-          "detail": "data oförändrad sedan 12h sen, 122 kB",
+          "detail": "data oförändrad sedan 13h sen, 122 kB",
           "last_modified": "2026-12-11T22:26:56+00:00",
           "url": "https://pappilappi.com/airspace/de/temporaere_betriebseinschraenkungen.geojson?cb=20260714a",
           "kind": "feed",
@@ -3337,7 +3337,7 @@
         {
           "name": "Feed: fi-primary",
           "status": "ok",
-          "detail": "hämtad 13h sen, 625 kB",
+          "detail": "hämtad 14h sen, 625 kB",
           "last_modified": "2026-12-11T21:32:17+00:00",
           "url": "https://pappilappi.com/airspace/fi-primary.geojson?cb=20260604a",
           "kind": "feed",
@@ -3348,7 +3348,7 @@
         {
           "name": "Feed: fi-natur",
           "status": "ok",
-          "detail": "hämtad 13h sen, 8989 kB",
+          "detail": "hämtad 14h sen, 8989 kB",
           "last_modified": "2026-12-11T21:32:17+00:00",
           "url": "https://pappilappi.com/airspace/fi-natur.geojson?cb=20260802b",
           "kind": "feed",
@@ -3359,7 +3359,7 @@
         {
           "name": "Feed: fi-permanent",
           "status": "ok",
-          "detail": "hämtad 13h sen, 181 kB",
+          "detail": "hämtad 14h sen, 181 kB",
           "last_modified": "2026-12-11T21:32:17+00:00",
           "url": "https://pappilappi.com/airspace/fi-permanent.geojson?cb=20260802a",
           "kind": "feed",
@@ -3370,7 +3370,7 @@
         {
           "name": "Feed: fi-temporary",
           "status": "ok",
-          "detail": "hämtad 13h sen, 281 kB",
+          "detail": "hämtad 14h sen, 281 kB",
           "last_modified": "2026-12-11T21:32:17+00:00",
           "url": "https://pappilappi.com/airspace/fi-temporary.geojson?cb=20260802a",
           "kind": "feed",
@@ -3381,7 +3381,7 @@
         {
           "name": "Feed: fi-advisory",
           "status": "ok",
-          "detail": "hämtad 13h sen, 170 kB",
+          "detail": "hämtad 14h sen, 170 kB",
           "last_modified": "2026-12-11T21:32:21+00:00",
           "url": "https://pappilappi.com/airspace/fi-advisory.geojson?cb=20260907a",
           "kind": "feed",
@@ -3392,7 +3392,7 @@
         {
           "name": "Aerodromes Gist (fi.json)",
           "status": "ok",
-          "detail": "14h sen, 115 fält",
+          "detail": "15h sen, 115 fält",
           "last_modified": "2026-12-11T20:17:03.959768+00:00",
           "url": null,
           "kind": "gist",
@@ -4621,8 +4621,8 @@
         {
           "name": "Hemmadriftens puls",
           "status": "ok",
-          "detail": "senaste körning 14h sen (2 pipelines körda)",
-          "last_modified": "2026-12-11T20:39:26.308929+00:00",
+          "detail": "senaste körning 5h sen (inget var due — allt färskt)",
+          "last_modified": "2026-12-12T06:15:31.606108+00:00",
           "url": "https://pappilappi.com/status/hemmadrift_heartbeat.json",
           "kind": "other",
           "titel": "Hemmadriftens puls",
@@ -4651,8 +4651,8 @@
         {
           "name": "Sajtens publicering",
           "status": "ok",
-          "detail": "allt i repot är publicerat — senaste publiceringen blev klar för 5 h 16 min sedan · 60 senaste publiceringarna (2,7 d): ingen föll · självläkningen påslagen",
-          "last_modified": "2026-12-12T05:54:43+00:00",
+          "detail": "allt i repot är publicerat — senaste publiceringen blev klar för 15 min sedan · 60 senaste publiceringarna (2,7 d): ingen föll · självläkningen påslagen",
+          "last_modified": "2026-12-12T11:15:13+00:00",
           "url": "https://github.com/KodKust/pappilappi.com/actions",
           "kind": "other",
           "titel": "Sajtens publicering",

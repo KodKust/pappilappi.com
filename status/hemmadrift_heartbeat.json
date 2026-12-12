@@ -1,13 +1,17 @@
 {
   "schema": 1,
   "runner": "hemmadrift (tools/ops_runner.py)",
-  "stamped_at": "2026-12-12T06:15:31.606108+00:00",
-  "started_at": "2026-12-12T05:59:12.564579+00:00",
-  "duration_s": 979,
-  "slept_s": 969,
+  "stamped_at": "2026-12-12T11:30:23.097262+00:00",
+  "started_at": "2026-12-12T11:30:07.158243+00:00",
+  "duration_s": 15,
+  "slept_s": 0,
   "mode": "--due --publish --status --notify",
-  "pipelines_ok": [],
-  "pipelines_failed": [],
+  "pipelines_ok": [
+    "si-aviation"
+  ],
+  "pipelines_failed": [
+    "si-nature"
+  ],
   "pipelines_skipped_not_due": [
     "ro-zones",
     "es-zones",
@@ -34,8 +38,6 @@
     "is-zones",
     "lu-zones",
     "pt-zones",
-    "si-aviation",
-    "si-nature",
     "sk-zones",
     "sk-reservations",
     "fr-drones",
@@ -64,7 +66,7 @@
     "de-full"
   ],
   "pipelines_skipped_wip": [],
-  "nothing_due": true,
+  "nothing_due": false,
   "forvaltning": {
     "source": "/Users/kristoffernordgren/.claude/scheduled-tasks/daglig-forvaltning/STATE.json",
     "last_run_at": "2026-12-10T06:32:32Z",
@@ -78,7 +80,7 @@
     "orsak": null,
     "main_sha": "5797e607b977e9f9b3724df4aa0802c4ece636b7",
     "forsokt_sha": null,
-    "kontrollerad": "2026-12-12T05:59:11+00:00",
+    "kontrollerad": "2026-12-12T11:30:05+00:00",
     "varningar": [],
     "sparrad": null,
     "start_blob": "5e991f2713f0be9dead62fb012c46c7b82ae05ee",
