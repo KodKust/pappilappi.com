@@ -1,21 +1,17 @@
 {
-  "generated": "2026-12-12T22:39:49+00:00",
+  "generated": "2026-12-13T22:09:00+00:00",
   "site": "dronekoll",
   "windows": {
     "7d": {
-      "start": "2026-12-05",
-      "end": "2026-12-12",
-      "visitors": 132,
+      "start": "2026-12-06",
+      "end": "2026-12-13",
+      "visitors": 128,
       "events_total": 8,
       "clicks": {
         "ios": 0,
-        "android": 5
+        "android": 4
       },
       "placements": {
-        "hero": {
-          "ios": 0,
-          "android": 2
-        },
         "map": {
           "ios": 0,
           "android": 2
@@ -23,12 +19,16 @@
         "appblock": {
           "ios": 0,
           "android": 1
+        },
+        "hero": {
+          "ios": 0,
+          "android": 1
         }
       },
       "languages": {
         "en": {
           "ios": 0,
-          "android": 2
+          "android": 1
         },
         "fi": {
           "ios": 0,
@@ -48,134 +48,94 @@
         {
           "code": "US",
           "name": "United States",
-          "count": 28,
+          "count": 20,
           "ios": 0,
           "android": 0
+        },
+        {
+          "code": "FR",
+          "name": "France",
+          "count": 13,
+          "ios": 0,
+          "android": 1
         },
         {
           "code": "NL",
           "name": "Netherlands",
-          "count": 14,
+          "count": 13,
           "ios": 0,
-          "android": 0
+          "android": 1
         },
         {
           "code": "NO",
           "name": "Norway",
-          "count": 14,
+          "count": 12,
           "ios": 0,
           "android": 0
         },
         {
           "code": "DE",
           "name": "Germany",
-          "count": 13,
-          "ios": 0,
-          "android": 0
-        },
-        {
-          "code": "GR",
-          "name": "Greece",
-          "count": 10,
+          "count": 11,
           "ios": 0,
           "android": 0
         }
       ],
       "sources": [
         {
+          "name": "(direkt)",
+          "count": 28,
+          "kind": "other"
+        },
+        {
           "name": "www.bing.com",
           "count": 28,
           "kind": "link"
         },
         {
-          "name": "(direkt)",
-          "count": 26,
-          "kind": "other"
-        },
-        {
           "name": "Google",
-          "count": 24,
+          "count": 18,
           "kind": "search"
         },
         {
           "name": "duckduckgo.com",
-          "count": 14,
+          "count": 16,
           "kind": "link"
         },
         {
           "name": "chatgpt.com",
-          "count": 6,
+          "count": 7,
           "kind": "campaign"
         }
       ],
       "systems": [
         {
           "name": "Windows",
-          "count": 59
+          "count": 67
         },
         {
           "name": "iOS",
-          "count": 43
+          "count": 40
         },
         {
           "name": "Android",
-          "count": 18
+          "count": 17
         },
         {
           "name": "macOS",
-          "count": 16
+          "count": 13
         },
         {
           "name": "Linux",
-          "count": 12
+          "count": 8
         }
       ],
       "daily": [
         {
-          "day": "2026-12-05",
-          "visitors": 17,
+          "day": "2026-12-06",
+          "visitors": 12,
           "ios": 0,
           "android": 0,
-          "countries": [
-            {
-              "code": "US",
-              "name": "United States",
-              "count": 8
-            },
-            {
-              "code": "NL",
-              "name": "Netherlands",
-              "count": 3
-            },
-            {
-              "code": "DE",
-              "name": "Germany",
-              "count": 2
-            }
-          ],
-          "sources": [
-            {
-              "name": "Google",
-              "count": 6,
-              "kind": "search"
-            },
-            {
-              "name": "(direkt)",
-              "count": 3,
-              "kind": "other"
-            },
-            {
-              "name": "www.ecosia.org",
-              "count": 3,
-              "kind": "link"
-            }
-          ]
-        },
-        {
-          "day": "2026-12-06",
-          "visitors": 15,
-          "ios": 0,
-          "android": 1,
           "countries": [
             {
               "code": "NO",
@@ -413,6 +373,46 @@
         },
         {
           "day": "2026-12-12",
+          "visitors": 16,
+          "ios": 0,
+          "android": 0,
+          "countries": [
+            {
+              "code": "CA",
+              "name": "Canada",
+              "count": 3
+            },
+            {
+              "code": "IL",
+              "name": "Israel",
+              "count": 3
+            },
+            {
+              "code": "NL",
+              "name": "Netherlands",
+              "count": 3
+            }
+          ],
+          "sources": [
+            {
+              "name": "(direkt)",
+              "count": 5,
+              "kind": "other"
+            },
+            {
+              "name": "duckduckgo.com",
+              "count": 4,
+              "kind": "link"
+            },
+            {
+              "name": "chatgpt.com",
+              "count": 3,
+              "kind": "campaign"
+            }
+          ]
+        },
+        {
+          "day": "2026-12-13",
           "visitors": 0,
           "ios": 0,
           "android": 0,
@@ -422,10 +422,10 @@
       ]
     },
     "30d": {
-      "start": "2026-11-12",
-      "end": "2026-12-12",
-      "visitors": 545,
-      "events_total": 26,
+      "start": "2026-11-13",
+      "end": "2026-12-13",
+      "visitors": 543,
+      "events_total": 27,
       "clicks": {
         "ios": 0,
         "android": 17
@@ -487,35 +487,35 @@
         {
           "code": "US",
           "name": "United States",
-          "count": 87,
+          "count": 85,
           "ios": 0,
           "android": 0
         },
         {
           "code": "DE",
           "name": "Germany",
-          "count": 70,
+          "count": 63,
           "ios": 0,
           "android": 5
         },
         {
           "code": "FR",
           "name": "France",
-          "count": 47,
+          "count": 54,
           "ios": 0,
           "android": 2
         },
         {
           "code": "NL",
           "name": "Netherlands",
-          "count": 36,
+          "count": 37,
           "ios": 0,
-          "android": 0
+          "android": 1
         },
         {
           "code": "FI",
           "name": "Finland",
-          "count": 30,
+          "count": 31,
           "ios": 0,
           "android": 2
         }
@@ -523,50 +523,50 @@
       "sources": [
         {
           "name": "www.bing.com",
-          "count": 153,
+          "count": 151,
           "kind": "link"
         },
         {
           "name": "(direkt)",
-          "count": 101,
+          "count": 102,
           "kind": "other"
         },
         {
           "name": "duckduckgo.com",
-          "count": 67,
+          "count": 65,
           "kind": "link"
         },
         {
           "name": "Google",
-          "count": 51,
+          "count": 49,
           "kind": "search"
         },
         {
-          "name": "Yahoo",
-          "count": 25,
-          "kind": "search"
+          "name": "chatgpt.com",
+          "count": 27,
+          "kind": "campaign"
         }
       ],
       "systems": [
         {
           "name": "Windows",
-          "count": 312
+          "count": 315
         },
         {
           "name": "iOS",
-          "count": 96
+          "count": 93
         },
         {
           "name": "Android",
-          "count": 77
+          "count": 78
         },
         {
           "name": "Linux",
-          "count": 39
+          "count": 38
         },
         {
           "name": "macOS",
-          "count": 35
+          "count": 34
         },
         {
           "name": "?",
@@ -578,46 +578,6 @@
         }
       ],
       "daily": [
-        {
-          "day": "2026-11-12",
-          "visitors": 18,
-          "ios": 0,
-          "android": 0,
-          "countries": [
-            {
-              "code": "DE",
-              "name": "Germany",
-              "count": 7
-            },
-            {
-              "code": "ES",
-              "name": "Spain",
-              "count": 3
-            },
-            {
-              "code": "FR",
-              "name": "France",
-              "count": 2
-            }
-          ],
-          "sources": [
-            {
-              "name": "duckduckgo.com",
-              "count": 6,
-              "kind": "link"
-            },
-            {
-              "name": "(direkt)",
-              "count": 4,
-              "kind": "other"
-            },
-            {
-              "name": "www.bing.com",
-              "count": 3,
-              "kind": "link"
-            }
-          ]
-        },
         {
           "day": "2026-11-13",
           "visitors": 6,
@@ -1780,6 +1740,46 @@
         },
         {
           "day": "2026-12-12",
+          "visitors": 16,
+          "ios": 0,
+          "android": 0,
+          "countries": [
+            {
+              "code": "CA",
+              "name": "Canada",
+              "count": 3
+            },
+            {
+              "code": "IL",
+              "name": "Israel",
+              "count": 3
+            },
+            {
+              "code": "NL",
+              "name": "Netherlands",
+              "count": 3
+            }
+          ],
+          "sources": [
+            {
+              "name": "(direkt)",
+              "count": 5,
+              "kind": "other"
+            },
+            {
+              "name": "duckduckgo.com",
+              "count": 4,
+              "kind": "link"
+            },
+            {
+              "name": "chatgpt.com",
+              "count": 3,
+              "kind": "campaign"
+            }
+          ]
+        },
+        {
+          "day": "2026-12-13",
           "visitors": 0,
           "ios": 0,
           "android": 0,
