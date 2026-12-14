@@ -1,14 +1,16 @@
 {
   "schema": 1,
   "runner": "hemmadrift (tools/ops_runner.py)",
-  "stamped_at": "2026-12-14T13:35:27.719804+00:00",
-  "started_at": "2026-12-14T11:44:50.844904+00:00",
-  "duration_s": 6636,
-  "slept_s": 6449,
+  "stamped_at": "2026-12-14T15:44:57.543145+00:00",
+  "started_at": "2026-12-14T15:30:02.905377+00:00",
+  "duration_s": 894,
+  "slept_s": 851,
   "mode": "--due --publish --status --notify",
-  "pipelines_ok": [],
+  "pipelines_ok": [
+    "si-aviation"
+  ],
   "pipelines_failed": [
-    "notams-gist"
+    "si-nature"
   ],
   "pipelines_skipped_not_due": [
     "ro-zones",
@@ -25,6 +27,7 @@
     "fi-airspace",
     "de-temporaere",
     "us-tfr",
+    "notams-gist",
     "aip-sup-gist",
     "nl-lvnl-snapshot",
     "nl-lvnl-zones",
@@ -35,8 +38,6 @@
     "is-zones",
     "lu-zones",
     "pt-zones",
-    "si-aviation",
-    "si-nature",
     "sk-zones",
     "sk-reservations",
     "fr-drones",
@@ -79,7 +80,7 @@
     "orsak": null,
     "main_sha": "d276c5f7042464df7d217e476f9151b5fc6d40de",
     "forsokt_sha": null,
-    "kontrollerad": "2026-12-14T11:44:49+00:00",
+    "kontrollerad": "2026-12-14T15:30:01+00:00",
     "varningar": [],
     "sparrad": null,
     "start_blob": "5e991f2713f0be9dead62fb012c46c7b82ae05ee",
