@@ -137,10 +137,10 @@
     "id": "shgm_pilot",
     "title": "İHA Pilot Kayıt Başvurusu (e-Devlet)",
     "url": "https://www.turkiye.gov.tr/shgm-iha-pilot-kayit-basvurusu",
-    "status": "error",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "final_url": "https://www.turkiye.gov.tr/shgm-iha-pilot-kayit-basvurusu",
-    "message": "Remote end closed connection without response"
+    "message": "OK"
   },
   {
     "country": "TR (Turkiet)",
@@ -579,8 +579,8 @@
     "url": "https://www.argentina.gob.ar/anac/requisitos-para-la-emision-o-modificacion-de-ceta-rparpas",
     "status": "redirect",
     "code": 200,
-    "final_url": "https://www.argentina.gob.ar/anac/requisitos-para-la-emision-o-modificacion-de-cerpa",
-    "message": "→ https://www.argentina.gob.ar/anac/requisitos-para-la-emision-o-modificacion-de-cerpa"
+    "final_url": "https://www.argentina.gob.ar/anac/requisitos-para-la-emision-o-modificacion-de-certificado-de-explotador-de-rparpas-ce-rpa",
+    "message": "→ https://www.argentina.gob.ar/anac/requisitos-para-la-emision-o-modificacion-de-certificado-de-explotador-de-rparpas-ce-rpa"
   },
   {
     "country": "AR (Argentina)",
@@ -1028,10 +1028,10 @@
     "id": "aud_uruguay",
     "title": "AUD — Asociación Uruguaya de Drones",
     "url": "https://www.aud.org.uy/",
-    "status": "redirect",
-    "code": 200,
-    "final_url": "https://aud.org.uy/",
-    "message": "→ https://aud.org.uy/"
+    "status": "error",
+    "code": 500,
+    "final_url": "https://www.aud.org.uy/",
+    "message": "Internal Server Error"
   },
   {
     "country": "UY (Uruguay)",
@@ -2920,10 +2920,10 @@
     "id": "iaa_faq",
     "title": "IAA — Safety & regulations FAQ",
     "url": "https://www.iaa.ie/general-aviation/drones/faqs/safety-regulations",
-    "status": "error",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "final_url": "https://www.iaa.ie/general-aviation/drones/faqs/safety-regulations",
-    "message": "The read operation timed out"
+    "message": "OK"
   },
   {
     "country": "IE (Irland)",
@@ -2986,10 +2986,10 @@
     "id": "anac_drones",
     "title": "ANAC — Regulamentação de drones",
     "url": "https://www.anac.pt/vPT/Generico/drones/legislacao_regulamentacao_uas/Paginas/LegislacaoeRegulamentacaoEspecifica.aspx",
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": 403,
     "final_url": "https://www.anac.pt/vPT/Generico/drones/legislacao_regulamentacao_uas/Paginas/LegislacaoeRegulamentacaoEspecifica.aspx",
-    "message": "OK"
+    "message": "Forbidden"
   },
   {
     "country": "PT (Portugal)",
@@ -3008,10 +3008,10 @@
     "id": "anac_register",
     "title": "ANAC — Registar como operador",
     "url": "https://www.anac.pt/vPT/Generico/drones/registo_uas/Paginas/OperadoresdeUAS.aspx",
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": 403,
     "final_url": "https://www.anac.pt/vPT/Generico/drones/registo_uas/Paginas/OperadoresdeUAS.aspx",
-    "message": "OK"
+    "message": "Forbidden"
   },
   {
     "country": "PT (Portugal)",
@@ -3030,10 +3030,10 @@
     "id": "anac_rules",
     "title": "ANAC — Resumo das regras para drones",
     "url": "https://www.anac.pt/vPT/Generico/drones/categoria_aberta/Paginas/CategoriaAberta.aspx",
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": 403,
     "final_url": "https://www.anac.pt/vPT/Generico/drones/categoria_aberta/Paginas/CategoriaAberta.aspx",
-    "message": "OK"
+    "message": "Forbidden"
   },
   {
     "country": "PT (Portugal)",
@@ -3052,10 +3052,10 @@
     "id": "anac_faq",
     "title": "ANAC — Perguntas frequentes sobre drones",
     "url": "https://www.anac.pt/vPT/Generico/drones/FAQ/Paginas/FAQ.aspx",
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": 403,
     "final_url": "https://www.anac.pt/vPT/Generico/drones/FAQ/Paginas/FAQ.aspx",
-    "message": "OK"
+    "message": "Forbidden"
   },
   {
     "country": "PT (Portugal)",
@@ -3085,10 +3085,10 @@
     "id": "dataSourceUrl",
     "title": "dataSourceUrl",
     "url": "https://www.anac.pt/vPT/Generico/drones/legislacao_regulamentacao_uas/Paginas/LegislacaoeRegulamentacaoEspecifica.aspx",
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": 403,
     "final_url": "https://www.anac.pt/vPT/Generico/drones/legislacao_regulamentacao_uas/Paginas/LegislacaoeRegulamentacaoEspecifica.aspx",
-    "message": "OK"
+    "message": "Forbidden"
   },
   {
     "country": "PT (Portugal)",
@@ -3547,10 +3547,10 @@
     "id": "naviair",
     "title": "Naviair — Luftrumsinformation",
     "url": "https://www.naviair.dk",
-    "status": "ok",
-    "code": 200,
+    "status": "timeout",
+    "code": null,
     "final_url": "https://www.naviair.dk",
-    "message": "OK"
+    "message": "Timeout"
   },
   {
     "country": "DK (Danmark)",
@@ -3976,10 +3976,10 @@
     "id": "luftrecht_paragraphen",
     "title": "BMV – Drohnen-Informationen",
     "url": "https://www.bmv.de/SharedDocs/DE/Artikel/LF/drohnen.html",
-    "status": "timeout",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "final_url": "https://www.bmv.de/SharedDocs/DE/Artikel/LF/drohnen.html",
-    "message": "Timeout"
+    "message": "OK"
   },
   {
     "country": "DE (Tyskland)",
@@ -5384,10 +5384,10 @@
     "id": "tc_drones",
     "title": "Transport Canada — Drone safety",
     "url": "https://tc.canada.ca/en/aviation/drone-safety",
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": 403,
     "final_url": "https://tc.canada.ca/en/aviation/drone-safety",
-    "message": "OK"
+    "message": "Forbidden"
   },
   {
     "country": "CA (Kanada)",
@@ -5395,10 +5395,10 @@
     "id": "tc_register",
     "title": "Transport Canada — Register your drone",
     "url": "https://tc.canada.ca/en/aviation/drone-safety/drone-management-portal",
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": 403,
     "final_url": "https://tc.canada.ca/en/aviation/drone-safety/drone-management-portal",
-    "message": "OK"
+    "message": "Forbidden"
   },
   {
     "country": "CA (Kanada)",
@@ -5417,10 +5417,10 @@
     "id": "tc_licensing",
     "title": "Transport Canada — Pilot certificate",
     "url": "https://tc.canada.ca/en/aviation/drone-safety/drone-pilot-licensing",
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": 403,
     "final_url": "https://tc.canada.ca/en/aviation/drone-safety/drone-pilot-licensing",
-    "message": "OK"
+    "message": "Forbidden"
   },
   {
     "country": "CA (Kanada)",
@@ -5428,10 +5428,10 @@
     "id": "tc_where_fly",
     "title": "Transport Canada — Where to fly",
     "url": "https://tc.canada.ca/en/aviation/drone-safety/learn-rules-you-fly-your-drone/where-fly-your-drone",
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": 403,
     "final_url": "https://tc.canada.ca/en/aviation/drone-safety/learn-rules-you-fly-your-drone/where-fly-your-drone",
-    "message": "OK"
+    "message": "Forbidden"
   },
   {
     "country": "CA (Kanada)",
@@ -5439,10 +5439,10 @@
     "id": "tc_safe_legal",
     "title": "Transport Canada — Fly safely and legally",
     "url": "https://tc.canada.ca/en/aviation/drone-safety/learn-rules-you-fly-your-drone/flying-your-drone-safely-legally",
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": 403,
     "final_url": "https://tc.canada.ca/en/aviation/drone-safety/learn-rules-you-fly-your-drone/flying-your-drone-safely-legally",
-    "message": "OK"
+    "message": "Forbidden"
   },
   {
     "country": "CA (Kanada)",
@@ -5450,10 +5450,10 @@
     "id": "tc_changes_2025",
     "title": "Transport Canada — 2025 regulatory changes",
     "url": "https://tc.canada.ca/en/aviation/drone-safety/2025-summary-changes-canada-drone-regulations",
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": 403,
     "final_url": "https://tc.canada.ca/en/aviation/drone-safety/2025-summary-changes-canada-drone-regulations",
-    "message": "OK"
+    "message": "Forbidden"
   },
   {
     "country": "CA (Kanada)",
@@ -5472,10 +5472,10 @@
     "id": "dataSourceUrl",
     "title": "dataSourceUrl",
     "url": "https://tc.canada.ca/en/aviation/drone-safety",
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": 403,
     "final_url": "https://tc.canada.ca/en/aviation/drone-safety",
-    "message": "OK"
+    "message": "Forbidden"
   },
   {
     "country": "CA (Kanada)",
