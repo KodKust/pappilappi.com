@@ -269,10 +269,10 @@
     "id": "llv",
     "title": "Landespolizei Liechtenstein — Drohnen",
     "url": "https://www.landespolizei.li/informationen/drohnen",
-    "status": "ok",
+    "status": "redirect",
     "code": 200,
-    "final_url": "https://www.landespolizei.li/informationen/drohnen",
-    "message": "OK"
+    "final_url": "https://www.landespolizei.li/praevention/drohnen",
+    "message": "→ https://www.landespolizei.li/praevention/drohnen"
   },
   {
     "country": "LI (Liechtenstein)",
@@ -544,10 +544,10 @@
     "id": "anac_registro",
     "title": "Registro de drone (CAD)",
     "url": "https://www.argentina.gob.ar/anac/vant-svant/registro-de-vant-svant",
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": null,
     "final_url": "https://www.argentina.gob.ar/anac/vant-svant/registro-de-vant-svant",
-    "message": "OK"
+    "message": "The read operation timed out"
   },
   {
     "country": "AR (Argentina)",
@@ -808,10 +808,10 @@
     "id": "aerocivil_normativa",
     "title": "Normativa aeronáutica colombiana (RAC)",
     "url": "https://www.aerocivil.gov.co/autoridad_aeronautica/normatividad/13-reglamentos-aeronauticos-de-colombia-rac",
-    "status": "ok",
+    "status": "redirect",
     "code": 200,
-    "final_url": "https://www.aerocivil.gov.co/autoridad_aeronautica/normatividad/13-reglamentos-aeronauticos-de-colombia-rac",
-    "message": "OK"
+    "final_url": "https://www.aerocivil.gov.co/autoridad_aeronautica/normatividad/13-reglamentos-aeronauticos-de-colombia-rac/",
+    "message": "→ https://www.aerocivil.gov.co/autoridad_aeronautica/normatividad/13-reglamentos-aeronauticos-de-colombia-rac/"
   },
   {
     "country": "CO (Colombia)",
@@ -1028,10 +1028,10 @@
     "id": "aud_uruguay",
     "title": "AUD — Asociación Uruguaya de Drones",
     "url": "https://www.aud.org.uy/",
-    "status": "error",
-    "code": 500,
-    "final_url": "https://www.aud.org.uy/",
-    "message": "Internal Server Error"
+    "status": "redirect",
+    "code": 200,
+    "final_url": "https://aud.org.uy/",
+    "message": "→ https://aud.org.uy/"
   },
   {
     "country": "UY (Uruguay)",
@@ -1314,10 +1314,10 @@
     "id": "aac_albrook_office",
     "title": "Oficina AAC Albrook (registro presencial obligatorio)",
     "url": "https://www.aeronautica.gob.pa/",
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": null,
     "final_url": "https://www.aeronautica.gob.pa/",
-    "message": "OK"
+    "message": "The read operation timed out"
   },
   {
     "country": "PA (Panama)",
@@ -1721,10 +1721,10 @@
     "id": "geoportail_lu",
     "title": "Geoportail.lu — Carte des drones",
     "url": "https://g-o.lu/uas",
-    "status": "redirect",
-    "code": 200,
-    "final_url": "https://map.geoportail.lu/theme/main?lang=fr&version=3&zoom=9&X=699003&Y=6414253&rotation=0&layers=1928-1927&opacities=0.5-0.5&bgLayer=basemap_2015_global",
-    "message": "→ https://map.geoportail.lu/theme/main?lang=fr&version=3&zoom=9&X=699003&Y=6414253&rotation=0&layers=1928-1927&opacities=0.5-0.5&bgLayer=basemap_2015_global"
+    "status": "timeout",
+    "code": null,
+    "final_url": "https://g-o.lu/uas",
+    "message": "Timeout"
   },
   {
     "country": "LU (Luxemburg)",
@@ -1765,10 +1765,10 @@
     "id": "airspaceMapUrl",
     "title": "airspaceMapUrl",
     "url": "https://g-o.lu/uas",
-    "status": "redirect",
-    "code": 200,
-    "final_url": "https://map.geoportail.lu/theme/main?lang=fr&version=3&zoom=9&X=699003&Y=6414253&rotation=0&layers=1928-1927&opacities=0.5-0.5&bgLayer=basemap_2015_global",
-    "message": "→ https://map.geoportail.lu/theme/main?lang=fr&version=3&zoom=9&X=699003&Y=6414253&rotation=0&layers=1928-1927&opacities=0.5-0.5&bgLayer=basemap_2015_global"
+    "status": "timeout",
+    "code": null,
+    "final_url": "https://g-o.lu/uas",
+    "message": "Timeout"
   },
   {
     "country": "LU (Luxemburg)",
@@ -1776,10 +1776,10 @@
     "id": "dataSourceUrl",
     "title": "dataSourceUrl",
     "url": "https://dac.gouvernement.lu/en/drones.html",
-    "status": "ok",
-    "code": 200,
+    "status": "timeout",
+    "code": null,
     "final_url": "https://dac.gouvernement.lu/en/drones.html",
-    "message": "OK"
+    "message": "Timeout"
   },
   {
     "country": "LU (Luxemburg)",
@@ -2997,10 +2997,10 @@
     "id": "",
     "title": "ANAC — Mapa de geozonas UAS",
     "url": "https://dnt.anac.pt/",
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": 403,
     "final_url": "https://dnt.anac.pt/",
-    "message": "OK"
+    "message": "Forbidden"
   },
   {
     "country": "PT (Portugal)",
@@ -3074,10 +3074,10 @@
     "id": "airspaceMapUrl",
     "title": "airspaceMapUrl",
     "url": "https://dnt.anac.pt/",
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": 403,
     "final_url": "https://dnt.anac.pt/",
-    "message": "OK"
+    "message": "Forbidden"
   },
   {
     "country": "PT (Portugal)",
@@ -3547,10 +3547,10 @@
     "id": "naviair",
     "title": "Naviair — Luftrumsinformation",
     "url": "https://www.naviair.dk",
-    "status": "timeout",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "final_url": "https://www.naviair.dk",
-    "message": "Timeout"
+    "message": "OK"
   },
   {
     "country": "DK (Danmark)",
@@ -3833,10 +3833,10 @@
     "id": "pansa_map",
     "title": "PANSA — DroneMap",
     "url": "https://dronemap.pansa.pl",
-    "status": "error",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "final_url": "https://dronemap.pansa.pl",
-    "message": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)"
+    "message": "OK"
   },
   {
     "country": "PL (Polen)",
@@ -3877,10 +3877,10 @@
     "id": "airspaceMapUrl",
     "title": "airspaceMapUrl",
     "url": "https://dronemap.pansa.pl",
-    "status": "error",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "final_url": "https://dronemap.pansa.pl",
-    "message": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)"
+    "message": "OK"
   },
   {
     "country": "PL (Polen)",
@@ -4240,10 +4240,10 @@
     "id": "alphatango",
     "title": "AlphaTango — S'enregistrer comme exploitant",
     "url": "https://alphatango.aviation-civile.gouv.fr",
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": 503,
     "final_url": "https://alphatango.aviation-civile.gouv.fr",
-    "message": "OK"
+    "message": "Service Temporarily Unavailable"
   },
   {
     "country": "FR (Frankrike)",
