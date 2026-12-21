@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T13:34:10.854295+00:00",
+  "generated": "2026-12-21T19:48:31.257846+00:00",
   "countries_total": 55,
   "queue": [
     {
@@ -119,7 +119,7 @@
     {
       "name": "Regelhash-bevakning",
       "status": "ok",
-      "detail": "55 av 55 länder, 187 URL:er bevakade — 19 källor utanför",
+      "detail": "55 av 55 länder, 188 URL:er bevakade — 18 källor utanför",
       "last_modified": null,
       "url": null,
       "kind": "other"
@@ -135,7 +135,7 @@
     {
       "name": "Källänkarnas hälsa",
       "status": "warn",
-      "detail": "69 av 505 länkar trasiga i 23 länder",
+      "detail": "73 av 505 länkar trasiga i 22 länder",
       "last_modified": null,
       "url": null,
       "kind": "other"
@@ -167,6 +167,14 @@
       "kind": "other"
     },
     {
+      "name": "🇵🇹 PT — Portugal",
+      "status": "warn",
+      "detail": "7 av 11 länkar trasiga (403)",
+      "last_modified": null,
+      "url": "https://www.anac.pt/vPT/Generico/drones/legislacao_regulamentacao_uas/Paginas/LegislacaoeRegulamentacaoEspecifica.aspx",
+      "kind": "other"
+    },
+    {
       "name": "🇱🇹 LT — Litauen",
       "status": "warn",
       "detail": "5 av 9 länkar trasiga (403)",
@@ -180,14 +188,6 @@
       "detail": "5 av 9 länkar trasiga (403)",
       "last_modified": null,
       "url": "https://www.transport.gov.mt/aviation/drones-4444",
-      "kind": "other"
-    },
-    {
-      "name": "🇵🇹 PT — Portugal",
-      "status": "warn",
-      "detail": "5 av 11 länkar trasiga (403)",
-      "last_modified": null,
-      "url": "https://www.anac.pt/vPT/Generico/drones/legislacao_regulamentacao_uas/Paginas/LegislacaoeRegulamentacaoEspecifica.aspx",
       "kind": "other"
     },
     {
@@ -223,6 +223,14 @@
       "kind": "other"
     },
     {
+      "name": "🇱🇺 LU — Luxemburg",
+      "status": "warn",
+      "detail": "3 av 9 länkar trasiga (timeout)",
+      "last_modified": null,
+      "url": "https://g-o.lu/uas",
+      "kind": "other"
+    },
+    {
       "name": "🇨🇷 CR — Costa Rica",
       "status": "warn",
       "detail": "2 av 10 länkar trasiga (403, error)",
@@ -239,33 +247,25 @@
       "kind": "other"
     },
     {
-      "name": "🇵🇱 PL — Polen",
+      "name": "🇫🇷 FR — Frankrike",
       "status": "warn",
-      "detail": "2 av 9 länkar trasiga (error)",
+      "detail": "2 av 9 länkar trasiga (403, 503)",
       "last_modified": null,
-      "url": "https://dronemap.pansa.pl",
+      "url": "https://www.ecologie.gouv.fr/politiques-publiques/exploitation-drones-categorie-ouverte",
       "kind": "other"
     },
     {
-      "name": "🇹🇷 TR — Turkiet",
+      "name": "🇵🇦 PA — Panama",
       "status": "warn",
-      "detail": "2 av 11 länkar trasiga (error)",
+      "detail": "2 av 10 länkar trasiga (403, error)",
       "last_modified": null,
-      "url": "https://iha.shgm.gov.tr/",
+      "url": "https://www.aeronautica.gob.pa/",
       "kind": "other"
     },
     {
-      "name": "🇺🇦 UA — Ukraina",
-      "status": "warn",
-      "detail": "2 av 6 länkar trasiga (403)",
-      "last_modified": null,
-      "url": "https://avia.gov.ua",
-      "kind": "other"
-    },
-    {
-      "name": "+ 8 länder till med trasiga länkar",
+      "name": "+ 7 länder till med trasiga länkar",
       "status": "info",
-      "detail": "8 länkar: CO, DK, DO, FR, MX, PA, PE, UY",
+      "detail": "9 länkar: TR, UA, AR, CO, DO, MX, PE",
       "last_modified": null,
       "url": null,
       "kind": "other"
