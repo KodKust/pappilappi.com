@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "runner": "hemmadrift (tools/ops_runner.py)",
-  "stamped_at": "2026-12-23T16:09:31.797805+00:00",
-  "started_at": "2026-12-23T15:41:24.201969+00:00",
-  "duration_s": 1687,
-  "slept_s": 1653,
+  "stamped_at": "2026-12-23T19:59:52.271051+00:00",
+  "started_at": "2026-12-23T19:45:42.121674+00:00",
+  "duration_s": 850,
+  "slept_s": 840,
   "mode": "--due --publish --status --notify",
   "pipelines_ok": [
-    "si-aviation"
+    "aip-sup-gist"
   ],
   "pipelines_failed": [],
   "pipelines_skipped_not_due": [
@@ -26,7 +26,6 @@
     "de-temporaere",
     "us-tfr",
     "notams-gist",
-    "aip-sup-gist",
     "nl-lvnl-snapshot",
     "nl-lvnl-zones",
     "us-noaa-sanctuaries",
@@ -36,6 +35,7 @@
     "is-zones",
     "lu-zones",
     "pt-zones",
+    "si-aviation",
     "si-nature",
     "sk-zones",
     "sk-reservations",
@@ -79,7 +79,7 @@
     "orsak": null,
     "main_sha": "7e3ef36f27ae5b86f33caa120c59297f5ba21ba9",
     "forsokt_sha": null,
-    "kontrollerad": "2026-12-23T15:41:22+00:00",
+    "kontrollerad": "2026-12-23T19:45:40+00:00",
     "varningar": [],
     "sparrad": null,
     "start_blob": "5e991f2713f0be9dead62fb012c46c7b82ae05ee",
