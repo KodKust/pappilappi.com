@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-24T07:13:01.653726+00:00",
+  "generated": "2026-12-24T11:42:18.162259+00:00",
   "summary": {
     "fail": 0,
-    "warn": 15,
-    "ok": 252,
+    "warn": 16,
+    "ok": 251,
     "total_checks": 364,
     "countries_total": 55,
     "countries_ok": 48
@@ -1058,13 +1058,13 @@
         {
           "name": "Feed: ch-schiessanzeigen",
           "status": "ok",
-          "detail": "hämtad 19h sen, 489 kB",
-          "last_modified": "2026-12-23T12:01:39+00:00",
+          "detail": "hämtad 3 min sen, 489 kB",
+          "last_modified": "2026-12-24T11:37:01+00:00",
           "url": "https://pappilappi.com/airspace/ch-schiessanzeigen.geojson",
           "kind": "feed",
           "titel": "Skjuttider (dagsfärska)",
           "explain": "Platser och tider där militär och skytteföreningar skjuter — från försvarsdepartementet VBS. Ändras varje dag, därför hämtas den varje dag. Hämtas varje dag (skjuttider ändras dagligen). Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-25"
+          "next_due": "2026-12-26"
         },
         {
           "name": "EU-Aerodromes Gist (ch.json)",
@@ -1162,13 +1162,13 @@
         {
           "name": "Feed: sk-reservations",
           "status": "ok",
-          "detail": "hämtad 17h sen, 77 kB",
-          "last_modified": "2026-12-23T13:49:09+00:00",
+          "detail": "hämtad 2 min sen, 76 kB",
+          "last_modified": "2026-12-24T11:38:40+00:00",
           "url": "https://pappilappi.com/airspace/sk-reservations.geojson",
           "kind": "feed",
           "titel": "Slovakiens aktiva luftrumsreservationer",
           "explain": "Dygnssnapshot av aktiva, marknära R-områden ur LPS SR:s LARA-lager (AUP/UUP); villkoren ordagrant ur AIP SR ENR 5.1. Hämtas varje dag. Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-24"
+          "next_due": "2026-12-25"
         },
         {
           "name": "EU-Aerodromes Gist (sk.json)",
@@ -1595,8 +1595,8 @@
         {
           "name": "Primär (geojson-static)",
           "status": "ok",
-          "detail": "hämtad 50 min sen, 1508 kB",
-          "last_modified": "2026-12-24T06:21:33+00:00",
+          "detail": "hämtad 12 min sen, 1508 kB",
+          "last_modified": "2026-12-24T11:28:00+00:00",
           "url": "https://pappilappi.com/airspace/ie-ed269.geojson",
           "kind": "feed",
           "titel": "Irlands zonlista",
@@ -1927,13 +1927,13 @@
         {
           "name": "Feed: ee-zones",
           "status": "ok",
-          "detail": "hämtad 17h sen, 248 kB",
-          "last_modified": "2026-12-23T13:34:18+00:00",
+          "detail": "hämtad 2 min sen, 245 kB",
+          "last_modified": "2026-12-24T11:38:33+00:00",
           "url": "https://pappilappi.com/airspace/ee-zones.geojson?cb=20260611a",
           "kind": "feed",
           "titel": "Estlands drönarzoner",
           "explain": "Officiella zoner från flygtrafiktjänsten EANS drönarkarta. Hämtas varje dag (NOTAM-härledda zoner lever i dagar). Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-31"
+          "next_due": "2027-01-01"
         },
         {
           "name": "EU-Aerodromes Gist (ee.json)",
@@ -1948,7 +1948,7 @@
         {
           "name": "EE: zonkanter mot myndighetens",
           "status": "ok",
-          "detail": "210 zoner mätta: 163 oförändrade, 47 med finare kant, 0 med myndighetens egen kant · sämsta förenklade zonen täcker 99.1 %",
+          "detail": "207 zoner mätta: 160 oförändrade, 47 med finare kant, 0 med myndighetens egen kant · sämsta förenklade zonen täcker 99.1 %",
           "last_modified": null,
           "url": "https://pappilappi.com/airspace/ee-zones.geojson",
           "kind": "upstream",
@@ -2026,7 +2026,7 @@
         {
           "name": "Feed: at-zones",
           "status": "ok",
-          "detail": "hämtad 4d sen, 544 kB",
+          "detail": "hämtad 5d sen, 544 kB",
           "last_modified": "2026-12-19T09:28:06+00:00",
           "url": "https://pappilappi.com/airspace/at-zones.geojson?cb=20260611a",
           "kind": "feed",
@@ -2135,35 +2135,35 @@
         {
           "name": "Feed: dk-primary",
           "status": "ok",
-          "detail": "hämtad 19h sen, 2291 kB",
-          "last_modified": "2026-12-23T11:45:44+00:00",
+          "detail": "hämtad 3 min sen, 2291 kB",
+          "last_modified": "2026-12-24T11:37:12+00:00",
           "url": "https://pappilappi.com/airspace/dk-primary.geojson?cb=20260604b",
           "kind": "feed",
           "titel": "Danmarks dronezoner",
           "explain": "Trafikstyrelsens samlade dronezoner: flygplatser, militära områden, fängelser, kungahusets slott m.m. Hämtas varje dag. Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-25"
+          "next_due": "2026-12-26"
         },
         {
           "name": "Feed: dk-natur",
           "status": "ok",
-          "detail": "hämtad 19h sen, 728 kB",
-          "last_modified": "2026-12-23T11:45:44+00:00",
+          "detail": "hämtad 3 min sen, 728 kB",
+          "last_modified": "2026-12-24T11:37:12+00:00",
           "url": "https://pappilappi.com/airspace/dk-natur.geojson?cb=20260904a",
           "kind": "feed",
           "titel": "Naturskyddsområden",
           "explain": "Natura 2000- och fågelskyddsområden med drönarbegränsning, ur samma danska myndighetstjänst. Hämtas varje dag. Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-25"
+          "next_due": "2026-12-26"
         },
         {
           "name": "Feed: dk-gul",
           "status": "ok",
-          "detail": "hämtad 19h sen, 51 kB",
-          "last_modified": "2026-12-23T11:45:44+00:00",
+          "detail": "hämtad 3 min sen, 51 kB",
+          "last_modified": "2026-12-24T11:37:17+00:00",
           "url": "https://pappilappi.com/airspace/dk-gul.geojson?cb=20260815a",
           "kind": "feed",
           "titel": "Gula restriktionsområden",
           "explain": "Danska R-områden vars begränsning aktiveras via NOTAM. Området ligger kvar på kartan även när ingen aktivering pågår. Ur Trafikstyrelsens och Naviairs R-områdeslager. Hämtas varje dag. Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-25"
+          "next_due": "2026-12-26"
         },
         {
           "name": "Feed: dk-indudflyv",
@@ -2335,7 +2335,7 @@
         {
           "name": "Feed: ro-zones",
           "status": "ok",
-          "detail": "hämtad 54 min sen, 858 kB",
+          "detail": "hämtad 5h sen, 858 kB",
           "last_modified": "2026-12-24T06:17:35+00:00",
           "url": "https://pappilappi.com/airspace/ro-zones.geojson?cb=20260827a",
           "kind": "feed",
@@ -2634,7 +2634,7 @@
         {
           "name": "Feed: de-temporaere_betriebseinschraenkungen",
           "status": "ok",
-          "detail": "data oförändrad sedan 54 min sen, 65 kB",
+          "detail": "data oförändrad sedan 5h sen, 65 kB",
           "last_modified": "2026-12-24T06:17:38+00:00",
           "url": "https://pappilappi.com/airspace/de/temporaere_betriebseinschraenkungen.geojson?cb=20260714a",
           "kind": "feed",
@@ -2976,8 +2976,8 @@
         },
         {
           "name": "Länk: Droniq – TraX Drohnen-App",
-          "status": "ok",
-          "detail": "200 OK",
+          "status": "warn",
+          "detail": "HTTP 429 (trolig bot-block — verifiera i browser)",
           "last_modified": null,
           "url": "https://droniq.de/drohnenapp-trax",
           "kind": "link",
@@ -3337,62 +3337,62 @@
         {
           "name": "Feed: fi-primary",
           "status": "ok",
-          "detail": "hämtad 19h sen, 627 kB",
-          "last_modified": "2026-12-23T11:54:52+00:00",
+          "detail": "hämtad 3 min sen, 627 kB",
+          "last_modified": "2026-12-24T11:38:26+00:00",
           "url": "https://pappilappi.com/airspace/fi-primary.geojson?cb=20260604a",
           "kind": "feed",
           "titel": "Finlands drönarzoner",
           "explain": "Traficoms officiella zonlista i EU-standardformatet ED-269: flygplatser, förbudsområden, restriktioner. Hämtas varje dag. Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-25"
+          "next_due": "2026-12-26"
         },
         {
           "name": "Feed: fi-natur",
           "status": "ok",
-          "detail": "hämtad 19h sen, 8989 kB",
-          "last_modified": "2026-12-23T11:54:52+00:00",
+          "detail": "hämtad 3 min sen, 8989 kB",
+          "last_modified": "2026-12-24T11:38:26+00:00",
           "url": "https://pappilappi.com/airspace/fi-natur.geojson?cb=20260802b",
           "kind": "feed",
           "titel": "Naturskyddsområden",
           "explain": "Skyddad natur från Finlands miljöcentral SYKE. Hämtas varje dag. Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-25"
+          "next_due": "2026-12-26"
         },
         {
           "name": "Feed: fi-permanent",
           "status": "ok",
-          "detail": "hämtad 19h sen, 181 kB",
-          "last_modified": "2026-12-23T11:54:52+00:00",
+          "detail": "hämtad 3 min sen, 181 kB",
+          "last_modified": "2026-12-24T11:38:45+00:00",
           "url": "https://pappilappi.com/airspace/fi-permanent.geojson?cb=20260802a",
           "kind": "feed",
           "titel": "Finlands permanenta reservationer",
           "explain": "Traficoms permanenta förbuds-, restriktions- och faroområden (Ilmatilasovellus), kompletterade med de områden som bara står i flyghandboken (eAIP ENR 5.1) — 18 av 245 zoner kommer därifrån. Hämtas varje dag. Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-25"
+          "next_due": "2026-12-26"
         },
         {
           "name": "Feed: fi-temporary",
           "status": "ok",
-          "detail": "hämtad 19h sen, 283 kB",
-          "last_modified": "2026-12-23T11:54:52+00:00",
+          "detail": "hämtad 3 min sen, 284 kB",
+          "last_modified": "2026-12-24T11:38:45+00:00",
           "url": "https://pappilappi.com/airspace/fi-temporary.geojson?cb=20260802a",
           "kind": "feed",
           "titel": "Finlands tillfälliga reservationer",
           "explain": "Traficoms aktiva och kommande tillfälliga luftrums-reservationer, med giltighetstider per zon. Hämtas varje dag. Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-25"
+          "next_due": "2026-12-26"
         },
         {
           "name": "Feed: fi-advisory",
           "status": "ok",
-          "detail": "hämtad 19h sen, 170 kB",
-          "last_modified": "2026-12-23T11:54:56+00:00",
+          "detail": "hämtad 3 min sen, 170 kB",
+          "last_modified": "2026-12-24T11:38:48+00:00",
           "url": "https://pappilappi.com/airspace/fi-advisory.geojson?cb=20260907a",
           "kind": "feed",
           "titel": "Finlands rådgivande fara- och hinderområden",
           "explain": "Flyghandbokens ENR 5.3 (AIS Finland): avolouhokset där sprängning sker utan förhandsbesked, luotauspallot, ampumarata-alueet, ett teollisuuslaitos och två lasermätområden. Myndigheten FÖRBJUDER inget här — den råder piloten att undvika områdena, och skriver för avolouhoksen själv att sprängningarna varken kungörs via AIS eller är kända av flygtrafikledningen. Hämtas ur den AIRAC-utgåva flyghandbokens eget index pekar ut. Hämtas varje dag. Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-25"
+          "next_due": "2026-12-26"
         },
         {
           "name": "Aerodromes Gist (fi.json)",
           "status": "ok",
-          "detail": "5d sen, 115 fält",
+          "detail": "6d sen, 115 fält",
           "last_modified": "2026-12-18T10:11:10.757016+00:00",
           "url": null,
           "kind": "gist",
@@ -3811,7 +3811,7 @@
         {
           "name": "Primär (geojson-static)",
           "status": "ok",
-          "detail": "data oförändrad sedan 5d sen, 979 kB",
+          "detail": "data oförändrad sedan 6d sen, 979 kB",
           "last_modified": "2026-12-18T10:03:30+00:00",
           "url": "https://pappilappi.com/airspace/no.geojson?v=11",
           "kind": "feed",
@@ -3822,7 +3822,7 @@
         {
           "name": "Feed: no-nature",
           "status": "ok",
-          "detail": "data oförändrad sedan 5d sen, 20594 kB",
+          "detail": "data oförändrad sedan 6d sen, 20594 kB",
           "last_modified": "2026-12-18T10:03:30+00:00",
           "url": "https://pappilappi.com/airspace/no-nature.geojson?cb=20260802a",
           "kind": "feed",
@@ -3844,7 +3844,7 @@
         {
           "name": "Feed: no-nsm-sensor",
           "status": "ok",
-          "detail": "hämtad 5d sen, 279 kB",
+          "detail": "hämtad 6d sen, 279 kB",
           "last_modified": "2026-12-18T10:03:30+00:00",
           "url": "https://pappilappi.com/airspace/no-nsm-sensor.geojson",
           "kind": "feed",
@@ -4127,7 +4127,7 @@
         {
           "name": "Primär (geojson-static)",
           "status": "ok",
-          "detail": "data oförändrad sedan 3d sen, 16908 kB",
+          "detail": "data oförändrad sedan 4d sen, 16908 kB",
           "last_modified": "2026-12-20T09:58:20+00:00",
           "url": "https://pappilappi.com/airspace/us.geojson",
           "kind": "feed",
@@ -4138,8 +4138,8 @@
         {
           "name": "Feed: tfrs",
           "status": "ok",
-          "detail": "data oförändrad sedan 2h sen, 354 kB",
-          "last_modified": "2026-12-24T04:19:30+00:00",
+          "detail": "data oförändrad sedan 3h sen, 354 kB",
+          "last_modified": "2026-12-24T08:21:20+00:00",
           "url": "https://pappilappi.com/tfrs/us.geojson",
           "kind": "feed",
           "titel": "Tillfälliga flygförbud (TFR)",
@@ -4160,7 +4160,7 @@
         {
           "name": "Feed: classes",
           "status": "ok",
-          "detail": "data oförändrad sedan 3d sen, 2856 kB",
+          "detail": "data oförändrad sedan 4d sen, 2856 kB",
           "last_modified": "2026-12-20T10:32:26+00:00",
           "url": "https://pappilappi.com/airspace/us-classes.geojson",
           "kind": "feed",
@@ -4171,7 +4171,7 @@
         {
           "name": "Feed: sua",
           "status": "ok",
-          "detail": "data oförändrad sedan 3d sen, 1988 kB",
+          "detail": "data oförändrad sedan 4d sen, 1988 kB",
           "last_modified": "2026-12-20T10:29:31+00:00",
           "url": "https://pappilappi.com/airspace/us-sua.geojson",
           "kind": "feed",
@@ -4182,7 +4182,7 @@
         {
           "name": "Feed: heliports",
           "status": "ok",
-          "detail": "data oförändrad sedan 3d sen, 1804 kB",
+          "detail": "data oförändrad sedan 4d sen, 1804 kB",
           "last_modified": "2026-12-20T10:29:35+00:00",
           "url": "https://pappilappi.com/airspace/us-heliports.geojson",
           "kind": "feed",
@@ -4193,7 +4193,7 @@
         {
           "name": "Feed: dc-sfra",
           "status": "ok",
-          "detail": "data oförändrad sedan 3d sen, 4 kB",
+          "detail": "data oförändrad sedan 4d sen, 4 kB",
           "last_modified": "2026-12-20T10:22:05+00:00",
           "url": "https://pappilappi.com/airspace/us-dc-sfra.geojson",
           "kind": "feed",
@@ -4204,7 +4204,7 @@
         {
           "name": "Feed: nsufr",
           "status": "ok",
-          "detail": "data oförändrad sedan 3d sen, 8 kB",
+          "detail": "data oförändrad sedan 4d sen, 8 kB",
           "last_modified": "2026-12-20T10:22:09+00:00",
           "url": "https://pappilappi.com/airspace/us-nsufr.geojson",
           "kind": "feed",
@@ -4215,7 +4215,7 @@
         {
           "name": "Feed: nsufr-fulltime",
           "status": "ok",
-          "detail": "data oförändrad sedan 3d sen, 2380 kB",
+          "detail": "data oförändrad sedan 4d sen, 2380 kB",
           "last_modified": "2026-12-20T10:22:33+00:00",
           "url": "https://pappilappi.com/airspace/us-nsufr-fulltime.geojson",
           "kind": "feed",
@@ -4226,7 +4226,7 @@
         {
           "name": "Feed: wildlife-refuges",
           "status": "ok",
-          "detail": "data oförändrad sedan 3d sen, 13219 kB",
+          "detail": "data oförändrad sedan 4d sen, 13219 kB",
           "last_modified": "2026-12-20T10:28:35+00:00",
           "url": "https://pappilappi.com/airspace/us-wildlife-refuges.geojson",
           "kind": "feed",
@@ -4237,7 +4237,7 @@
         {
           "name": "Feed: fria",
           "status": "ok",
-          "detail": "data oförändrad sedan 3d sen, 3662 kB",
+          "detail": "data oförändrad sedan 4d sen, 3662 kB",
           "last_modified": "2026-12-20T10:28:48+00:00",
           "url": "https://pappilappi.com/airspace/us-fria.geojson",
           "kind": "feed",
@@ -4248,7 +4248,7 @@
         {
           "name": "Feed: rec-sites",
           "status": "ok",
-          "detail": "data oförändrad sedan 3d sen, 3436 kB",
+          "detail": "data oförändrad sedan 4d sen, 3436 kB",
           "last_modified": "2026-12-20T10:29:01+00:00",
           "url": "https://pappilappi.com/airspace/us-rec-sites.geojson",
           "kind": "feed",
@@ -4259,7 +4259,7 @@
         {
           "name": "Feed: us-wilderness",
           "status": "ok",
-          "detail": "data oförändrad sedan 3d sen, 2823 kB",
+          "detail": "data oförändrad sedan 4d sen, 2823 kB",
           "last_modified": "2026-12-20T10:22:47+00:00",
           "url": "https://pappilappi.com/airspace/us-wilderness.geojson",
           "kind": "feed",
@@ -4281,7 +4281,7 @@
         {
           "name": "Aerodromes Gist (us.json)",
           "status": "ok",
-          "detail": "25 min sen, 5162 fält",
+          "detail": "4h sen, 5162 fält",
           "last_modified": "2026-12-24T06:47:56.550173+00:00",
           "url": null,
           "kind": "gist",
@@ -4291,7 +4291,7 @@
         {
           "name": "Flygplatser USA — hela mängden (us-aerodromes.json)",
           "status": "ok",
-          "detail": "25 min sen, 19298 fält",
+          "detail": "4h sen, 19298 fält",
           "last_modified": "2026-12-24T06:47:56.550173+00:00",
           "url": "https://pappilappi.com/airspace/us-aerodromes.json",
           "kind": "feed",
@@ -4301,7 +4301,7 @@
         {
           "name": "US TFR: förbud som publicerats med passerat slut",
           "status": "ok",
-          "detail": "25 förbud med slutdatum, inget passerat vid hämtningen 2026-12-24 04:18Z",
+          "detail": "25 förbud med slutdatum, inget passerat vid hämtningen 2026-12-24 08:20Z",
           "last_modified": null,
           "url": "https://pappilappi.com/tfrs/us.geojson",
           "kind": "upstream",
@@ -4465,7 +4465,7 @@
         {
           "name": "NOTAMs Gist (FIR-based)",
           "status": "ok",
-          "detail": "11h sen, 4404 NOTAMs, max cirkel 60 NM, 31 GNSS-områden i egen kanal",
+          "detail": "15h sen, 4404 NOTAMs, max cirkel 60 NM, 31 GNSS-områden i egen kanal",
           "last_modified": "2026-12-23T19:51:56.718741+00:00",
           "url": null,
           "kind": "gist",
@@ -4530,8 +4530,8 @@
         {
           "name": "cell-endpoint es/NL",
           "status": "ok",
-          "detail": "15h sen, 6 kB",
-          "last_modified": "2026-12-23T14:57:47+00:00",
+          "detail": "20h sen, 6 kB",
+          "last_modified": "2026-12-23T14:57:42+00:00",
           "url": null,
           "kind": "other"
         },
@@ -4621,8 +4621,8 @@
         {
           "name": "Hemmadriftens puls",
           "status": "ok",
-          "detail": "senaste körning 10h sen (1 pipelines körda)",
-          "last_modified": "2026-12-23T19:59:52.271051+00:00",
+          "detail": "senaste körning 4h sen (5 pipelines körda, 2 felade (pt-zones, si-built))",
+          "last_modified": "2026-12-24T06:52:54.709946+00:00",
           "url": "https://pappilappi.com/status/hemmadrift_heartbeat.json",
           "kind": "other",
           "titel": "Hemmadriftens puls",
@@ -4631,7 +4631,7 @@
         {
           "name": "Hemmadriftens kod",
           "status": "ok",
-          "detail": "körde 7e3ef36f från 2026-12-21, samma som main",
+          "detail": "körde 7e3ef36f från 2026-12-21; main har 1 nyare steg, det första för 0 h sedan — tas vid nästa körning",
           "last_modified": "2026-12-21T17:12:31+00:00",
           "url": "https://pappilappi.com/status/hemmadrift_heartbeat.json",
           "kind": "other",
@@ -4641,7 +4641,7 @@
         {
           "name": "Förvaltningsrutinens puls",
           "status": "warn",
-          "detail": "förvaltningsrutinen har inte blivit klar på 48 h (> 36 h) — en morgon missad; kolla att gårdagens körning inte står kvar som pågående",
+          "detail": "förvaltningsrutinen har inte blivit klar på 2.2 dygn (> 36 h) — en morgon missad; kolla att gårdagens körning inte står kvar som pågående",
           "last_modified": "2026-12-22T07:15:00+00:00",
           "url": "https://pappilappi.com/status/hemmadrift_heartbeat.json",
           "kind": "other",
@@ -4651,8 +4651,8 @@
         {
           "name": "Sajtens publicering",
           "status": "ok",
-          "detail": "allt i repot är publicerat — senaste publiceringen blev klar för 4 min sedan · 60 senaste publiceringarna (2,5 d): ingen föll · självläkningen påslagen",
-          "last_modified": "2026-12-24T06:49:30+00:00",
+          "detail": "publicering på väg ut — det senaste i repot är 2 min gammalt, sajten visar läget från för 10 min sedan · 60 senaste publiceringarna (2,0 d): ingen föll · självläkningen påslagen",
+          "last_modified": "2026-12-24T11:29:15+00:00",
           "url": "https://github.com/KodKust/pappilappi.com/actions",
           "kind": "other",
           "titel": "Sajtens publicering",
