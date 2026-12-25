@@ -1,10 +1,11 @@
 {
-  "generated": "2026-12-25T06:21:04.669314+00:00",
+  "generated": "2026-12-25T11:35:59.827756+00:00",
   "summary": {
     "fail": 0,
+    "fail_provpunkter": 0,
     "warn": 14,
-    "ok": 256,
-    "total_checks": 367,
+    "ok": 283,
+    "total_checks": 403,
     "countries_total": 55,
     "countries_ok": 49
   },
@@ -623,7 +624,7 @@
         {
           "name": "Feed: lu-zones",
           "status": "ok",
-          "detail": "hämtad 14h sen, 87 kB",
+          "detail": "hämtad 19h sen, 87 kB",
           "last_modified": "2026-12-24T15:42:32+00:00",
           "url": "https://pappilappi.com/airspace/lu-zones.geojson?cb=20260611a",
           "kind": "feed",
@@ -686,6 +687,16 @@
           "url": "https://dac.gouvernement.lu/fr/drones/drones-let-me-fly/categorie-open.html",
           "kind": "link",
           "explain": "En officiell länk som visas för piloter i appen. Kontrollen ser att sidan svarar — innehållet bedöms i den månatliga AI-granskningen och de manuella faktakollarna."
+        },
+        {
+          "name": "Provpunkter: myndighetens svar",
+          "status": "ok",
+          "detail": "18 punkter: 18 stämmer (zon och nivå), varav 2 med appen strängare · prövat 2026-12-25 11:31Z",
+          "last_modified": null,
+          "url": null,
+          "kind": "upstream",
+          "titel": "Myndighetens svar på provpunkterna",
+          "explain": "Platser där myndigheten själv har svarat på frågan »får man flyga här?« — förbud, tillstånd krävs eller fritt under 120 m — dokumenterade i översynen december 2026. Hemmadriften läser en gång per dygn de publicerade zonfilerna så som appen läser dem och publicerar mätningen; CI mäter aldrig utan visar den publicerade mätningen. Raden prövar att rätt zon och höjd ligger på platsen och att appens nivåtabell ger zonen minst myndighetens nivå. Röd: ett nytt fel — zonen saknas eller har fått en mildare nivå, eller en fri plats täcks av en zon. Gul: en punkt eller ett lager kunde inte prövas, mätningen är äldre än 36 timmar, ofullständig eller saknar landet, en tillfällig zon saknas strax före start, zonen slutar tidigare i filen än hos myndigheten, eller en informationszon saknas. Utgångna svar och passerade omprövningar färgar inte raden: de räknas i raden »Provpunkter att förnya«. Kända avvikelser med datum räknas i texten men färgar inte raden så länge de är som bokfört; blir en värre (zonen försvinner, nivån sjunker eller ett nytt fel) är raden röd. Raden prövar inte texter eller kartbild, öppnar inga issues och skickar inga mejl; måndagsbrevet listar den som andra röda och gula rader."
         }
       ]
     },
@@ -762,29 +773,29 @@
         {
           "name": "Feed: si-aviation",
           "status": "ok",
-          "detail": "data oförändrad sedan 8h sen, 86 kB",
-          "last_modified": "2026-12-24T22:12:20+00:00",
+          "detail": "data oförändrad sedan 4h sen, 86 kB",
+          "last_modified": "2026-12-25T06:45:33+00:00",
           "url": "https://pappilappi.com/airspace/si-aviation.geojson?cb=20260805a",
           "kind": "feed",
           "titel": "Sloveniens flygplatser och heliporter",
           "explain": "Medvetenhetscirklar runt landets flygplatser och heliporter (öppna registret OurAirports) samt förbudszonen runt kärnkraftverket Krško. Hämtas varje vecka. Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2027-01-01"
+          "next_due": "2027-01-02"
         },
         {
           "name": "Feed: si-nature",
           "status": "ok",
-          "detail": "data oförändrad sedan 3d sen, 2205 kB",
-          "last_modified": "2026-12-21T13:05:57+00:00",
+          "detail": "data oförändrad sedan 4h sen, 2717 kB",
+          "last_modified": "2026-12-25T06:45:33+00:00",
           "url": "https://pappilappi.com/airspace/si-nature.geojson?cb=20260805a",
           "kind": "feed",
           "titel": "Sloveniens naturskyddsområden",
           "explain": "Skyddade områden och Natura 2000 från miljömyndigheten ARSO, med Triglavs nationalpark som egen zon — ersatte CAA-datan i augusti 2026 av licensskäl. Hämtas varje månad (skyddsområden ändras sällan). Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2027-01-21"
+          "next_due": "2027-01-25"
         },
         {
           "name": "Feed: si-built",
           "status": "ok",
-          "detail": "hämtad 2 min sen, 13 kB",
+          "detail": "hämtad 5h sen, 13 kB",
           "last_modified": "2026-12-25T06:17:08+00:00",
           "url": "https://pappilappi.com/airspace/si-built/",
           "kind": "feed",
@@ -802,9 +813,19 @@
           "explain": "Flygplatslistan bakom kartans flygplats-pins i Slovenien (inkl. helikopterplattor), från OurAirports. Hämtas varje månad. Ligger som liten datafil på GitHub (kallas gist) och är live direkt när den uppdateras — appen läser den med några timmars mellanlagring i telefonen."
         },
         {
+          "name": "SI: zonkanter mot myndighetens",
+          "status": "ok",
+          "detail": "461 zoner mätta: 73 oförändrade, 388 med finare kant, 0 med myndighetens egen kant · sämsta förenklade zonen täcker 99.0 %",
+          "last_modified": null,
+          "url": "https://pappilappi.com/airspace/si-nature.geojson",
+          "kind": "upstream",
+          "titel": "Zonernas kant mot myndighetens",
+          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent."
+        },
+        {
           "name": "SI flygplatser: hämtsteget",
           "status": "ok",
-          "detail": "körningen 2026-12-24 gick igenom — båda stegen lyckades",
+          "detail": "körningen 2026-12-25 gick igenom — båda stegen lyckades",
           "last_modified": null,
           "url": null,
           "kind": "upstream",
@@ -856,6 +877,16 @@
           "url": "https://uas.caa.si",
           "kind": "link",
           "explain": "En officiell länk som visas för piloter i appen. Kontrollen ser att sidan svarar — innehållet bedöms i den månatliga AI-granskningen och de manuella faktakollarna."
+        },
+        {
+          "name": "Provpunkter: myndighetens svar",
+          "status": "ok",
+          "detail": "23 punkter: 14 stämmer (zon och nivå), varav 1 med appen strängare, 9 kända och daterade avvikelser · 1 håller nu (märkningen kan strykas) · prövat 2026-12-25 11:31Z",
+          "last_modified": null,
+          "url": null,
+          "kind": "upstream",
+          "titel": "Myndighetens svar på provpunkterna",
+          "explain": "Platser där myndigheten själv har svarat på frågan »får man flyga här?« — förbud, tillstånd krävs eller fritt under 120 m — dokumenterade i översynen december 2026. Hemmadriften läser en gång per dygn de publicerade zonfilerna så som appen läser dem och publicerar mätningen; CI mäter aldrig utan visar den publicerade mätningen. Raden prövar att rätt zon och höjd ligger på platsen och att appens nivåtabell ger zonen minst myndighetens nivå. Röd: ett nytt fel — zonen saknas eller har fått en mildare nivå, eller en fri plats täcks av en zon. Gul: en punkt eller ett lager kunde inte prövas, mätningen är äldre än 36 timmar, ofullständig eller saknar landet, en tillfällig zon saknas strax före start, zonen slutar tidigare i filen än hos myndigheten, eller en informationszon saknas. Utgångna svar och passerade omprövningar färgar inte raden: de räknas i raden »Provpunkter att förnya«. Kända avvikelser med datum räknas i texten men färgar inte raden så länge de är som bokfört; blir en värre (zonen försvinner, nivån sjunker eller ett nytt fel) är raden röd. Raden prövar inte texter eller kartbild, öppnar inga issues och skickar inga mejl; måndagsbrevet listar den som andra röda och gula rader."
         }
       ]
     },
@@ -1014,7 +1045,7 @@
         {
           "name": "Feed: ch-uas-aktivitaetszonen",
           "status": "ok",
-          "detail": "hämtad 1h sen, 64 kB",
+          "detail": "hämtad 6h sen, 64 kB",
           "last_modified": "2026-12-25T05:09:11+00:00",
           "url": "https://pappilappi.com/airspace/ch-uas-aktivitaetszonen.geojson",
           "kind": "feed",
@@ -1058,7 +1089,7 @@
         {
           "name": "Feed: ch-schiessanzeigen",
           "status": "ok",
-          "detail": "hämtad 1h sen, 489 kB",
+          "detail": "hämtad 6h sen, 489 kB",
           "last_modified": "2026-12-25T05:09:11+00:00",
           "url": "https://pappilappi.com/airspace/ch-schiessanzeigen.geojson",
           "kind": "feed",
@@ -1121,6 +1152,16 @@
           "url": "https://www.bazl.admin.ch/de/flugregeln-drohnen",
           "kind": "link",
           "explain": "En officiell länk som visas för piloter i appen. Kontrollen ser att sidan svarar — innehållet bedöms i den månatliga AI-granskningen och de manuella faktakollarna."
+        },
+        {
+          "name": "Provpunkter: myndighetens svar",
+          "status": "ok",
+          "detail": "22 punkter: 20 stämmer (zon och nivå), varav 1 med appen strängare, 1 kända och daterade avvikelser, 1 vilande · prövat 2026-12-25 11:31Z",
+          "last_modified": null,
+          "url": null,
+          "kind": "upstream",
+          "titel": "Myndighetens svar på provpunkterna",
+          "explain": "Platser där myndigheten själv har svarat på frågan »får man flyga här?« — förbud, tillstånd krävs eller fritt under 120 m — dokumenterade i översynen december 2026. Hemmadriften läser en gång per dygn de publicerade zonfilerna så som appen läser dem och publicerar mätningen; CI mäter aldrig utan visar den publicerade mätningen. Raden prövar att rätt zon och höjd ligger på platsen och att appens nivåtabell ger zonen minst myndighetens nivå. Röd: ett nytt fel — zonen saknas eller har fått en mildare nivå, eller en fri plats täcks av en zon. Gul: en punkt eller ett lager kunde inte prövas, mätningen är äldre än 36 timmar, ofullständig eller saknar landet, en tillfällig zon saknas strax före start, zonen slutar tidigare i filen än hos myndigheten, eller en informationszon saknas. Utgångna svar och passerade omprövningar färgar inte raden: de räknas i raden »Provpunkter att förnya«. Kända avvikelser med datum räknas i texten men färgar inte raden så länge de är som bokfört; blir en värre (zonen försvinner, nivån sjunker eller ett nytt fel) är raden röd. Raden prövar inte texter eller kartbild, öppnar inga issues och skickar inga mejl; måndagsbrevet listar den som andra röda och gula rader."
         }
       ]
     },
@@ -1151,24 +1192,24 @@
         {
           "name": "Feed: sk-zones",
           "status": "ok",
-          "detail": "hämtad 8h sen, 776 kB",
-          "last_modified": "2026-12-24T22:11:12+00:00",
+          "detail": "hämtad 1h sen, 776 kB",
+          "last_modified": "2026-12-25T09:42:43+00:00",
           "url": "https://pappilappi.com/airspace/sk-zones.geojson?cb=20260611a",
           "kind": "feed",
           "titel": "Slovakiens drönarzoner",
           "explain": "Officiella zoner från transportmyndigheten (Dopravný úrad). Hämtas varje dag (tillfälliga förbud läggs in med kort varsel). Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-26"
+          "next_due": "2026-12-27"
         },
         {
           "name": "Feed: sk-reservations",
           "status": "ok",
-          "detail": "hämtad 18h sen, 76 kB",
-          "last_modified": "2026-12-24T11:38:40+00:00",
+          "detail": "hämtad 5h sen, 76 kB",
+          "last_modified": "2026-12-25T06:28:38+00:00",
           "url": "https://pappilappi.com/airspace/sk-reservations.geojson",
           "kind": "feed",
           "titel": "Slovakiens aktiva luftrumsreservationer",
           "explain": "Dygnssnapshot av aktiva, marknära R-områden ur LPS SR:s LARA-lager (AUP/UUP); villkoren ordagrant ur AIP SR ENR 5.1. Hämtas varje dag. Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-25"
+          "next_due": "2026-12-26"
         },
         {
           "name": "EU-Aerodromes Gist (sk.json)",
@@ -1193,7 +1234,7 @@
         {
           "name": "SK: flygplatsområden (ATZ) från LPS SR",
           "status": "ok",
-          "detail": "21 ATZ, hämtade hos LPS SR 2026-12-24 (1 dygn sedan)",
+          "detail": "21 ATZ, hämtade hos LPS SR 2026-12-25 (0 dygn sedan)",
           "last_modified": null,
           "url": "https://pappilappi.com/airspace/sk-zones.geojson",
           "kind": "upstream",
@@ -1274,6 +1315,16 @@
           "url": "https://letectvo.nsat.sk/bezpilotne-letectvo/podmienky-vykonania-letu/",
           "kind": "link",
           "explain": "En officiell länk som visas för piloter i appen. Kontrollen ser att sidan svarar — innehållet bedöms i den månatliga AI-granskningen och de manuella faktakollarna."
+        },
+        {
+          "name": "Provpunkter: myndighetens svar",
+          "status": "ok",
+          "detail": "21 punkter: 18 stämmer (zon och nivå), varav 2 med appen strängare, 3 kända och daterade avvikelser · prövat 2026-12-25 11:31Z",
+          "last_modified": null,
+          "url": null,
+          "kind": "upstream",
+          "titel": "Myndighetens svar på provpunkterna",
+          "explain": "Platser där myndigheten själv har svarat på frågan »får man flyga här?« — förbud, tillstånd krävs eller fritt under 120 m — dokumenterade i översynen december 2026. Hemmadriften läser en gång per dygn de publicerade zonfilerna så som appen läser dem och publicerar mätningen; CI mäter aldrig utan visar den publicerade mätningen. Raden prövar att rätt zon och höjd ligger på platsen och att appens nivåtabell ger zonen minst myndighetens nivå. Röd: ett nytt fel — zonen saknas eller har fått en mildare nivå, eller en fri plats täcks av en zon. Gul: en punkt eller ett lager kunde inte prövas, mätningen är äldre än 36 timmar, ofullständig eller saknar landet, en tillfällig zon saknas strax före start, zonen slutar tidigare i filen än hos myndigheten, eller en informationszon saknas. Utgångna svar och passerade omprövningar färgar inte raden: de räknas i raden »Provpunkter att förnya«. Kända avvikelser med datum räknas i texten men färgar inte raden så länge de är som bokfört; blir en värre (zonen försvinner, nivån sjunker eller ett nytt fel) är raden röd. Raden prövar inte texter eller kartbild, öppnar inga issues och skickar inga mejl; måndagsbrevet listar den som andra röda och gula rader."
         }
       ]
     },
@@ -1349,6 +1400,16 @@
           "explain": "Flygplatslistan bakom kartans flygplats-pins i Nederländerna, från OurAirports. Hämtas varje månad. Ligger som liten datafil på GitHub (kallas gist) och är live direkt när den uppdateras — appen läser den med några timmars mellanlagring i telefonen."
         },
         {
+          "name": "NL: zonkanter mot myndighetens",
+          "status": "info",
+          "detail": "filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen",
+          "last_modified": null,
+          "url": "https://pappilappi.com/airspace/nl-pdok-natura.geojson",
+          "kind": "upstream",
+          "titel": "Zonernas kant mot myndighetens",
+          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent."
+        },
+        {
           "name": "NL: zonfilen från IenW — utgåva och delzoner",
           "status": "ok",
           "detail": "fileid 1864793 »ED318zoneringsbestand_v3.7_26-nov-2026.json«, gäller från 2026-11-26, granskad (filkontroll 2026-12-02 av Claude mot de publicerade filerna: mittpunkten vid Schiphol, Rotterdam, Eelde, Maastricht och Lelystad ligger i zon 1 från marken, zon 2A och 2B är förbudszon vid alla fem, en punkt i varje zon 3 ligger utanför kontrollzonsförbudet, och appens läsare tar 749 av 749 zoner; inte sedd på skärm i appen); delzon 1–4 finns vid alla fem flygplatser; utelämnade: zon 3 × 6, zon 4 × 6; 23 myndighetstexter hålls tillbaka på förbudszoner (beslut 7b)",
@@ -1403,6 +1464,16 @@
           "url": "https://www.ilent.nl/onderwerpen/luchtvaart/drones-en-modelvliegtuigen/regels-voor-drones",
           "kind": "link",
           "explain": "En officiell länk som visas för piloter i appen. Kontrollen ser att sidan svarar — innehållet bedöms i den månatliga AI-granskningen och de manuella faktakollarna."
+        },
+        {
+          "name": "Provpunkter: myndighetens svar",
+          "status": "ok",
+          "detail": "25 punkter: 20 stämmer (zon och nivå), varav 1 med appen strängare, 3 kända och daterade avvikelser, 2 vilande · prövat 2026-12-25 11:31Z",
+          "last_modified": null,
+          "url": null,
+          "kind": "upstream",
+          "titel": "Myndighetens svar på provpunkterna",
+          "explain": "Platser där myndigheten själv har svarat på frågan »får man flyga här?« — förbud, tillstånd krävs eller fritt under 120 m — dokumenterade i översynen december 2026. Hemmadriften läser en gång per dygn de publicerade zonfilerna så som appen läser dem och publicerar mätningen; CI mäter aldrig utan visar den publicerade mätningen. Raden prövar att rätt zon och höjd ligger på platsen och att appens nivåtabell ger zonen minst myndighetens nivå. Röd: ett nytt fel — zonen saknas eller har fått en mildare nivå, eller en fri plats täcks av en zon. Gul: en punkt eller ett lager kunde inte prövas, mätningen är äldre än 36 timmar, ofullständig eller saknar landet, en tillfällig zon saknas strax före start, zonen slutar tidigare i filen än hos myndigheten, eller en informationszon saknas. Utgångna svar och passerade omprövningar färgar inte raden: de räknas i raden »Provpunkter att förnya«. Kända avvikelser med datum räknas i texten men färgar inte raden så länge de är som bokfört; blir en värre (zonen försvinner, nivån sjunker eller ett nytt fel) är raden röd. Raden prövar inte texter eller kartbild, öppnar inga issues och skickar inga mejl; måndagsbrevet listar den som andra röda och gula rader."
         }
       ]
     },
@@ -1615,7 +1686,7 @@
         {
           "name": "Primär (geojson-static)",
           "status": "ok",
-          "detail": "hämtad 1h sen, 1508 kB",
+          "detail": "hämtad 7h sen, 1508 kB",
           "last_modified": "2026-12-25T04:20:32+00:00",
           "url": "https://pappilappi.com/airspace/ie-ed269.geojson",
           "kind": "feed",
@@ -1678,6 +1749,16 @@
           "url": "https://geozone.safedrone.ie/",
           "kind": "link",
           "explain": "En officiell länk som visas för piloter i appen. Kontrollen ser att sidan svarar — innehållet bedöms i den månatliga AI-granskningen och de manuella faktakollarna."
+        },
+        {
+          "name": "Provpunkter: myndighetens svar",
+          "status": "ok",
+          "detail": "23 punkter: 22 stämmer (zon och nivå), varav 17 med appen strängare, 1 kända och daterade avvikelser · prövat 2026-12-25 11:31Z",
+          "last_modified": null,
+          "url": null,
+          "kind": "upstream",
+          "titel": "Myndighetens svar på provpunkterna",
+          "explain": "Platser där myndigheten själv har svarat på frågan »får man flyga här?« — förbud, tillstånd krävs eller fritt under 120 m — dokumenterade i översynen december 2026. Hemmadriften läser en gång per dygn de publicerade zonfilerna så som appen läser dem och publicerar mätningen; CI mäter aldrig utan visar den publicerade mätningen. Raden prövar att rätt zon och höjd ligger på platsen och att appens nivåtabell ger zonen minst myndighetens nivå. Röd: ett nytt fel — zonen saknas eller har fått en mildare nivå, eller en fri plats täcks av en zon. Gul: en punkt eller ett lager kunde inte prövas, mätningen är äldre än 36 timmar, ofullständig eller saknar landet, en tillfällig zon saknas strax före start, zonen slutar tidigare i filen än hos myndigheten, eller en informationszon saknas. Utgångna svar och passerade omprövningar färgar inte raden: de räknas i raden »Provpunkter att förnya«. Kända avvikelser med datum räknas i texten men färgar inte raden så länge de är som bokfört; blir en värre (zonen försvinner, nivån sjunker eller ett nytt fel) är raden röd. Raden prövar inte texter eller kartbild, öppnar inga issues och skickar inga mejl; måndagsbrevet listar den som andra röda och gula rader."
         }
       ]
     },
@@ -1705,7 +1786,7 @@
         {
           "name": "Feed: pt-zones",
           "status": "warn",
-          "detail": "senast lyckad hämtning 10d sen (> 8d — pipeline kan ha tystnat)",
+          "detail": "senast lyckad hämtning 10d sen (> 8d — pipeline kan ha tystnat) · hemmadriften: 3 fall i rad sedan 2026-12-23, senast 2026-12-25 05:56 UTC (kommando felade (exit 1): FAIL: HTTP 403 för https://dnt.anac.pt/index.php?action=download-json-ed269); senaste lyckade 2026-08-07",
           "last_modified": "2026-12-14T23:34:08+00:00",
           "url": "https://pappilappi.com/airspace/pt-zones.geojson?cb=20260611a",
           "kind": "feed",
@@ -1786,6 +1867,16 @@
           "url": "https://www.aan.pt/subPagina-AAN-001.005.005-aeronaves-nao-tripuladas-drones",
           "kind": "link",
           "explain": "En officiell länk som visas för piloter i appen. Kontrollen ser att sidan svarar — innehållet bedöms i den månatliga AI-granskningen och de manuella faktakollarna."
+        },
+        {
+          "name": "Provpunkter: myndighetens svar",
+          "status": "ok",
+          "detail": "17 punkter: 14 stämmer (zon och nivå), varav 4 med appen strängare, 2 kända och daterade avvikelser, 1 vilande · prövat 2026-12-25 11:31Z",
+          "last_modified": null,
+          "url": null,
+          "kind": "upstream",
+          "titel": "Myndighetens svar på provpunkterna",
+          "explain": "Platser där myndigheten själv har svarat på frågan »får man flyga här?« — förbud, tillstånd krävs eller fritt under 120 m — dokumenterade i översynen december 2026. Hemmadriften läser en gång per dygn de publicerade zonfilerna så som appen läser dem och publicerar mätningen; CI mäter aldrig utan visar den publicerade mätningen. Raden prövar att rätt zon och höjd ligger på platsen och att appens nivåtabell ger zonen minst myndighetens nivå. Röd: ett nytt fel — zonen saknas eller har fått en mildare nivå, eller en fri plats täcks av en zon. Gul: en punkt eller ett lager kunde inte prövas, mätningen är äldre än 36 timmar, ofullständig eller saknar landet, en tillfällig zon saknas strax före start, zonen slutar tidigare i filen än hos myndigheten, eller en informationszon saknas. Utgångna svar och passerade omprövningar färgar inte raden: de räknas i raden »Provpunkter att förnya«. Kända avvikelser med datum räknas i texten men färgar inte raden så länge de är som bokfört; blir en värre (zonen försvinner, nivån sjunker eller ett nytt fel) är raden röd. Raden prövar inte texter eller kartbild, öppnar inga issues och skickar inga mejl; måndagsbrevet listar den som andra röda och gula rader."
         }
       ]
     },
@@ -1848,7 +1939,7 @@
         {
           "name": "Feed: is-zones",
           "status": "ok",
-          "detail": "hämtad 14h sen, 264 kB",
+          "detail": "hämtad 19h sen, 264 kB",
           "last_modified": "2026-12-24T15:51:44+00:00",
           "url": "https://pappilappi.com/airspace/is-zones.geojson?cb=20260611a",
           "kind": "feed",
@@ -1921,6 +2012,16 @@
           "url": "https://island.is",
           "kind": "link",
           "explain": "En officiell länk som visas för piloter i appen. Kontrollen ser att sidan svarar — innehållet bedöms i den månatliga AI-granskningen och de manuella faktakollarna."
+        },
+        {
+          "name": "Provpunkter: myndighetens svar",
+          "status": "ok",
+          "detail": "22 punkter: 13 stämmer (zon och nivå), 2 kända och daterade avvikelser, 7 vilande · 1 håller nu (märkningen kan strykas) · prövat 2026-12-25 11:31Z",
+          "last_modified": null,
+          "url": null,
+          "kind": "upstream",
+          "titel": "Myndighetens svar på provpunkterna",
+          "explain": "Platser där myndigheten själv har svarat på frågan »får man flyga här?« — förbud, tillstånd krävs eller fritt under 120 m — dokumenterade i översynen december 2026. Hemmadriften läser en gång per dygn de publicerade zonfilerna så som appen läser dem och publicerar mätningen; CI mäter aldrig utan visar den publicerade mätningen. Raden prövar att rätt zon och höjd ligger på platsen och att appens nivåtabell ger zonen minst myndighetens nivå. Röd: ett nytt fel — zonen saknas eller har fått en mildare nivå, eller en fri plats täcks av en zon. Gul: en punkt eller ett lager kunde inte prövas, mätningen är äldre än 36 timmar, ofullständig eller saknar landet, en tillfällig zon saknas strax före start, zonen slutar tidigare i filen än hos myndigheten, eller en informationszon saknas. Utgångna svar och passerade omprövningar färgar inte raden: de räknas i raden »Provpunkter att förnya«. Kända avvikelser med datum räknas i texten men färgar inte raden så länge de är som bokfört; blir en värre (zonen försvinner, nivån sjunker eller ett nytt fel) är raden röd. Raden prövar inte texter eller kartbild, öppnar inga issues och skickar inga mejl; måndagsbrevet listar den som andra röda och gula rader."
         }
       ]
     },
@@ -1947,13 +2048,13 @@
         {
           "name": "Feed: ee-zones",
           "status": "ok",
-          "detail": "hämtad 14h sen, 243 kB",
-          "last_modified": "2026-12-24T15:45:14+00:00",
+          "detail": "hämtad 5h sen, 243 kB",
+          "last_modified": "2026-12-25T06:21:20+00:00",
           "url": "https://pappilappi.com/airspace/ee-zones.geojson?cb=20260611a",
           "kind": "feed",
           "titel": "Estlands drönarzoner",
           "explain": "Officiella zoner från flygtrafiktjänsten EANS drönarkarta. Hämtas varje dag (NOTAM-härledda zoner lever i dagar). Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2027-01-01"
+          "next_due": "2027-01-02"
         },
         {
           "name": "EU-Aerodromes Gist (ee.json)",
@@ -2020,6 +2121,16 @@
           "url": "https://transpordiamet.ee/avatud-kategooria",
           "kind": "link",
           "explain": "En officiell länk som visas för piloter i appen. Kontrollen ser att sidan svarar — innehållet bedöms i den månatliga AI-granskningen och de manuella faktakollarna."
+        },
+        {
+          "name": "Provpunkter: myndighetens svar",
+          "status": "ok",
+          "detail": "22 punkter: 17 stämmer (zon och nivå), varav 5 med appen strängare, 5 kända och daterade avvikelser · prövat 2026-12-25 11:31Z",
+          "last_modified": null,
+          "url": null,
+          "kind": "upstream",
+          "titel": "Myndighetens svar på provpunkterna",
+          "explain": "Platser där myndigheten själv har svarat på frågan »får man flyga här?« — förbud, tillstånd krävs eller fritt under 120 m — dokumenterade i översynen december 2026. Hemmadriften läser en gång per dygn de publicerade zonfilerna så som appen läser dem och publicerar mätningen; CI mäter aldrig utan visar den publicerade mätningen. Raden prövar att rätt zon och höjd ligger på platsen och att appens nivåtabell ger zonen minst myndighetens nivå. Röd: ett nytt fel — zonen saknas eller har fått en mildare nivå, eller en fri plats täcks av en zon. Gul: en punkt eller ett lager kunde inte prövas, mätningen är äldre än 36 timmar, ofullständig eller saknar landet, en tillfällig zon saknas strax före start, zonen slutar tidigare i filen än hos myndigheten, eller en informationszon saknas. Utgångna svar och passerade omprövningar färgar inte raden: de räknas i raden »Provpunkter att förnya«. Kända avvikelser med datum räknas i texten men färgar inte raden så länge de är som bokfört; blir en värre (zonen försvinner, nivån sjunker eller ett nytt fel) är raden röd. Raden prövar inte texter eller kartbild, öppnar inga issues och skickar inga mejl; måndagsbrevet listar den som andra röda och gula rader."
         }
       ]
     },
@@ -2046,7 +2157,7 @@
         {
           "name": "Feed: at-zones",
           "status": "ok",
-          "detail": "hämtad 2h sen, 548 kB",
+          "detail": "hämtad 8h sen, 548 kB",
           "last_modified": "2026-12-25T03:31:26+00:00",
           "url": "https://pappilappi.com/airspace/at-zones.geojson?cb=20260611a",
           "kind": "feed",
@@ -2063,6 +2174,16 @@
           "kind": "gist",
           "titel": "Österrikiska flygplatser",
           "explain": "Flygplatslistan bakom kartans flygplats-pins i Österrike (inkl. helikopterplattor), från OurAirports. Hämtas varje månad. Ligger som liten datafil på GitHub (kallas gist) och är live direkt när den uppdateras — appen läser den med några timmars mellanlagring i telefonen."
+        },
+        {
+          "name": "AT: zonkanter mot myndighetens",
+          "status": "info",
+          "detail": "filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen",
+          "last_modified": null,
+          "url": "https://pappilappi.com/airspace/at-zones.geojson",
+          "kind": "upstream",
+          "titel": "Zonernas kant mot myndighetens",
+          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent."
         },
         {
           "name": "Regler (lastVerified)",
@@ -2109,6 +2230,16 @@
           "url": "https://www.dronespace.at/drohnenfuehrerschein",
           "kind": "link",
           "explain": "En officiell länk som visas för piloter i appen. Kontrollen ser att sidan svarar — innehållet bedöms i den månatliga AI-granskningen och de manuella faktakollarna."
+        },
+        {
+          "name": "Provpunkter: myndighetens svar",
+          "status": "ok",
+          "detail": "21 punkter: 15 stämmer (zon och nivå), varav 1 med appen strängare, 1 kända och daterade avvikelser, 5 vilande · prövat 2026-12-25 11:31Z",
+          "last_modified": null,
+          "url": null,
+          "kind": "upstream",
+          "titel": "Myndighetens svar på provpunkterna",
+          "explain": "Platser där myndigheten själv har svarat på frågan »får man flyga här?« — förbud, tillstånd krävs eller fritt under 120 m — dokumenterade i översynen december 2026. Hemmadriften läser en gång per dygn de publicerade zonfilerna så som appen läser dem och publicerar mätningen; CI mäter aldrig utan visar den publicerade mätningen. Raden prövar att rätt zon och höjd ligger på platsen och att appens nivåtabell ger zonen minst myndighetens nivå. Röd: ett nytt fel — zonen saknas eller har fått en mildare nivå, eller en fri plats täcks av en zon. Gul: en punkt eller ett lager kunde inte prövas, mätningen är äldre än 36 timmar, ofullständig eller saknar landet, en tillfällig zon saknas strax före start, zonen slutar tidigare i filen än hos myndigheten, eller en informationszon saknas. Utgångna svar och passerade omprövningar färgar inte raden: de räknas i raden »Provpunkter att förnya«. Kända avvikelser med datum räknas i texten men färgar inte raden så länge de är som bokfört; blir en värre (zonen försvinner, nivån sjunker eller ett nytt fel) är raden röd. Raden prövar inte texter eller kartbild, öppnar inga issues och skickar inga mejl; måndagsbrevet listar den som andra röda och gula rader."
         }
       ]
     },
@@ -2155,7 +2286,7 @@
         {
           "name": "Feed: dk-primary",
           "status": "ok",
-          "detail": "hämtad 1h sen, 2291 kB",
+          "detail": "hämtad 6h sen, 2291 kB",
           "last_modified": "2026-12-25T04:36:44+00:00",
           "url": "https://pappilappi.com/airspace/dk-primary.geojson?cb=20260604b",
           "kind": "feed",
@@ -2166,7 +2297,7 @@
         {
           "name": "Feed: dk-natur",
           "status": "ok",
-          "detail": "hämtad 1h sen, 728 kB",
+          "detail": "hämtad 6h sen, 728 kB",
           "last_modified": "2026-12-25T04:36:44+00:00",
           "url": "https://pappilappi.com/airspace/dk-natur.geojson?cb=20260904a",
           "kind": "feed",
@@ -2177,7 +2308,7 @@
         {
           "name": "Feed: dk-gul",
           "status": "ok",
-          "detail": "hämtad 1h sen, 59 kB",
+          "detail": "hämtad 6h sen, 59 kB",
           "last_modified": "2026-12-25T04:36:44+00:00",
           "url": "https://pappilappi.com/airspace/dk-gul.geojson?cb=20260815a",
           "kind": "feed",
@@ -2227,6 +2358,16 @@
           "kind": "gist",
           "titel": "Danska flygplatser",
           "explain": "Flygplatslistan bakom kartans flygplats-pins i Danmark (inkl. helikopterplattor), från OurAirports. Hämtas varje månad. Ligger som liten datafil på GitHub (kallas gist) och är live direkt när den uppdateras — appen läser den med några timmars mellanlagring i telefonen."
+        },
+        {
+          "name": "DK: zonkanter mot myndighetens",
+          "status": "info",
+          "detail": "dk-primary: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen · dk-natur: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen",
+          "last_modified": null,
+          "url": "https://pappilappi.com/airspace/dk-primary.geojson",
+          "kind": "upstream",
+          "titel": "Zonernas kant mot myndighetens",
+          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent."
         },
         {
           "name": "DK-ytor burna framåt (saknas hos Trafikstyrelsen)",
@@ -2293,6 +2434,16 @@
           "url": "https://www.naviair.dk",
           "kind": "link",
           "explain": "En officiell länk som visas för piloter i appen. Kontrollen ser att sidan svarar — innehållet bedöms i den månatliga AI-granskningen och de manuella faktakollarna."
+        },
+        {
+          "name": "Provpunkter: myndighetens svar",
+          "status": "ok",
+          "detail": "24 punkter: 13 stämmer (zon och nivå), varav 2 med appen strängare, 9 kända och daterade avvikelser, 2 vilande · prövat 2026-12-25 11:31Z",
+          "last_modified": null,
+          "url": null,
+          "kind": "upstream",
+          "titel": "Myndighetens svar på provpunkterna",
+          "explain": "Platser där myndigheten själv har svarat på frågan »får man flyga här?« — förbud, tillstånd krävs eller fritt under 120 m — dokumenterade i översynen december 2026. Hemmadriften läser en gång per dygn de publicerade zonfilerna så som appen läser dem och publicerar mätningen; CI mäter aldrig utan visar den publicerade mätningen. Raden prövar att rätt zon och höjd ligger på platsen och att appens nivåtabell ger zonen minst myndighetens nivå. Röd: ett nytt fel — zonen saknas eller har fått en mildare nivå, eller en fri plats täcks av en zon. Gul: en punkt eller ett lager kunde inte prövas, mätningen är äldre än 36 timmar, ofullständig eller saknar landet, en tillfällig zon saknas strax före start, zonen slutar tidigare i filen än hos myndigheten, eller en informationszon saknas. Utgångna svar och passerade omprövningar färgar inte raden: de räknas i raden »Provpunkter att förnya«. Kända avvikelser med datum räknas i texten men färgar inte raden så länge de är som bokfört; blir en värre (zonen försvinner, nivån sjunker eller ett nytt fel) är raden röd. Raden prövar inte texter eller kartbild, öppnar inga issues och skickar inga mejl; måndagsbrevet listar den som andra röda och gula rader."
         }
       ]
     },
@@ -2355,13 +2506,13 @@
         {
           "name": "Feed: ro-zones",
           "status": "ok",
-          "detail": "hämtad 1d sen, 858 kB",
-          "last_modified": "2026-12-24T06:17:35+00:00",
+          "detail": "hämtad 4h sen, 891 kB",
+          "last_modified": "2026-12-25T06:41:01+00:00",
           "url": "https://pappilappi.com/airspace/ro-zones.geojson?cb=20260827a",
           "kind": "feed",
           "titel": "Rumäniens drönarzoner",
-          "explain": "Restriktionszoner från flygtrafiktjänsten ROMATSA. Deras server blockerar molnrobotar — hämtas därför från Kristoffers Mac (hemmadriften). Hämtas varje vecka (körs från Kristoffers Mac — Rumänien blockerar molnservrar). Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-31"
+          "explain": "Restriktionszoner från flygtrafiktjänsten ROMATSA och sju områden ur landets flyghandbok. Deras server blockerar molnrobotar — hämtas därför från Kristoffers Mac (hemmadriften). Hämtas varje vecka (körs från Kristoffers Mac — Rumänien blockerar molnservrar). Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
+          "next_due": "2027-01-01"
         },
         {
           "name": "EU-Aerodromes Gist (ro.json)",
@@ -2372,6 +2523,16 @@
           "kind": "gist",
           "titel": "Rumänska flygplatser",
           "explain": "Flygplatslistan bakom kartans flygplats-pins i Rumänien (inkl. helikopterplattor), från OurAirports. Hämtas varje månad. Ligger som liten datafil på GitHub (kallas gist) och är live direkt när den uppdateras — appen läser den med några timmars mellanlagring i telefonen."
+        },
+        {
+          "name": "RO: områden ur flyghandboken (AIP)",
+          "status": "ok",
+          "detail": "7 områden, oförändrade i AIP (kontrollerat 2026-12-25)",
+          "last_modified": null,
+          "url": "https://pappilappi.com/airspace/ro-zones.geojson",
+          "kind": "upstream",
+          "titel": "Rumäniens flyghandbok: har de sju områdena ändrats?",
+          "explain": "Sju områden står i Rumäniens flyghandbok men saknas på myndighetens drönarkarta, så de är avskrivna för hand. Raden blir gul när handboken har skrivits om, i gällande eller nästa utgåva, eller när ett område försvinner. Zonerna ligger kvar tills en människa har läst; rättas i tools/data/ro_aip_zoner.json."
         },
         {
           "name": "RO: zonkanter mot myndighetens",
@@ -2428,6 +2589,16 @@
           "url": "https://www.caa.ro/ro/pages/drone",
           "kind": "link",
           "explain": "En officiell länk som visas för piloter i appen. Kontrollen ser att sidan svarar — innehållet bedöms i den månatliga AI-granskningen och de manuella faktakollarna."
+        },
+        {
+          "name": "Provpunkter: myndighetens svar",
+          "status": "ok",
+          "detail": "20 punkter: 18 stämmer (zon och nivå), varav 1 med appen strängare, 2 kända och daterade avvikelser · 7 håller nu (märkningen kan strykas) · prövat 2026-12-25 11:31Z",
+          "last_modified": null,
+          "url": null,
+          "kind": "upstream",
+          "titel": "Myndighetens svar på provpunkterna",
+          "explain": "Platser där myndigheten själv har svarat på frågan »får man flyga här?« — förbud, tillstånd krävs eller fritt under 120 m — dokumenterade i översynen december 2026. Hemmadriften läser en gång per dygn de publicerade zonfilerna så som appen läser dem och publicerar mätningen; CI mäter aldrig utan visar den publicerade mätningen. Raden prövar att rätt zon och höjd ligger på platsen och att appens nivåtabell ger zonen minst myndighetens nivå. Röd: ett nytt fel — zonen saknas eller har fått en mildare nivå, eller en fri plats täcks av en zon. Gul: en punkt eller ett lager kunde inte prövas, mätningen är äldre än 36 timmar, ofullständig eller saknar landet, en tillfällig zon saknas strax före start, zonen slutar tidigare i filen än hos myndigheten, eller en informationszon saknas. Utgångna svar och passerade omprövningar färgar inte raden: de räknas i raden »Provpunkter att förnya«. Kända avvikelser med datum räknas i texten men färgar inte raden så länge de är som bokfört; blir en värre (zonen försvinner, nivån sjunker eller ett nytt fel) är raden röd. Raden prövar inte texter eller kartbild, öppnar inga issues och skickar inga mejl; måndagsbrevet listar den som andra röda och gula rader."
         }
       ]
     },
@@ -2654,7 +2825,7 @@
         {
           "name": "Feed: de-temporaere_betriebseinschraenkungen",
           "status": "ok",
-          "detail": "data oförändrad sedan 30 min sen, 58 kB",
+          "detail": "data oförändrad sedan 5h sen, 58 kB",
           "last_modified": "2026-12-25T05:49:26+00:00",
           "url": "https://pappilappi.com/airspace/de/temporaere_betriebseinschraenkungen.geojson?cb=20260714a",
           "kind": "feed",
@@ -2930,6 +3101,16 @@
           "explain": "Flygplatslistan bakom kartans flygplats-pins i Tyskland (inkl. helikopterplattor), från OurAirports. Hämtas varje månad. Ligger som liten datafil på GitHub (kallas gist) och är live direkt när den uppdateras — appen läser den med några timmars mellanlagring i telefonen."
         },
         {
+          "name": "DE: zonkanter mot myndighetens",
+          "status": "info",
+          "detail": "natur: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen · natur2000: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen",
+          "last_modified": null,
+          "url": "https://pappilappi.com/airspace/de/natur.geojson",
+          "kind": "upstream",
+          "titel": "Zonernas kant mot myndighetens",
+          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent."
+        },
+        {
           "name": "Uppströms: DFS dipul WFS",
           "status": "ok",
           "detail": "200 OK, ?B",
@@ -2987,8 +3168,8 @@
         },
         {
           "name": "Länk: LBA – Registrierung & Fernpiloten-Zertifikate",
-          "status": "ok",
-          "detail": "200 OK",
+          "status": "warn",
+          "detail": "URLError: timed out (flaky — verifiera i browser)",
           "last_modified": null,
           "url": "https://www.lba.de/DE/Drohnen/Drohnen_node.html",
           "kind": "link",
@@ -3002,6 +3183,16 @@
           "url": "https://droniq.de/drohnenapp-trax",
           "kind": "link",
           "explain": "En officiell länk som visas för piloter i appen. Kontrollen ser att sidan svarar — innehållet bedöms i den månatliga AI-granskningen och de manuella faktakollarna."
+        },
+        {
+          "name": "Provpunkter: myndighetens svar",
+          "status": "ok",
+          "detail": "24 punkter: 21 stämmer (zon och nivå), varav 4 med appen strängare, 3 kända och daterade avvikelser · prövat 2026-12-25 11:31Z",
+          "last_modified": null,
+          "url": null,
+          "kind": "upstream",
+          "titel": "Myndighetens svar på provpunkterna",
+          "explain": "Platser där myndigheten själv har svarat på frågan »får man flyga här?« — förbud, tillstånd krävs eller fritt under 120 m — dokumenterade i översynen december 2026. Hemmadriften läser en gång per dygn de publicerade zonfilerna så som appen läser dem och publicerar mätningen; CI mäter aldrig utan visar den publicerade mätningen. Raden prövar att rätt zon och höjd ligger på platsen och att appens nivåtabell ger zonen minst myndighetens nivå. Röd: ett nytt fel — zonen saknas eller har fått en mildare nivå, eller en fri plats täcks av en zon. Gul: en punkt eller ett lager kunde inte prövas, mätningen är äldre än 36 timmar, ofullständig eller saknar landet, en tillfällig zon saknas strax före start, zonen slutar tidigare i filen än hos myndigheten, eller en informationszon saknas. Utgångna svar och passerade omprövningar färgar inte raden: de räknas i raden »Provpunkter att förnya«. Kända avvikelser med datum räknas i texten men färgar inte raden så länge de är som bokfört; blir en värre (zonen försvinner, nivån sjunker eller ett nytt fel) är raden röd. Raden prövar inte texter eller kartbild, öppnar inga issues och skickar inga mejl; måndagsbrevet listar den som andra röda och gula rader."
         }
       ]
     },
@@ -3063,6 +3254,16 @@
           "explain": "Flygplatslistan bakom kartans flygplats-pins i Spanien (inkl. Kanarieöarna och helikopterplattor), från OurAirports. Hämtas varje månad. Ligger som liten datafil på GitHub (kallas gist) och är live direkt när den uppdateras — appen läser den med några timmars mellanlagring i telefonen."
         },
         {
+          "name": "ES: zonkanter mot myndighetens",
+          "status": "info",
+          "detail": "filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen",
+          "last_modified": null,
+          "url": "https://pappilappi.com/airspace/es-parques.geojson",
+          "kind": "upstream",
+          "titel": "Zonernas kant mot myndighetens",
+          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent."
+        },
+        {
           "name": "Regler (lastVerified)",
           "status": "info",
           "detail": "regler verifierade 22d sedan",
@@ -3107,6 +3308,16 @@
           "url": "https://www.seguridadaerea.gob.es/es/ambitos/drones",
           "kind": "link",
           "explain": "En officiell länk som visas för piloter i appen. Kontrollen ser att sidan svarar — innehållet bedöms i den månatliga AI-granskningen och de manuella faktakollarna."
+        },
+        {
+          "name": "Provpunkter: myndighetens svar",
+          "status": "ok",
+          "detail": "23 punkter: 14 stämmer (zon och nivå), varav 8 med appen strängare, 9 kända och daterade avvikelser · prövat 2026-12-25 11:31Z",
+          "last_modified": null,
+          "url": null,
+          "kind": "upstream",
+          "titel": "Myndighetens svar på provpunkterna",
+          "explain": "Platser där myndigheten själv har svarat på frågan »får man flyga här?« — förbud, tillstånd krävs eller fritt under 120 m — dokumenterade i översynen december 2026. Hemmadriften läser en gång per dygn de publicerade zonfilerna så som appen läser dem och publicerar mätningen; CI mäter aldrig utan visar den publicerade mätningen. Raden prövar att rätt zon och höjd ligger på platsen och att appens nivåtabell ger zonen minst myndighetens nivå. Röd: ett nytt fel — zonen saknas eller har fått en mildare nivå, eller en fri plats täcks av en zon. Gul: en punkt eller ett lager kunde inte prövas, mätningen är äldre än 36 timmar, ofullständig eller saknar landet, en tillfällig zon saknas strax före start, zonen slutar tidigare i filen än hos myndigheten, eller en informationszon saknas. Utgångna svar och passerade omprövningar färgar inte raden: de räknas i raden »Provpunkter att förnya«. Kända avvikelser med datum räknas i texten men färgar inte raden så länge de är som bokfört; blir en värre (zonen försvinner, nivån sjunker eller ett nytt fel) är raden röd. Raden prövar inte texter eller kartbild, öppnar inga issues och skickar inga mejl; måndagsbrevet listar den som andra röda och gula rader."
         }
       ]
     },
@@ -3277,6 +3488,16 @@
           "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34630",
           "kind": "link",
           "explain": "En officiell länk som visas för piloter i appen. Kontrollen ser att sidan svarar — innehållet bedöms i den månatliga AI-granskningen och de manuella faktakollarna."
+        },
+        {
+          "name": "Provpunkter: myndighetens svar",
+          "status": "ok",
+          "detail": "21 punkter: 11 stämmer (zon och nivå), 10 kända och daterade avvikelser · prövat 2026-12-25 11:31Z",
+          "last_modified": null,
+          "url": null,
+          "kind": "upstream",
+          "titel": "Myndighetens svar på provpunkterna",
+          "explain": "Platser där myndigheten själv har svarat på frågan »får man flyga här?« — förbud, tillstånd krävs eller fritt under 120 m — dokumenterade i översynen december 2026. Hemmadriften läser en gång per dygn de publicerade zonfilerna så som appen läser dem och publicerar mätningen; CI mäter aldrig utan visar den publicerade mätningen. Raden prövar att rätt zon och höjd ligger på platsen och att appens nivåtabell ger zonen minst myndighetens nivå. Röd: ett nytt fel — zonen saknas eller har fått en mildare nivå, eller en fri plats täcks av en zon. Gul: en punkt eller ett lager kunde inte prövas, mätningen är äldre än 36 timmar, ofullständig eller saknar landet, en tillfällig zon saknas strax före start, zonen slutar tidigare i filen än hos myndigheten, eller en informationszon saknas. Utgångna svar och passerade omprövningar färgar inte raden: de räknas i raden »Provpunkter att förnya«. Kända avvikelser med datum räknas i texten men färgar inte raden så länge de är som bokfört; blir en värre (zonen försvinner, nivån sjunker eller ett nytt fel) är raden röd. Raden prövar inte texter eller kartbild, öppnar inga issues och skickar inga mejl; måndagsbrevet listar den som andra röda och gula rader."
         }
       ]
     },
@@ -3357,7 +3578,7 @@
         {
           "name": "Feed: fi-primary",
           "status": "ok",
-          "detail": "hämtad 1h sen, 873 kB",
+          "detail": "hämtad 6h sen, 873 kB",
           "last_modified": "2026-12-25T04:51:57+00:00",
           "url": "https://pappilappi.com/airspace/fi-primary.geojson?cb=20260604a",
           "kind": "feed",
@@ -3368,7 +3589,7 @@
         {
           "name": "Feed: fi-natur",
           "status": "ok",
-          "detail": "hämtad 1h sen, 8989 kB",
+          "detail": "hämtad 6h sen, 8989 kB",
           "last_modified": "2026-12-25T04:51:57+00:00",
           "url": "https://pappilappi.com/airspace/fi-natur.geojson?cb=20260802b",
           "kind": "feed",
@@ -3379,7 +3600,7 @@
         {
           "name": "Feed: fi-permanent",
           "status": "ok",
-          "detail": "hämtad 1h sen, 182 kB",
+          "detail": "hämtad 6h sen, 182 kB",
           "last_modified": "2026-12-25T04:51:57+00:00",
           "url": "https://pappilappi.com/airspace/fi-permanent.geojson?cb=20260802a",
           "kind": "feed",
@@ -3390,7 +3611,7 @@
         {
           "name": "Feed: fi-temporary",
           "status": "ok",
-          "detail": "hämtad 1h sen, 284 kB",
+          "detail": "hämtad 6h sen, 284 kB",
           "last_modified": "2026-12-25T04:51:57+00:00",
           "url": "https://pappilappi.com/airspace/fi-temporary.geojson?cb=20260802a",
           "kind": "feed",
@@ -3401,7 +3622,7 @@
         {
           "name": "Feed: fi-advisory",
           "status": "ok",
-          "detail": "hämtad 1h sen, 170 kB",
+          "detail": "hämtad 6h sen, 170 kB",
           "last_modified": "2026-12-25T04:52:01+00:00",
           "url": "https://pappilappi.com/airspace/fi-advisory.geojson?cb=20260907a",
           "kind": "feed",
@@ -3412,12 +3633,22 @@
         {
           "name": "Aerodromes Gist (fi.json)",
           "status": "ok",
-          "detail": "6d sen, 115 fält",
-          "last_modified": "2026-12-18T10:11:10.757016+00:00",
+          "detail": "21 min sen, 115 fält",
+          "last_modified": "2026-12-25T11:14:11.185961+00:00",
           "url": null,
           "kind": "gist",
           "titel": "Finska flygplatser",
           "explain": "Flygplatslistan bakom kartans flygplats-pins i Finland, från OurAirports — plus tornens officiella öppettider ur AIS Finlands flyghandbok för de 19 största flygplatserna. Hämtas varje fredag (tornens öppettider byts alltid på en torsdag — vi hämtar dagen efter). Ligger som liten datafil på GitHub (kallas gist) och är live direkt när den uppdateras — appen läser den med några timmars mellanlagring i telefonen."
+        },
+        {
+          "name": "FI: zonkanter mot myndighetens",
+          "status": "info",
+          "detail": "fi-primary: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen · fi-natur: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen",
+          "last_modified": null,
+          "url": "https://pappilappi.com/airspace/fi-primary.geojson",
+          "kind": "upstream",
+          "titel": "Zonernas kant mot myndighetens",
+          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent."
         },
         {
           "name": "Regler (lastVerified)",
@@ -3464,6 +3695,16 @@
           "url": "https://traficom.fi/fi/miehittamaton-ilmailu/verkkoteoriakoe-toiminnan-alakategoriaan-a1-ja-a3",
           "kind": "link",
           "explain": "En officiell länk som visas för piloter i appen. Kontrollen ser att sidan svarar — innehållet bedöms i den månatliga AI-granskningen och de manuella faktakollarna."
+        },
+        {
+          "name": "Provpunkter: myndighetens svar",
+          "status": "ok",
+          "detail": "24 punkter: 18 stämmer (zon och nivå), varav 1 med appen strängare, 6 kända och daterade avvikelser · prövat 2026-12-25 11:31Z",
+          "last_modified": null,
+          "url": null,
+          "kind": "upstream",
+          "titel": "Myndighetens svar på provpunkterna",
+          "explain": "Platser där myndigheten själv har svarat på frågan »får man flyga här?« — förbud, tillstånd krävs eller fritt under 120 m — dokumenterade i översynen december 2026. Hemmadriften läser en gång per dygn de publicerade zonfilerna så som appen läser dem och publicerar mätningen; CI mäter aldrig utan visar den publicerade mätningen. Raden prövar att rätt zon och höjd ligger på platsen och att appens nivåtabell ger zonen minst myndighetens nivå. Röd: ett nytt fel — zonen saknas eller har fått en mildare nivå, eller en fri plats täcks av en zon. Gul: en punkt eller ett lager kunde inte prövas, mätningen är äldre än 36 timmar, ofullständig eller saknar landet, en tillfällig zon saknas strax före start, zonen slutar tidigare i filen än hos myndigheten, eller en informationszon saknas. Utgångna svar och passerade omprövningar färgar inte raden: de räknas i raden »Provpunkter att förnya«. Kända avvikelser med datum räknas i texten men färgar inte raden så länge de är som bokfört; blir en värre (zonen försvinner, nivån sjunker eller ett nytt fel) är raden röd. Raden prövar inte texter eller kartbild, öppnar inga issues och skickar inga mejl; måndagsbrevet listar den som andra röda och gula rader."
         }
       ]
     },
@@ -3619,7 +3860,7 @@
         {
           "name": "Feed: se-natur",
           "status": "ok",
-          "detail": "hämtad 10h sen, 9986 kB",
+          "detail": "hämtad 16h sen, 9986 kB",
           "last_modified": "2026-12-24T19:30:34+00:00",
           "url": "https://pappilappi.com/airspace/se-natur.geojson?cb=20260809a",
           "kind": "feed",
@@ -3710,6 +3951,16 @@
           "explain": "Tillfälliga ändringar i svenska luftrummet — t.ex. flyguppvisningar och övningar — ur LFV:s officiella supplement. Hämtas dagligen. Hämtas varje dag. Ligger som liten datafil på GitHub (kallas gist) och är live direkt när den uppdateras — appen läser den med några timmars mellanlagring i telefonen."
         },
         {
+          "name": "SE: zonkanter mot myndighetens",
+          "status": "info",
+          "detail": "filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen",
+          "last_modified": null,
+          "url": "https://pappilappi.com/airspace/se-natur.geojson",
+          "kind": "upstream",
+          "titel": "Zonernas kant mot myndighetens",
+          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent."
+        },
+        {
           "name": "Regler (lastVerified)",
           "status": "info",
           "detail": "regler verifierade 22d sedan",
@@ -3754,6 +4005,16 @@
           "url": "https://www.transportstyrelsen.se/sv/luftfart/luftfartyg-och-luftvardighet/dronare/dronarkort-och-utbildning/",
           "kind": "link",
           "explain": "En officiell länk som visas för piloter i appen. Kontrollen ser att sidan svarar — innehållet bedöms i den månatliga AI-granskningen och de manuella faktakollarna."
+        },
+        {
+          "name": "Provpunkter: myndighetens svar",
+          "status": "ok",
+          "detail": "25 punkter: 20 stämmer (zon och nivå), varav 2 med appen strängare, 4 kända och daterade avvikelser, 1 vilande · prövat 2026-12-25 11:31Z",
+          "last_modified": null,
+          "url": null,
+          "kind": "upstream",
+          "titel": "Myndighetens svar på provpunkterna",
+          "explain": "Platser där myndigheten själv har svarat på frågan »får man flyga här?« — förbud, tillstånd krävs eller fritt under 120 m — dokumenterade i översynen december 2026. Hemmadriften läser en gång per dygn de publicerade zonfilerna så som appen läser dem och publicerar mätningen; CI mäter aldrig utan visar den publicerade mätningen. Raden prövar att rätt zon och höjd ligger på platsen och att appens nivåtabell ger zonen minst myndighetens nivå. Röd: ett nytt fel — zonen saknas eller har fått en mildare nivå, eller en fri plats täcks av en zon. Gul: en punkt eller ett lager kunde inte prövas, mätningen är äldre än 36 timmar, ofullständig eller saknar landet, en tillfällig zon saknas strax före start, zonen slutar tidigare i filen än hos myndigheten, eller en informationszon saknas. Utgångna svar och passerade omprövningar färgar inte raden: de räknas i raden »Provpunkter att förnya«. Kända avvikelser med datum räknas i texten men färgar inte raden så länge de är som bokfört; blir en värre (zonen försvinner, nivån sjunker eller ett nytt fel) är raden röd. Raden prövar inte texter eller kartbild, öppnar inga issues och skickar inga mejl; måndagsbrevet listar den som andra röda och gula rader."
         }
       ]
     },
@@ -3831,24 +4092,24 @@
         {
           "name": "Primär (geojson-static)",
           "status": "ok",
-          "detail": "data oförändrad sedan 11h sen, 995 kB",
-          "last_modified": "2026-12-24T18:31:49+00:00",
+          "detail": "data oförändrad sedan 28 min sen, 997 kB",
+          "last_modified": "2026-12-25T11:06:52+00:00",
           "url": "https://pappilappi.com/airspace/no.geojson?v=11",
           "kind": "feed",
           "titel": "Norges flygzoner (kärnan)",
           "explain": "Avinors drönarrestriktioner och kontrollzoner, Försvarets skjutfält och AIP:ns restriktionsområden — zonerna som alltid visas på kartan. Naturzonerna delades ut till en egen fil 2026-08-02 (se nedan). Hämtas varje fredag (flygplatszonerna byts alltid på en torsdag — vi hämtar dagen efter; naturreservaten ändras sällan). Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2027-02-07"
+          "next_due": "2027-02-08"
         },
         {
           "name": "Feed: no-nature",
           "status": "ok",
-          "detail": "data oförändrad sedan 11h sen, 20966 kB",
-          "last_modified": "2026-12-24T18:31:49+00:00",
+          "detail": "data oförändrad sedan 28 min sen, 22899 kB",
+          "last_modified": "2026-12-25T11:06:52+00:00",
           "url": "https://pappilappi.com/airspace/no-nature.geojson?cb=20260802a",
           "kind": "feed",
           "titel": "Naturskyddsområden",
           "explain": "Miljödirektoratets skyddsområden med färdsel-, landnings- eller lågflygningsförbud (~7 000 zoner). Laddas först när piloten zoomar in — vid landsvy visar appen i stället en zooma-in-skylt. Utdelad ur den tidigare hopbakade Norge-filen av prestandaskäl (svagare telefoner). Hämtas varje fredag (flygplatszonerna byts alltid på en torsdag — vi hämtar dagen efter; naturreservaten ändras sällan). Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2027-02-07"
+          "next_due": "2027-02-08"
         },
         {
           "name": "Feed: no-nve-infra",
@@ -3864,13 +4125,13 @@
         {
           "name": "Feed: no-nsm-sensor",
           "status": "ok",
-          "detail": "hämtad 11h sen, 279 kB",
-          "last_modified": "2026-12-24T18:31:49+00:00",
+          "detail": "hämtad 28 min sen, 279 kB",
+          "last_modified": "2026-12-25T11:06:52+00:00",
           "url": "https://pappilappi.com/airspace/no-nsm-sensor.geojson",
           "kind": "feed",
           "titel": "Fotoförbudsområden (NSM)",
           "explain": "Områden där det är förbjudet att fotografera eller filma från luften utan tillstånd från säkerhetsmyndigheten NSM (Nasjonal sikkerhetsmyndighet) — militära anläggningar och andra skyddsvärda objekt. Öppna data från NSM via Geonorge. Listan är inte fullständig: NSM får låta bli att publicera områden av säkerhetsskäl. Hämtas varje fredag. Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2027-02-07"
+          "next_due": "2027-02-08"
         },
         {
           "name": "Aerodromes Gist (no.json)",
@@ -3891,6 +4152,16 @@
           "kind": "upstream",
           "titel": "Norges drönarförbud: har myndighetens karta ändrats?",
           "explain": "Hämtaren jämför varje vecka våra norska zoner med Luftfartstilsynets karta på dronesoner.no. Raden blir gul när något inte stämmer: ett förbud som försvunnit, en zon med annan form eller ett lager som krympt. Zonerna i appen ligger kvar tills en människa har tittat; kvitteras i tools/airspace/no_dronesoner_kvitto.json."
+        },
+        {
+          "name": "NO: zonkanter mot myndighetens",
+          "status": "info",
+          "detail": "no-nve-infra: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen",
+          "last_modified": null,
+          "url": "https://pappilappi.com/airspace/no.geojson",
+          "kind": "upstream",
+          "titel": "Zonernas kant mot myndighetens",
+          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent."
         },
         {
           "name": "Uppströms: Avinor Dronerestriksjonsomraader",
@@ -3982,6 +4253,16 @@
           "url": "https://flydrone.no",
           "kind": "link",
           "explain": "En officiell länk som visas för piloter i appen. Kontrollen ser att sidan svarar — innehållet bedöms i den månatliga AI-granskningen och de manuella faktakollarna."
+        },
+        {
+          "name": "Provpunkter: myndighetens svar",
+          "status": "ok",
+          "detail": "22 punkter: 21 stämmer (zon och nivå), 1 kända och daterade avvikelser · prövat 2026-12-25 11:31Z",
+          "last_modified": null,
+          "url": null,
+          "kind": "upstream",
+          "titel": "Myndighetens svar på provpunkterna",
+          "explain": "Platser där myndigheten själv har svarat på frågan »får man flyga här?« — förbud, tillstånd krävs eller fritt under 120 m — dokumenterade i översynen december 2026. Hemmadriften läser en gång per dygn de publicerade zonfilerna så som appen läser dem och publicerar mätningen; CI mäter aldrig utan visar den publicerade mätningen. Raden prövar att rätt zon och höjd ligger på platsen och att appens nivåtabell ger zonen minst myndighetens nivå. Röd: ett nytt fel — zonen saknas eller har fått en mildare nivå, eller en fri plats täcks av en zon. Gul: en punkt eller ett lager kunde inte prövas, mätningen är äldre än 36 timmar, ofullständig eller saknar landet, en tillfällig zon saknas strax före start, zonen slutar tidigare i filen än hos myndigheten, eller en informationszon saknas. Utgångna svar och passerade omprövningar färgar inte raden: de räknas i raden »Provpunkter att förnya«. Kända avvikelser med datum räknas i texten men färgar inte raden så länge de är som bokfört; blir en värre (zonen försvinner, nivån sjunker eller ett nytt fel) är raden röd. Raden prövar inte texter eller kartbild, öppnar inga issues och skickar inga mejl; måndagsbrevet listar den som andra röda och gula rader."
         }
       ]
     },
@@ -4157,7 +4438,7 @@
         {
           "name": "Primär (geojson-static)",
           "status": "ok",
-          "detail": "data oförändrad sedan 4d sen, 16908 kB",
+          "detail": "data oförändrad sedan 5d sen, 16908 kB",
           "last_modified": "2026-12-20T09:58:20+00:00",
           "url": "https://pappilappi.com/airspace/us.geojson",
           "kind": "feed",
@@ -4168,8 +4449,8 @@
         {
           "name": "Feed: tfrs",
           "status": "ok",
-          "detail": "data oförändrad sedan 2h sen, 358 kB",
-          "last_modified": "2026-12-25T04:19:40+00:00",
+          "detail": "data oförändrad sedan 3h sen, 358 kB",
+          "last_modified": "2026-12-25T08:20:38+00:00",
           "url": "https://pappilappi.com/tfrs/us.geojson",
           "kind": "feed",
           "titel": "Tillfälliga flygförbud (TFR)",
@@ -4190,7 +4471,7 @@
         {
           "name": "Feed: classes",
           "status": "ok",
-          "detail": "data oförändrad sedan 4d sen, 2856 kB",
+          "detail": "data oförändrad sedan 5d sen, 2856 kB",
           "last_modified": "2026-12-20T10:32:26+00:00",
           "url": "https://pappilappi.com/airspace/us-classes.geojson",
           "kind": "feed",
@@ -4201,7 +4482,7 @@
         {
           "name": "Feed: sua",
           "status": "ok",
-          "detail": "data oförändrad sedan 4d sen, 1988 kB",
+          "detail": "data oförändrad sedan 5d sen, 1988 kB",
           "last_modified": "2026-12-20T10:29:31+00:00",
           "url": "https://pappilappi.com/airspace/us-sua.geojson",
           "kind": "feed",
@@ -4212,7 +4493,7 @@
         {
           "name": "Feed: heliports",
           "status": "ok",
-          "detail": "data oförändrad sedan 4d sen, 1804 kB",
+          "detail": "data oförändrad sedan 5d sen, 1804 kB",
           "last_modified": "2026-12-20T10:29:35+00:00",
           "url": "https://pappilappi.com/airspace/us-heliports.geojson",
           "kind": "feed",
@@ -4223,7 +4504,7 @@
         {
           "name": "Feed: dc-sfra",
           "status": "ok",
-          "detail": "data oförändrad sedan 4d sen, 4 kB",
+          "detail": "data oförändrad sedan 5d sen, 4 kB",
           "last_modified": "2026-12-20T10:22:05+00:00",
           "url": "https://pappilappi.com/airspace/us-dc-sfra.geojson",
           "kind": "feed",
@@ -4234,7 +4515,7 @@
         {
           "name": "Feed: nsufr",
           "status": "ok",
-          "detail": "data oförändrad sedan 14h sen, 8 kB",
+          "detail": "data oförändrad sedan 19h sen, 8 kB",
           "last_modified": "2026-12-24T15:43:23+00:00",
           "url": "https://pappilappi.com/airspace/us-nsufr.geojson",
           "kind": "feed",
@@ -4245,7 +4526,7 @@
         {
           "name": "Feed: nsufr-fulltime",
           "status": "ok",
-          "detail": "data oförändrad sedan 14h sen, 2384 kB",
+          "detail": "data oförändrad sedan 19h sen, 2384 kB",
           "last_modified": "2026-12-24T15:43:19+00:00",
           "url": "https://pappilappi.com/airspace/us-nsufr-fulltime.geojson",
           "kind": "feed",
@@ -4256,7 +4537,7 @@
         {
           "name": "Feed: wildlife-refuges",
           "status": "ok",
-          "detail": "data oförändrad sedan 4d sen, 13219 kB",
+          "detail": "data oförändrad sedan 5d sen, 13219 kB",
           "last_modified": "2026-12-20T10:28:35+00:00",
           "url": "https://pappilappi.com/airspace/us-wildlife-refuges.geojson",
           "kind": "feed",
@@ -4267,7 +4548,7 @@
         {
           "name": "Feed: fria",
           "status": "ok",
-          "detail": "data oförändrad sedan 4d sen, 3662 kB",
+          "detail": "data oförändrad sedan 5d sen, 3662 kB",
           "last_modified": "2026-12-20T10:28:48+00:00",
           "url": "https://pappilappi.com/airspace/us-fria.geojson",
           "kind": "feed",
@@ -4278,7 +4559,7 @@
         {
           "name": "Feed: rec-sites",
           "status": "ok",
-          "detail": "data oförändrad sedan 4d sen, 3436 kB",
+          "detail": "data oförändrad sedan 5d sen, 3436 kB",
           "last_modified": "2026-12-20T10:29:01+00:00",
           "url": "https://pappilappi.com/airspace/us-rec-sites.geojson",
           "kind": "feed",
@@ -4289,7 +4570,7 @@
         {
           "name": "Feed: us-wilderness",
           "status": "ok",
-          "detail": "data oförändrad sedan 4d sen, 2823 kB",
+          "detail": "data oförändrad sedan 5d sen, 2823 kB",
           "last_modified": "2026-12-20T10:22:47+00:00",
           "url": "https://pappilappi.com/airspace/us-wilderness.geojson",
           "kind": "feed",
@@ -4311,7 +4592,7 @@
         {
           "name": "Aerodromes Gist (us.json)",
           "status": "ok",
-          "detail": "23h sen, 5162 fält",
+          "detail": "1d sen, 5162 fält",
           "last_modified": "2026-12-24T06:47:56.550173+00:00",
           "url": null,
           "kind": "gist",
@@ -4321,7 +4602,7 @@
         {
           "name": "Flygplatser USA — hela mängden (us-aerodromes.json)",
           "status": "ok",
-          "detail": "23h sen, 19298 fält",
+          "detail": "1d sen, 19298 fält",
           "last_modified": "2026-12-24T06:47:56.550173+00:00",
           "url": "https://pappilappi.com/airspace/us-aerodromes.json",
           "kind": "feed",
@@ -4329,9 +4610,19 @@
           "explain": "Alla USA:s flygplatser bakom kartans flygplats-pins, inklusive de omkring 14 000 privata småfälten, från OurAirports sammanvägt med FAA:s flygplatsregister (NASR). Appen läser den som ett andra steg efter den bundlade delmängden, så småfälten dyker upp strax efter de stora. Hämtas varje fredag (tornens öppettider byts alltid på en torsdag — vi hämtar dagen efter). Ligger som liten datafil på GitHub (kallas gist) och är live direkt när den uppdateras — appen läser den med några timmars mellanlagring i telefonen."
         },
         {
+          "name": "US: zonkanter mot myndighetens",
+          "status": "info",
+          "detail": "us-nsufr-fulltime: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen · us-nsufr: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen · us-sua: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen · us-classes: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen · us-fria: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen · us-rec-sites: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen · us-wildlife-refuges: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen · us-nps: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen",
+          "last_modified": null,
+          "url": "https://pappilappi.com/airspace/us-nsufr-fulltime.geojson",
+          "kind": "upstream",
+          "titel": "Zonernas kant mot myndighetens",
+          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent."
+        },
+        {
           "name": "US TFR: förbud som publicerats med passerat slut",
           "status": "ok",
-          "detail": "28 förbud med slutdatum, inget passerat vid hämtningen 2026-12-25 04:19Z",
+          "detail": "28 förbud med slutdatum, inget passerat vid hämtningen 2026-12-25 08:20Z",
           "last_modified": null,
           "url": "https://pappilappi.com/tfrs/us.geojson",
           "kind": "upstream",
@@ -4402,6 +4693,16 @@
           "url": "https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates",
           "kind": "link",
           "explain": "En officiell länk som visas för piloter i appen. Kontrollen ser att sidan svarar — innehållet bedöms i den månatliga AI-granskningen och de manuella faktakollarna."
+        },
+        {
+          "name": "Provpunkter: myndighetens svar",
+          "status": "ok",
+          "detail": "25 punkter: 17 stämmer (zon och nivå), varav 4 med appen strängare, 7 kända och daterade avvikelser, 1 vilande · prövat 2026-12-25 11:31Z",
+          "last_modified": null,
+          "url": null,
+          "kind": "upstream",
+          "titel": "Myndighetens svar på provpunkterna",
+          "explain": "Platser där myndigheten själv har svarat på frågan »får man flyga här?« — förbud, tillstånd krävs eller fritt under 120 m — dokumenterade i översynen december 2026. Hemmadriften läser en gång per dygn de publicerade zonfilerna så som appen läser dem och publicerar mätningen; CI mäter aldrig utan visar den publicerade mätningen. Raden prövar att rätt zon och höjd ligger på platsen och att appens nivåtabell ger zonen minst myndighetens nivå. Röd: ett nytt fel — zonen saknas eller har fått en mildare nivå, eller en fri plats täcks av en zon. Gul: en punkt eller ett lager kunde inte prövas, mätningen är äldre än 36 timmar, ofullständig eller saknar landet, en tillfällig zon saknas strax före start, zonen slutar tidigare i filen än hos myndigheten, eller en informationszon saknas. Utgångna svar och passerade omprövningar färgar inte raden: de räknas i raden »Provpunkter att förnya«. Kända avvikelser med datum räknas i texten men färgar inte raden så länge de är som bokfört; blir en värre (zonen försvinner, nivån sjunker eller ett nytt fel) är raden röd. Raden prövar inte texter eller kartbild, öppnar inga issues och skickar inga mejl; måndagsbrevet listar den som andra röda och gula rader."
         }
       ]
     },
@@ -4495,7 +4796,7 @@
         {
           "name": "NOTAMs Gist (FIR-based)",
           "status": "ok",
-          "detail": "20 min sen, 4324 NOTAMs, max cirkel 60 NM, 31 GNSS-områden i egen kanal, 142 restriktioner utan plats i texten (ritas inte), 0 med radie som inte gick att läsa",
+          "detail": "5h sen, 4324 NOTAMs, max cirkel 60 NM, 31 GNSS-områden i egen kanal, 142 restriktioner utan plats i texten (ritas inte), 0 med radie som inte gick att läsa",
           "last_modified": "2026-12-25T05:57:22.617059+00:00",
           "url": null,
           "kind": "gist",
@@ -4560,8 +4861,8 @@
         {
           "name": "cell-endpoint es/NL",
           "status": "ok",
-          "detail": "18 min sen, 7 kB",
-          "last_modified": "2026-12-25T05:58:35+00:00",
+          "detail": "4h sen, 7 kB",
+          "last_modified": "2026-12-25T07:25:19+00:00",
           "url": null,
           "kind": "other"
         },
@@ -4581,7 +4882,7 @@
         {
           "name": "Flippkön",
           "status": "ok",
-          "detail": "kön är tom — inga flippar väntar · asc_versions.json skriven 2026-12-24 (1 d sedan)",
+          "detail": "kön är tom — inga flippar väntar · asc_versions.json skriven 2026-12-25 (0 d sedan)",
           "last_modified": null,
           "url": "https://pappilappi.com/status/asc_versions.json",
           "kind": "rules",
@@ -4611,7 +4912,7 @@
         {
           "name": "Veckoräkningen (feed_counts)",
           "status": "info",
-          "detail": "82 flöden · senaste veckopunkten 2026-12-24 (2026-W52), 1 d sedan",
+          "detail": "82 flöden · senaste veckopunkten 2026-12-25 (2026-W52), 0 d sedan",
           "last_modified": null,
           "url": null,
           "kind": "other",
@@ -4651,8 +4952,8 @@
         {
           "name": "Hemmadriftens puls",
           "status": "ok",
-          "detail": "senaste körning 10h sen (1 pipelines körda)",
-          "last_modified": "2026-12-24T19:30:39.347896+00:00",
+          "detail": "senaste körning 4h sen (1 pipelines körda)",
+          "last_modified": "2026-12-25T06:41:03.995151+00:00",
           "url": "https://pappilappi.com/status/hemmadrift_heartbeat.json",
           "kind": "other",
           "titel": "Hemmadriftens puls",
@@ -4661,8 +4962,8 @@
         {
           "name": "Hemmadriftens kod",
           "status": "ok",
-          "detail": "körde 2ac412b7 från 2026-12-24; main har 10 nyare steg, det första för 11 h sedan — tas vid nästa körning",
-          "last_modified": "2026-12-24T19:46:05+01:00",
+          "detail": "körde cad51940 från 2026-12-25; main har 1 nyare steg, det första för 0 h sedan — tas vid nästa körning",
+          "last_modified": "2026-12-25T06:28:34+00:00",
           "url": "https://pappilappi.com/status/hemmadrift_heartbeat.json",
           "kind": "other",
           "titel": "Hemmadriftens kod",
@@ -4671,8 +4972,8 @@
         {
           "name": "Förvaltningsrutinens puls",
           "status": "ok",
-          "detail": "senaste avslutade körning 23h sen, 50 beslut väntar på Kristoffer",
-          "last_modified": "2026-12-24T06:50:00+00:00",
+          "detail": "senaste avslutade körning 5h sen, 51 beslut väntar på Kristoffer",
+          "last_modified": "2026-12-25T05:55:00+00:00",
           "url": "https://pappilappi.com/status/hemmadrift_heartbeat.json",
           "kind": "other",
           "titel": "Förvaltningsrutinens puls",
@@ -4681,8 +4982,8 @@
         {
           "name": "Sajtens publicering",
           "status": "ok",
-          "detail": "publicering på väg ut — det senaste i repot är 0 min gammalt, sajten visar läget från för 26 min sedan · 60 senaste publiceringarna (1,0 d): ingen föll · självläkningen påslagen",
-          "last_modified": "2026-12-25T05:51:08+00:00",
+          "detail": "allt i repot är publicerat — senaste publiceringen blev klar för 19 min sedan · 60 senaste publiceringarna (1,0 d): ingen föll · självläkningen påslagen",
+          "last_modified": "2026-12-25T11:11:47+00:00",
           "url": "https://github.com/KodKust/pappilappi.com/actions",
           "kind": "other",
           "titel": "Sajtens publicering",
@@ -4711,7 +5012,7 @@
         {
           "name": "SI-bebyggelsen",
           "status": "ok",
-          "detail": "87 kartrutor, 28426 ytor publicerade (RABA_2026_10_31.zip)",
+          "detail": "87 kartrutor, 28442 ytor publicerade (RABA_2026_11_30.zip)",
           "last_modified": null,
           "url": null,
           "kind": "other",
@@ -4791,7 +5092,7 @@
         {
           "name": "zone-claims-register",
           "status": "warn",
-          "detail": "305 claims · 133/154 nycklar med kvitto · 42 enforced · 169 regelrader vaktade (snitt 503 tecken) · 49 låsta mot återfall · 8 claims förfallna för omprövning: ZC-US-002, ZC-IE-010, ZC-EE-312, ZC-SK-318",
+          "detail": "307 claims · 133/154 nycklar med kvitto · 42 enforced · 174 regelrader vaktade (snitt 515 tecken) · 49 låsta mot återfall · 8 claims förfallna för omprövning: ZC-US-002, ZC-IE-010, ZC-EE-312, ZC-SK-318",
           "last_modified": null,
           "url": null,
           "kind": "other",
@@ -4800,8 +5101,8 @@
         },
         {
           "name": "FI AIP↔API-korsläsningen",
-          "status": "warn",
-          "detail": "inga nya avvikelser (stående skuld 87). mätt mot AIP 007/2026 (index) · AIP 164 bas-ID · API 151 · utgångna i appen 8 · saknas i appen 21 · geometriavvikelser 2. publicerad AIP-utgåva: fi-permanent: 007/2026 (index) · ⚠ fi-efr-static: byggd ur 006/2026, som gick ur kraft 2026-12-24 — hämtningen har inte gått sedan dess",
+          "status": "ok",
+          "detail": "inga nya avvikelser (stående skuld 87). mätt mot AIP 007/2026 (index) · AIP 164 bas-ID · API 151 · utgångna i appen 8 · saknas i appen 21 · geometriavvikelser 2. publicerad AIP-utgåva: fi-permanent: 007/2026 (index) · fi-efr-static: 007/2026 (index)",
           "last_modified": null,
           "url": "https://eservices.traficom.fi/Ilmatilasovellus/api/permanent-reservations?lang=fi",
           "kind": "upstream",
@@ -4810,8 +5111,8 @@
         },
         {
           "name": "AIP-utgåvor (publicerade filer)",
-          "status": "warn",
-          "detail": "7/9 filer på gällande utgåva. fi-efr-static: byggd ur 006/2026, som gick ur kraft 2026-12-24 — hämtningen har inte gått sedan dess (sedan 2026-12-24, 1 d); fi-tower-hours: byggd ur 006/2026, som gick ur kraft 2026-12-24 — hämtningen har inte gått sedan dess (sedan 2026-12-24, 1 d)",
+          "status": "ok",
+          "detail": "9/9 filer på gällande utgåva: fi-permanent 007/2026 (index) · fi-efr-static 007/2026 (index) · fi-tower-hours 007/2026 (index) · fi-advisory 007/2026 (index) · sk-zones 12/26 (index) · sk-zones (ENR 5.5) 12/26 (index) · sk-reservations 12/26 (index) · is-zones 11/2026 (index) · se-heliports-aip 7/2026 (index)",
           "last_modified": null,
           "url": null,
           "kind": "upstream",
@@ -4851,7 +5152,7 @@
         {
           "name": "zontextregistret",
           "status": "warn",
-          "detail": "8 claims förfallna för omprövning: ZC-EE-312, ZC-FI-354, ZC-IE-010, ZC-SK-318, ZC-SK-319 … · 72 claims prövade FÖRE en källändring: främst EU-EASA-EAR-SERA (17), NL-IENW-ED269 (8), SI-CAA-GEOZONE-EN (8), NL-WHERE (7) · 44 claims på källor som blivit onåbara: ZC-EE-301, ZC-EE-302, ZC-EE-304, ZC-EE-305, ZC-EE-306 … · 305 claims · 120/154 gist-nycklar täckta · enforced 42 · ADVISORY_NOT_LAW:6 CONTRADICTED:13 NO_OFFICIAL_SUPPORT:16 OUTDATED:1 PARTIAL:58 VERIFIED:211 · källkoppling når 255/305 claims (3 källor bevakade på annat håll, 6 runnerblockerade accepterade blint), 31 på källor utan baslinjepost (US-LAANC (6), US-FAA-UASFM (5), US-FAA-TFR (5), US-FAA-UASFM-FAQ (3)), 4 utan sourceIds trots status som kräver källa",
+          "detail": "8 claims förfallna för omprövning: ZC-EE-312, ZC-FI-354, ZC-IE-010, ZC-SK-318, ZC-SK-319 … · 72 claims prövade FÖRE en källändring: främst EU-EASA-EAR-SERA (17), NL-IENW-ED269 (8), SI-CAA-GEOZONE-EN (8), NL-WHERE (7) · 44 claims på källor som blivit onåbara: ZC-EE-301, ZC-EE-302, ZC-EE-304, ZC-EE-305, ZC-EE-306 … · 307 claims · 120/154 gist-nycklar täckta · enforced 42 · ADVISORY_NOT_LAW:6 CONTRADICTED:13 NO_OFFICIAL_SUPPORT:16 OUTDATED:1 PARTIAL:58 VERIFIED:213 · källkoppling når 257/307 claims (3 källor bevakade på annat håll, 6 runnerblockerade accepterade blint), 31 på källor utan baslinjepost (US-LAANC (6), US-FAA-UASFM (5), US-FAA-TFR (5), US-FAA-UASFM-FAQ (3)), 4 utan sourceIds trots status som kräver källa",
           "last_modified": null,
           "url": null,
           "kind": "other",
@@ -4931,6 +5232,61 @@
       ]
     },
     {
+      "title": "Skydd mot det vi inte ser",
+      "checks": [
+        {
+          "name": "Myndighetens lager mot appens (S7)",
+          "status": "ok",
+          "detail": "inga nya eller försvunna lager · 19 länder, 26 listor, 333 poster hos myndigheterna; 27 kända luckor och 7 obedömda lager visas inte (oversyn/rapporter/LAGER_VI_SAKNAR.md); svarar inte just nu (gult efter 14 dygn): lu-ed269 (RuntimeError: URLError: <urlopen error timed out>; sedan 2026-12-25); pt-ed269 (RuntimeError: HTTP 403; sedan 2026-12-25); mätt 2026-12-25 (mätt nu)",
+          "last_modified": null,
+          "url": "https://pappilappi.com/status/skydd_lagerlista.json",
+          "kind": "other",
+          "titel": "Myndighetens lager mot appens (S7)",
+          "explain": "Myndighetens lista över kartlager och zontyper jämförs med appens. Varje lager står som »visas« eller »visas inte, därför att …« i tools/data/lagerlista.json. Gul rad: myndigheten har ett nytt lager, ett lager har försvunnit, eller listan har inte kunnat läsas på två veckor. Mäts en gång i veckan, av hemmadriften."
+        },
+        {
+          "name": "Okänt innehåll och standardvärden (S3)",
+          "status": "warn",
+          "detail": "NOTAM ritade större än texten säger: 5 (FR 3, övrigt (EP) 1, övrigt (OM) 1) · NOTAM med standardradien 5 NM utan stöd i Q-raden eller texten: 96 (US 65, övrigt (LI) 14, FR 5, CH 4, övrigt (MM) 3, DK 2, ES 1, övrigt (EP) 1) · 4324 NOTAM prövade (notams.json 2026-12-25T05:57) · NYTT i filerna (10): DK dk-gul.geojson: nytt fält »end_time«; DK dk-gul.geojson: nytt fält »start_time«; DK dk-gul.geojson: nytt fält »uom«; DK dk-gul.geojson: nytt fält »upperLimit«; DK dk-gul.geojson: nytt värde i »Status«: AWARENESS; DK dk-gul.geojson: nytt värde i »type«: AWARENESS … · hämtarnas räknare över noll (syns, gulnar bara om de växer): FR fr-drones.geojson raw_zone_counts.FR_UNKNOWN=532, FI fi-natur.geojson duplicate_identifiers_dropped=321, FR fr-drones.geojson output_tiles_per_class.FR_UNKNOWN=55, SK sk-reservations.geojson excluded=16, NL nl-ed269.geojson excluded=12, SK sk-reservations.geojson skipped_covered=5 · 80 filer i 19 länder mätta 2026-12-25 · Gör så här: pröva att appen tolkar det nya rätt, och kvittera en post i taget: python3 -m tools.okant_innehall --kvittera FIL:FÄLT (--lista visar nycklarna), checka in tools/data/okant_baslinje.json.",
+          "last_modified": null,
+          "url": "https://pappilappi.com/status/skydd_okant_filer.json",
+          "kind": "other",
+          "titel": "Okänt innehåll och standardvärden (S3)",
+          "explain": "De publicerade filerna jämförs med en incheckad baslinje: nya fältnamn, nya datumfält och nya värden i fält som styr zonens färg syns här i stället för att tyst kastas (id-fält räknas inte). NOTAM som ritas mindre än texten säger räknas också, och raden gulnar när ett sådant fall är nytt eller gäller ett förbud eller en restriktion."
+        },
+        {
+          "name": "Myndighetens publicering → oss (S4)",
+          "status": "ok",
+          "detail": "i fas: AT Austro Control, fullständig fil: publicerad 2026-11-27, hämtad 2026-12-25; AT Austro Control, tillfälliga zoner: publicerad 2026-12-22, hämtad 2026-12-25, varsel 80 h; SK NSAT zonfil: publicerad 2026-11-19, hämtad 2026-12-25; IE IAA zonfil: publicerad 2026-12-22, hämtad 2026-12-25; US FAA, stående säkerhetsförbud (gällande och kommande): publicerad 2026-12-22, hämtad 2026-12-24, 2240 förbud jämförda id för id (1 utan användbar geometri hoppas över, som hämtaren gör: 20241015-DOD-Edwards AFB-Installation 1) · 4 åldersgränser över 90 d eller 3× kadensen (raden står grön så länge, röd först efter tre gånger): de-full 120 d, de-full 180 d, nl-ed269 200 d, si-aviation 180 d",
+          "last_modified": null,
+          "url": "https://pappilappi.com/status/skydd_publiceringstid.json",
+          "kind": "other",
+          "titel": "Myndighetens publicering → oss (S4)",
+          "explain": "Hur länge det tar från att myndigheten publicerar till att appen har det, jämfört med hur kort varsel källan ger, och om en zon som redan gäller saknas hos oss (AT, SK, IE och USA). Visar också åldersgränser som är så långa att en rad kan stå grön i månader."
+        },
+        {
+          "name": "Kommande lagändringar (S6)",
+          "status": "ok",
+          "detail": "DK Ny drönarförordning BEK 1025/2026: gäller 2027-01-01 (om 7 dagar), utkast: tools/dk_bek1025.py + apprevision/forvaltning_daglig/UTKAST_DK_BEK1025_nyar_2026-12-21.md · NL Vadehavet: ny art. 6a förbjuder obemannad flygning upp till 450 m över: gäller 2027-01-01 (om 7 dagar), inget att ändra i appen: appen ritar redan zonen 8.1 Millieubeschermingsgebied Waddenzee som förbjuden, 0–457 m, »Vluchten in de OPEN categorie zijn hier niet toegestaan« (airspace/nl-ed269.geojson, läst 2026-12-25), och ministeriets zonfil gäller t.o.m. 2027-12-31 · SE Färnebofjärden: översynen räknade 1/1 som start för förbudet att flyga: gäller 2027-01-01 (om 7 dagar), inget att ändra i appen: enligt NFS 2014:16 3 § 11–12 är start, landning och flygning närmare marken än 300 m förbjudna i hela parken hela året, och regeltexten SE:SE_NP säger redan »hela året« (assets/airspace_rules.json, läst 2026-12-25). Perioden 1/1–31/7 hör till 3 § 16, tillträdesförbudet i skyltade områden, som återkommer varje år · AT Salzburg: Nationalparkgesetz 2014 § 6 nämner drönare uttryckligen (LGB: gäller 2027-01-01 (om 7 dagar), inget att ändra i appen: appen ritar inga nationalparker i AT (det gör inte Austro Control heller) och säger att ytterligare begränsningar gäller; tydligare regeltext föreslås i AT.md fynd 7 · AT LO R 19 Vorarlberg: »Betrieb von unbemannten Luftfahrzeugen ist verbot: gäller 2027-01-15 (om 21 dagar), utkast: tools/data/at_aip_sup.json#LOR19 · 11 rader; senare än 60 dagar: DK 2027-07-01",
+          "last_modified": null,
+          "url": null,
+          "kind": "other",
+          "titel": "Kommande lagändringar (S6)",
+          "explain": "Lag- och regeländringar som gäller inom 60 dagar, och om det finns ett utkast. Läses ur tabellen Lagkalender i docs/FORFALLOKALENDER.md."
+        },
+        {
+          "name": "dronekoll.com: avstängda översättningar (S8)",
+          "status": "ok",
+          "detail": "alla översättningar aktiva · 55 länder × 27 språk, 1430 celler, mätt 2026-12-25T11:31",
+          "last_modified": null,
+          "url": "https://pappilappi.com/status/skydd_dronekoll_celler.json",
+          "kind": "other",
+          "titel": "dronekoll.com: avstängda översättningar (S8)",
+          "explain": "Hur många länders texter på dronekoll.com som är avstängda för att översättningen är för gammal, eller som saknas. Mäts en gång per dygn, av hemmadriften."
+        }
+      ]
+    },
+    {
       "title": "Baskarta (tile-källor ur countries.json mapTiles)",
       "checks": [
         {
@@ -4982,6 +5338,21 @@
           "kind": "upstream",
           "titel": "Baskarta: satellit (Esri World Imagery)",
           "explain": "Själva bakgrundskartan som appen ritar överläggen på. Vakten hämtar en riktig kartruta och kräver en bild — inte en vattenstämpel eller ett nyckelkrav. Fäller den ser användarna en förstörd karta (som CARTO:s \"API KEY REQUIRED\" 2026-09-03); adresserna byts i countries.json (Gist) utan app-release."
+        }
+      ]
+    },
+    {
+      "title": "Provpunkter att förnya",
+      "checks": [
+        {
+          "name": "Provpunkter att förnya",
+          "status": "ok",
+          "detail": "0 — inga provpunkter att förnya",
+          "last_modified": null,
+          "url": null,
+          "kind": "other",
+          "titel": "Provpunkter att förnya",
+          "explain": "Provpunkterna är platser där vi vet vad myndigheten säger. Ett sådant svar gäller en viss tid, och efter en tid ska det prövas om. Raden räknar de punkter som väntar på det. Grön: allt är förnyat i tid, eller inget har väntat mer än 30 dagar. Gul: något har väntat mer än 30 dagar — pröva punkten mot myndigheten igen och skriv in det nya svaret."
         }
       ]
     }
@@ -5067,8 +5438,8 @@
   "flippko": {
     "matbar": true,
     "status": "ok",
-    "detalj": "kön är tom — inga flippar väntar · asc_versions.json skriven 2026-12-24 (1 d sedan)",
-    "asc_alder_dygn": 1,
+    "detalj": "kön är tom — inga flippar väntar · asc_versions.json skriven 2026-12-25 (0 d sedan)",
+    "asc_alder_dygn": 0,
     "antal": 0,
     "nyckel": "e3b0c44298fc1c14",
     "titel": "🕰️ Flippkön: 0 försenade",
@@ -5082,5 +5453,282 @@
     "nyckel": "e3b0c44298fc1c14",
     "titel": "📖 AIP-vakten: 0 larm",
     "larm": []
+  },
+  "provpunkter": {
+    "tid": "2026-12-25T11:31:57.747401+00:00",
+    "matt": "2026-12-25T11:32:53.619520+00:00",
+    "punktfil_sha": "2d7c5746a4114159",
+    "kod_sha": "405114deafc2458e",
+    "countries_kalla": "gisten",
+    "ej_provade": 0,
+    "inte_ateranvandbar": null,
+    "lander": {
+      "AT": {
+        "status": "ok",
+        "detalj": "21 punkter: 15 stämmer (zon och nivå), varav 1 med appen strängare, 1 kända och daterade avvikelser, 5 vilande",
+        "rakna": {
+          "gron": 15,
+          "gul": 0,
+          "rod": 0,
+          "vilande": 5,
+          "kand": 1,
+          "fornya": 0
+        },
+        "fel_lager": [],
+        "fornya": []
+      },
+      "CH": {
+        "status": "ok",
+        "detalj": "22 punkter: 20 stämmer (zon och nivå), varav 1 med appen strängare, 1 kända och daterade avvikelser, 1 vilande",
+        "rakna": {
+          "gron": 20,
+          "gul": 0,
+          "rod": 0,
+          "vilande": 1,
+          "kand": 1,
+          "fornya": 0
+        },
+        "fel_lager": [],
+        "fornya": []
+      },
+      "DE": {
+        "status": "ok",
+        "detalj": "24 punkter: 21 stämmer (zon och nivå), varav 4 med appen strängare, 3 kända och daterade avvikelser",
+        "rakna": {
+          "gron": 21,
+          "gul": 0,
+          "rod": 0,
+          "vilande": 0,
+          "kand": 3,
+          "fornya": 0
+        },
+        "fel_lager": [],
+        "fornya": []
+      },
+      "DK": {
+        "status": "ok",
+        "detalj": "24 punkter: 13 stämmer (zon och nivå), varav 2 med appen strängare, 9 kända och daterade avvikelser, 2 vilande",
+        "rakna": {
+          "gron": 13,
+          "gul": 0,
+          "rod": 0,
+          "vilande": 2,
+          "kand": 9,
+          "fornya": 0
+        },
+        "fel_lager": [],
+        "fornya": []
+      },
+      "EE": {
+        "status": "ok",
+        "detalj": "22 punkter: 17 stämmer (zon och nivå), varav 5 med appen strängare, 5 kända och daterade avvikelser",
+        "rakna": {
+          "gron": 17,
+          "gul": 0,
+          "rod": 0,
+          "vilande": 0,
+          "kand": 5,
+          "fornya": 0
+        },
+        "fel_lager": [],
+        "fornya": []
+      },
+      "ES": {
+        "status": "ok",
+        "detalj": "23 punkter: 14 stämmer (zon och nivå), varav 8 med appen strängare, 9 kända och daterade avvikelser",
+        "rakna": {
+          "gron": 14,
+          "gul": 0,
+          "rod": 0,
+          "vilande": 0,
+          "kand": 9,
+          "fornya": 0
+        },
+        "fel_lager": [],
+        "fornya": []
+      },
+      "FI": {
+        "status": "ok",
+        "detalj": "24 punkter: 18 stämmer (zon och nivå), varav 1 med appen strängare, 6 kända och daterade avvikelser",
+        "rakna": {
+          "gron": 18,
+          "gul": 0,
+          "rod": 0,
+          "vilande": 0,
+          "kand": 6,
+          "fornya": 0
+        },
+        "fel_lager": [],
+        "fornya": []
+      },
+      "FR": {
+        "status": "ok",
+        "detalj": "21 punkter: 11 stämmer (zon och nivå), 10 kända och daterade avvikelser",
+        "rakna": {
+          "gron": 11,
+          "gul": 0,
+          "rod": 0,
+          "vilande": 0,
+          "kand": 10,
+          "fornya": 0
+        },
+        "fel_lager": [],
+        "fornya": []
+      },
+      "IE": {
+        "status": "ok",
+        "detalj": "23 punkter: 22 stämmer (zon och nivå), varav 17 med appen strängare, 1 kända och daterade avvikelser",
+        "rakna": {
+          "gron": 22,
+          "gul": 0,
+          "rod": 0,
+          "vilande": 0,
+          "kand": 1,
+          "fornya": 0
+        },
+        "fel_lager": [],
+        "fornya": []
+      },
+      "IS": {
+        "status": "ok",
+        "detalj": "22 punkter: 13 stämmer (zon och nivå), 2 kända och daterade avvikelser, 7 vilande · 1 håller nu (märkningen kan strykas)",
+        "rakna": {
+          "gron": 13,
+          "gul": 0,
+          "rod": 0,
+          "vilande": 7,
+          "kand": 2,
+          "fornya": 0
+        },
+        "fel_lager": [],
+        "fornya": []
+      },
+      "LU": {
+        "status": "ok",
+        "detalj": "18 punkter: 18 stämmer (zon och nivå), varav 2 med appen strängare",
+        "rakna": {
+          "gron": 18,
+          "gul": 0,
+          "rod": 0,
+          "vilande": 0,
+          "kand": 0,
+          "fornya": 0
+        },
+        "fel_lager": [],
+        "fornya": []
+      },
+      "NL": {
+        "status": "ok",
+        "detalj": "25 punkter: 20 stämmer (zon och nivå), varav 1 med appen strängare, 3 kända och daterade avvikelser, 2 vilande",
+        "rakna": {
+          "gron": 20,
+          "gul": 0,
+          "rod": 0,
+          "vilande": 2,
+          "kand": 3,
+          "fornya": 0
+        },
+        "fel_lager": [],
+        "fornya": []
+      },
+      "NO": {
+        "status": "ok",
+        "detalj": "22 punkter: 21 stämmer (zon och nivå), 1 kända och daterade avvikelser",
+        "rakna": {
+          "gron": 21,
+          "gul": 0,
+          "rod": 0,
+          "vilande": 0,
+          "kand": 1,
+          "fornya": 0
+        },
+        "fel_lager": [],
+        "fornya": []
+      },
+      "PT": {
+        "status": "ok",
+        "detalj": "17 punkter: 14 stämmer (zon och nivå), varav 4 med appen strängare, 2 kända och daterade avvikelser, 1 vilande",
+        "rakna": {
+          "gron": 14,
+          "gul": 0,
+          "rod": 0,
+          "vilande": 1,
+          "kand": 2,
+          "fornya": 0
+        },
+        "fel_lager": [],
+        "fornya": []
+      },
+      "RO": {
+        "status": "ok",
+        "detalj": "20 punkter: 18 stämmer (zon och nivå), varav 1 med appen strängare, 2 kända och daterade avvikelser · 7 håller nu (märkningen kan strykas)",
+        "rakna": {
+          "gron": 18,
+          "gul": 0,
+          "rod": 0,
+          "vilande": 0,
+          "kand": 2,
+          "fornya": 0
+        },
+        "fel_lager": [],
+        "fornya": []
+      },
+      "SE": {
+        "status": "ok",
+        "detalj": "25 punkter: 20 stämmer (zon och nivå), varav 2 med appen strängare, 4 kända och daterade avvikelser, 1 vilande",
+        "rakna": {
+          "gron": 20,
+          "gul": 0,
+          "rod": 0,
+          "vilande": 1,
+          "kand": 4,
+          "fornya": 0
+        },
+        "fel_lager": [],
+        "fornya": []
+      },
+      "SI": {
+        "status": "ok",
+        "detalj": "23 punkter: 14 stämmer (zon och nivå), varav 1 med appen strängare, 9 kända och daterade avvikelser · 1 håller nu (märkningen kan strykas)",
+        "rakna": {
+          "gron": 14,
+          "gul": 0,
+          "rod": 0,
+          "vilande": 0,
+          "kand": 9,
+          "fornya": 0
+        },
+        "fel_lager": [],
+        "fornya": []
+      },
+      "SK": {
+        "status": "ok",
+        "detalj": "21 punkter: 18 stämmer (zon och nivå), varav 2 med appen strängare, 3 kända och daterade avvikelser",
+        "rakna": {
+          "gron": 18,
+          "gul": 0,
+          "rod": 0,
+          "vilande": 0,
+          "kand": 3,
+          "fornya": 0
+        },
+        "fel_lager": [],
+        "fornya": []
+      },
+      "US": {
+        "status": "ok",
+        "detalj": "25 punkter: 17 stämmer (zon och nivå), varav 4 med appen strängare, 7 kända och daterade avvikelser, 1 vilande",
+        "rakna": {
+          "gron": 17,
+          "gul": 0,
+          "rod": 0,
+          "vilande": 1,
+          "kand": 7,
+          "fornya": 0
+        },
+        "fel_lager": [],
+        "fornya": []
+      }
+    }
   }
 }
