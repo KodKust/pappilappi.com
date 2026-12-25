@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-24T14:17:05+00:00",
+  "generated": "2026-12-25T06:43:32+00:00",
   "site": "dronekoll",
   "windows": {
     "7d": {
-      "start": "2026-12-17",
-      "end": "2026-12-24",
-      "visitors": 119,
-      "events_total": 4,
+      "start": "2026-12-18",
+      "end": "2026-12-25",
+      "visitors": 116,
+      "events_total": 5,
       "clicks": {
         "ios": 0,
         "android": 1
@@ -28,14 +28,14 @@
         {
           "code": "US",
           "name": "United States",
-          "count": 26,
+          "count": 22,
           "ios": 0,
           "android": 0
         },
         {
           "code": "DE",
           "name": "Germany",
-          "count": 19,
+          "count": 18,
           "ios": 0,
           "android": 0
         },
@@ -64,96 +64,56 @@
       "sources": [
         {
           "name": "(direkt)",
-          "count": 40,
+          "count": 39,
           "kind": "other"
         },
         {
           "name": "www.bing.com",
-          "count": 26,
+          "count": 23,
           "kind": "link"
         },
         {
           "name": "duckduckgo.com",
-          "count": 15,
+          "count": 16,
           "kind": "link"
         },
         {
           "name": "Google",
-          "count": 8,
+          "count": 7,
           "kind": "search"
         },
         {
-          "name": "App",
-          "count": 2,
-          "kind": "campaign"
+          "name": "www.ecosia.org",
+          "count": 3,
+          "kind": "link"
         }
       ],
       "systems": [
         {
           "name": "Windows",
-          "count": 61
+          "count": 53
+        },
+        {
+          "name": "iOS",
+          "count": 27
         },
         {
           "name": "Android",
           "count": 24
         },
         {
-          "name": "iOS",
-          "count": 23
+          "name": "macOS",
+          "count": 8
         },
         {
           "name": "Linux",
-          "count": 7
-        },
-        {
-          "name": "macOS",
-          "count": 7
+          "count": 5
         }
       ],
       "daily": [
         {
-          "day": "2026-12-17",
-          "visitors": 12,
-          "ios": 0,
-          "android": 0,
-          "countries": [
-            {
-              "code": "US",
-              "name": "United States",
-              "count": 4
-            },
-            {
-              "code": "DE",
-              "name": "Germany",
-              "count": 2
-            },
-            {
-              "code": "ES",
-              "name": "Spain",
-              "count": 2
-            }
-          ],
-          "sources": [
-            {
-              "name": "(direkt)",
-              "count": 6,
-              "kind": "other"
-            },
-            {
-              "name": "www.bing.com",
-              "count": 3,
-              "kind": "link"
-            },
-            {
-              "name": "Google",
-              "count": 1,
-              "kind": "search"
-            }
-          ]
-        },
-        {
           "day": "2026-12-18",
-          "visitors": 20,
+          "visitors": 19,
           "ios": 0,
           "android": 0,
           "countries": [
@@ -393,41 +353,93 @@
         },
         {
           "day": "2026-12-24",
-          "visitors": 0,
+          "visitors": 8,
           "ios": 0,
           "android": 0,
-          "countries": [],
-          "sources": []
+          "countries": [
+            {
+              "code": "ES",
+              "name": "Spain",
+              "count": 2
+            },
+            {
+              "code": "US",
+              "name": "United States",
+              "count": 2
+            },
+            {
+              "code": "CZ",
+              "name": "Czechia",
+              "count": 1
+            }
+          ],
+          "sources": [
+            {
+              "name": "(direkt)",
+              "count": 5,
+              "kind": "other"
+            },
+            {
+              "name": "duckduckgo.com",
+              "count": 2,
+              "kind": "link"
+            },
+            {
+              "name": "www.ecosia.org",
+              "count": 1,
+              "kind": "link"
+            }
+          ]
+        },
+        {
+          "day": "2026-12-25",
+          "visitors": 2,
+          "ios": 0,
+          "android": 0,
+          "countries": [
+            {
+              "code": "DK",
+              "name": "Denmark",
+              "count": 1
+            }
+          ],
+          "sources": [
+            {
+              "name": "Google",
+              "count": 1,
+              "kind": "search"
+            }
+          ]
         }
       ]
     },
     "30d": {
-      "start": "2026-11-24",
-      "end": "2026-12-24",
-      "visitors": 518,
+      "start": "2026-11-25",
+      "end": "2026-12-25",
+      "visitors": 513,
       "events_total": 28,
       "clicks": {
         "ios": 0,
-        "android": 14
+        "android": 13
       },
       "placements": {
         "map": {
           "ios": 0,
           "android": 6
         },
-        "appblock": {
-          "ios": 0,
-          "android": 4
-        },
         "hero": {
           "ios": 0,
           "android": 4
+        },
+        "appblock": {
+          "ios": 0,
+          "android": 3
         }
       },
       "languages": {
         "en": {
           "ios": 0,
-          "android": 5
+          "android": 4
         },
         "es": {
           "ios": 0,
@@ -466,14 +478,14 @@
         {
           "code": "DE",
           "name": "Germany",
-          "count": 52,
+          "count": 49,
           "ios": 0,
           "android": 1
         },
         {
           "code": "NL",
           "name": "Netherlands",
-          "count": 48,
+          "count": 47,
           "ios": 0,
           "android": 2
         },
@@ -487,7 +499,7 @@
         {
           "code": "SE",
           "name": "Sweden",
-          "count": 27,
+          "count": 28,
           "ios": 0,
           "android": 0
         }
@@ -500,12 +512,12 @@
         },
         {
           "name": "www.bing.com",
-          "count": 125,
+          "count": 117,
           "kind": "link"
         },
         {
           "name": "duckduckgo.com",
-          "count": 60,
+          "count": 62,
           "kind": "link"
         },
         {
@@ -522,7 +534,7 @@
       "systems": [
         {
           "name": "Windows",
-          "count": 261
+          "count": 253
         },
         {
           "name": "iOS",
@@ -530,7 +542,7 @@
         },
         {
           "name": "Android",
-          "count": 77
+          "count": 78
         },
         {
           "name": "macOS",
@@ -546,46 +558,6 @@
         }
       ],
       "daily": [
-        {
-          "day": "2026-11-24",
-          "visitors": 15,
-          "ios": 0,
-          "android": 1,
-          "countries": [
-            {
-              "code": "DE",
-              "name": "Germany",
-              "count": 4
-            },
-            {
-              "code": "ZA",
-              "name": "South Africa",
-              "count": 2
-            },
-            {
-              "code": "EE",
-              "name": "Estonia",
-              "count": 1
-            }
-          ],
-          "sources": [
-            {
-              "name": "www.bing.com",
-              "count": 8,
-              "kind": "link"
-            },
-            {
-              "name": "(direkt)",
-              "count": 5,
-              "kind": "other"
-            },
-            {
-              "name": "Yahoo",
-              "count": 1,
-              "kind": "search"
-            }
-          ]
-        },
         {
           "day": "2026-11-25",
           "visitors": 6,
@@ -1748,11 +1720,63 @@
         },
         {
           "day": "2026-12-24",
-          "visitors": 0,
+          "visitors": 8,
           "ios": 0,
           "android": 0,
-          "countries": [],
-          "sources": []
+          "countries": [
+            {
+              "code": "ES",
+              "name": "Spain",
+              "count": 2
+            },
+            {
+              "code": "US",
+              "name": "United States",
+              "count": 2
+            },
+            {
+              "code": "CZ",
+              "name": "Czechia",
+              "count": 1
+            }
+          ],
+          "sources": [
+            {
+              "name": "(direkt)",
+              "count": 5,
+              "kind": "other"
+            },
+            {
+              "name": "duckduckgo.com",
+              "count": 2,
+              "kind": "link"
+            },
+            {
+              "name": "www.ecosia.org",
+              "count": 1,
+              "kind": "link"
+            }
+          ]
+        },
+        {
+          "day": "2026-12-25",
+          "visitors": 2,
+          "ios": 0,
+          "android": 0,
+          "countries": [
+            {
+              "code": "DK",
+              "name": "Denmark",
+              "count": 1
+            }
+          ],
+          "sources": [
+            {
+              "name": "Google",
+              "count": 1,
+              "kind": "search"
+            }
+          ]
         }
       ]
     }
