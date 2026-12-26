@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-25T19:33:23.931891+00:00",
+  "generated": "2026-12-26T05:41:03.521155+00:00",
   "summary": {
-    "fail": 0,
+    "fail": 1,
     "fail_provpunkter": 0,
-    "warn": 13,
-    "ok": 285,
-    "total_checks": 405,
+    "warn": 11,
+    "ok": 324,
+    "total_checks": 450,
     "countries_total": 55,
-    "countries_ok": 49
+    "countries_ok": 51
   },
   "countries": [
     {
@@ -41,7 +41,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -78,7 +78,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -112,7 +112,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -148,7 +148,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -187,7 +187,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 22d sedan",
+          "detail": "regler verifierade 23d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -225,7 +225,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -265,7 +265,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 22d sedan",
+          "detail": "regler verifierade 23d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -302,7 +302,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -338,7 +338,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -374,7 +374,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -411,7 +411,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -448,7 +448,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -484,7 +484,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -520,7 +520,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -556,7 +556,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -592,7 +592,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -605,7 +605,7 @@
       "iso": "LU",
       "name": "Luxembourg",
       "flag": "🇱🇺",
-      "status": "warn",
+      "status": "ok",
       "group": "overlay",
       "has_notam": true,
       "firs": [
@@ -645,7 +645,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 22d sedan",
+          "detail": "regler verifierade 23d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -672,8 +672,8 @@
         },
         {
           "name": "Länk: Geoportail.lu — Carte des drones",
-          "status": "warn",
-          "detail": "URLError: timed out (flaky — verifiera i browser)",
+          "status": "info",
+          "detail": "URLError: timed out från CI (datacenter-IP blockeras ofta) — klicka för manuell koll",
           "last_modified": null,
           "url": "https://g-o.lu/uas",
           "kind": "link",
@@ -727,7 +727,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -773,7 +773,7 @@
         {
           "name": "Feed: si-aviation",
           "status": "ok",
-          "detail": "data oförändrad sedan 12h sen, 86 kB",
+          "detail": "data oförändrad sedan 22h sen, 86 kB",
           "last_modified": "2026-12-25T06:45:33+00:00",
           "url": "https://pappilappi.com/airspace/si-aviation.geojson?cb=20260805a",
           "kind": "feed",
@@ -784,7 +784,7 @@
         {
           "name": "Feed: si-nature",
           "status": "ok",
-          "detail": "data oförändrad sedan 12h sen, 2717 kB",
+          "detail": "data oförändrad sedan 22h sen, 2717 kB",
           "last_modified": "2026-12-25T06:45:33+00:00",
           "url": "https://pappilappi.com/airspace/si-nature.geojson?cb=20260805a",
           "kind": "feed",
@@ -795,7 +795,7 @@
         {
           "name": "Feed: si-built",
           "status": "ok",
-          "detail": "hämtad 13h sen, 13 kB",
+          "detail": "hämtad 23h sen, 13 kB",
           "last_modified": "2026-12-25T06:17:08+00:00",
           "url": "https://pappilappi.com/airspace/si-built/",
           "kind": "feed",
@@ -835,7 +835,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 22d sedan",
+          "detail": "regler verifierade 23d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -917,7 +917,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -1001,7 +1001,7 @@
         {
           "name": "Feed: luftfahrthindernis",
           "status": "ok",
-          "detail": "hämtad 23d sen, 8844 kB",
+          "detail": "hämtad 24d sen, 8844 kB",
           "last_modified": "2026-12-01T23:34:25+00:00",
           "url": "https://pappilappi.com/airspace/ch-luftfahrthindernis.geojson?v=20260605c",
           "kind": "feed",
@@ -1012,7 +1012,7 @@
         {
           "name": "Feed: ch-ctr",
           "status": "ok",
-          "detail": "hämtad 23d sen, 47 kB",
+          "detail": "hämtad 24d sen, 47 kB",
           "last_modified": "2026-12-01T23:34:25+00:00",
           "url": "https://pappilappi.com/airspace/ch-ctr.geojson",
           "kind": "feed",
@@ -1023,7 +1023,7 @@
         {
           "name": "Feed: ch-tma",
           "status": "ok",
-          "detail": "hämtad 23d sen, 151 kB",
+          "detail": "hämtad 24d sen, 151 kB",
           "last_modified": "2026-12-01T23:34:25+00:00",
           "url": "https://pappilappi.com/airspace/ch-tma.geojson",
           "kind": "feed",
@@ -1034,7 +1034,7 @@
         {
           "name": "Feed: ch-cta",
           "status": "ok",
-          "detail": "hämtad 23d sen, 63 kB",
+          "detail": "hämtad 24d sen, 63 kB",
           "last_modified": "2026-12-01T23:34:25+00:00",
           "url": "https://pappilappi.com/airspace/ch-cta.geojson",
           "kind": "feed",
@@ -1045,18 +1045,18 @@
         {
           "name": "Feed: ch-uas-aktivitaetszonen",
           "status": "ok",
-          "detail": "hämtad 14h sen, 64 kB",
-          "last_modified": "2026-12-25T05:09:11+00:00",
+          "detail": "hämtad 31 min sen, 64 kB",
+          "last_modified": "2026-12-26T05:08:03+00:00",
           "url": "https://pappilappi.com/airspace/ch-uas-aktivitaetszonen.geojson",
           "kind": "feed",
           "titel": "Anmäld drönaraktivitet",
           "explain": "Områden med pågående eller planerad UAS-verksamhet och giltighetstider. Från geo.admin.ch. Hämtas varje månad (anmäld drönaraktivitet varje dag). Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2027-01-27"
+          "next_due": "2027-01-28"
         },
         {
           "name": "Feed: ch-jagdbanngebiete",
           "status": "ok",
-          "detail": "hämtad 23d sen, 1287 kB",
+          "detail": "hämtad 24d sen, 1287 kB",
           "last_modified": "2026-12-01T23:34:25+00:00",
           "url": "https://pappilappi.com/airspace/ch-jagdbanngebiete.geojson",
           "kind": "feed",
@@ -1067,7 +1067,7 @@
         {
           "name": "Feed: ch-vogelreservate",
           "status": "ok",
-          "detail": "hämtad 23d sen, 341 kB",
+          "detail": "hämtad 24d sen, 341 kB",
           "last_modified": "2026-12-01T23:34:25+00:00",
           "url": "https://pappilappi.com/airspace/ch-vogelreservate.geojson",
           "kind": "feed",
@@ -1078,7 +1078,7 @@
         {
           "name": "Feed: ch-sicherheitszonenplan",
           "status": "ok",
-          "detail": "hämtad 23d sen, 506 kB",
+          "detail": "hämtad 24d sen, 506 kB",
           "last_modified": "2026-12-01T23:34:25+00:00",
           "url": "https://pappilappi.com/airspace/ch-sicherheitszonenplan.geojson",
           "kind": "feed",
@@ -1089,13 +1089,13 @@
         {
           "name": "Feed: ch-schiessanzeigen",
           "status": "ok",
-          "detail": "hämtad 14h sen, 489 kB",
-          "last_modified": "2026-12-25T05:09:11+00:00",
+          "detail": "hämtad 31 min sen, 491 kB",
+          "last_modified": "2026-12-26T05:08:03+00:00",
           "url": "https://pappilappi.com/airspace/ch-schiessanzeigen.geojson",
           "kind": "feed",
           "titel": "Skjuttider (dagsfärska)",
           "explain": "Platser och tider där militär och skytteföreningar skjuter — från försvarsdepartementet VBS. Ändras varje dag, därför hämtas den varje dag. Hämtas varje dag (skjuttider ändras dagligen). Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-27"
+          "next_due": "2026-12-28"
         },
         {
           "name": "EU-Aerodromes Gist (ch.json)",
@@ -1110,7 +1110,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 23d sedan",
+          "detail": "regler verifierade 24d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -1192,7 +1192,7 @@
         {
           "name": "Feed: sk-zones",
           "status": "ok",
-          "detail": "hämtad 9h sen, 776 kB",
+          "detail": "hämtad 19h sen, 776 kB",
           "last_modified": "2026-12-25T09:42:43+00:00",
           "url": "https://pappilappi.com/airspace/sk-zones.geojson?cb=20260611a",
           "kind": "feed",
@@ -1203,7 +1203,7 @@
         {
           "name": "Feed: sk-reservations",
           "status": "ok",
-          "detail": "hämtad 13h sen, 76 kB",
+          "detail": "hämtad 23h sen, 76 kB",
           "last_modified": "2026-12-25T06:28:38+00:00",
           "url": "https://pappilappi.com/airspace/sk-reservations.geojson",
           "kind": "feed",
@@ -1234,7 +1234,7 @@
         {
           "name": "SK: flygplatsområden (ATZ) från LPS SR",
           "status": "ok",
-          "detail": "21 ATZ, hämtade hos LPS SR 2026-12-25 (0 dygn sedan)",
+          "detail": "21 ATZ, hämtade hos LPS SR 2026-12-25 (1 dygn sedan)",
           "last_modified": null,
           "url": "https://pappilappi.com/airspace/sk-zones.geojson",
           "kind": "upstream",
@@ -1264,7 +1264,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 22d sedan",
+          "detail": "regler verifierade 23d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -1359,13 +1359,13 @@
         {
           "name": "Feed: ienw-ed269",
           "status": "ok",
-          "detail": "data oförändrad sedan 23d sen, 1175 kB",
-          "last_modified": "2026-12-02T16:59:58+00:00",
+          "detail": "data oförändrad sedan 1h sen, 1175 kB",
+          "last_modified": "2026-12-26T04:02:15+00:00",
           "url": "https://pappilappi.com/airspace/nl-ed269.geojson?cb=20261202a",
           "kind": "feed",
           "titel": "Nederländernas zonlista",
           "explain": "Den officiella zonlistan från infrastruktur- och vattendepartementet IenW (formatet ED-318 sedan regeländringen 26 november 2026): flygplatser, förbud, natur. Hämtas varje dag (filen rörs bara när innehållet ändrats). Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2027-01-16"
+          "next_due": "2027-02-09"
         },
         {
           "name": "Feed: pdok-natura",
@@ -1381,7 +1381,7 @@
         {
           "name": "Feed: nl-lvnl-zones",
           "status": "ok",
-          "detail": "hämtad 4h sen, 80 kB",
+          "detail": "hämtad 14h sen, 80 kB",
           "last_modified": "2026-12-25T14:42:01+00:00",
           "url": "https://pappilappi.com/airspace/nl-lvnl-zones.geojson?cb=20261202a",
           "kind": "feed",
@@ -1431,7 +1431,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 22d sedan",
+          "detail": "regler verifierade 23d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -1504,7 +1504,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 22d sedan",
+          "detail": "regler verifierade 23d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -1540,7 +1540,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -1576,7 +1576,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -1612,7 +1612,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -1648,7 +1648,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -1686,13 +1686,13 @@
         {
           "name": "Primär (geojson-static)",
           "status": "ok",
-          "detail": "hämtad 15h sen, 1508 kB",
-          "last_modified": "2026-12-25T04:20:32+00:00",
+          "detail": "hämtad 1h sen, 1508 kB",
+          "last_modified": "2026-12-26T04:02:04+00:00",
           "url": "https://pappilappi.com/airspace/ie-ed269.geojson",
           "kind": "feed",
           "titel": "Irlands zonlista",
           "explain": "Luftfartsmyndigheten IAA:s officiella zonlista (ED-269), hämtad dagligen direkt från iaa.ie sedan 2026-08-01 (ersatte den manuellt uppdaterade gisten). Hämtas varje dag. Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-27"
+          "next_due": "2026-12-28"
         },
         {
           "name": "EU-Aerodromes Gist (ie.json)",
@@ -1707,7 +1707,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 22d sedan",
+          "detail": "regler verifierade 23d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -1786,7 +1786,7 @@
         {
           "name": "Feed: pt-zones",
           "status": "warn",
-          "detail": "senast lyckad hämtning 10d sen (> 8d — pipeline kan ha tystnat) · hemmadriften: 3 fall i rad sedan 2026-12-23, senast 2026-12-25 05:56 UTC (kommando felade (exit 1): FAIL: HTTP 403 för https://dnt.anac.pt/index.php?action=download-json-ed269); senaste lyckade 2026-08-07",
+          "detail": "senast lyckad hämtning 11d sen (> 8d — pipeline kan ha tystnat) · hemmadriften: senaste försök 2026-12-25 05:56 UTC föll (felorsaken bokförs från nästa körning); senaste lyckade 2026-08-07 · Actions (fetch-pt-zones.yml): 2 fall i rad, senast 2026-12-24 (steg »Fetch PT zones från ANAC«)",
           "last_modified": "2026-12-14T23:34:08+00:00",
           "url": "https://pappilappi.com/airspace/pt-zones.geojson?cb=20260611a",
           "kind": "feed",
@@ -1807,7 +1807,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 22d sedan",
+          "detail": "regler verifierade 23d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -1816,8 +1816,8 @@
         },
         {
           "name": "Länk: ANAC — Regulamentação de drones",
-          "status": "ok",
-          "detail": "200 OK",
+          "status": "info",
+          "detail": "HTTP 403 från CI (datacenter-IP blockeras ofta) — klicka för manuell koll",
           "last_modified": null,
           "url": "https://www.anac.pt/vPT/Generico/drones/legislacao_regulamentacao_uas/Paginas/LegislacaoeRegulamentacaoEspecifica.aspx",
           "kind": "link",
@@ -1825,8 +1825,8 @@
         },
         {
           "name": "Länk: ANAC — Mapa de geozonas UAS",
-          "status": "ok",
-          "detail": "200 OK",
+          "status": "info",
+          "detail": "HTTP 403 från CI (datacenter-IP blockeras ofta) — klicka för manuell koll",
           "last_modified": null,
           "url": "https://www.anac.pt/vPT/Generico/drones/zona_proibidas_condicionadas/Paginas/Zonasproibidasoucondicionadas.aspx",
           "kind": "link",
@@ -1834,8 +1834,8 @@
         },
         {
           "name": "Länk: ANAC — Registar como operador",
-          "status": "ok",
-          "detail": "200 OK",
+          "status": "info",
+          "detail": "HTTP 403 från CI (datacenter-IP blockeras ofta) — klicka för manuell koll",
           "last_modified": null,
           "url": "https://www.anac.pt/vPT/Generico/drones/registo_uas/Paginas/OperadoresdeUAS.aspx",
           "kind": "link",
@@ -1852,8 +1852,8 @@
         },
         {
           "name": "Länk: ANAC — Resumo das regras para drones",
-          "status": "ok",
-          "detail": "200 OK",
+          "status": "info",
+          "detail": "HTTP 403 från CI (datacenter-IP blockeras ofta) — klicka för manuell koll",
           "last_modified": null,
           "url": "https://www.anac.pt/vPT/Generico/drones/categoria_aberta/Paginas/CategoriaAberta.aspx",
           "kind": "link",
@@ -1907,7 +1907,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -1939,7 +1939,7 @@
         {
           "name": "Feed: is-zones",
           "status": "ok",
-          "detail": "hämtad 2h sen, 263 kB",
+          "detail": "hämtad 13h sen, 263 kB",
           "last_modified": "2026-12-25T16:38:58+00:00",
           "url": "https://pappilappi.com/airspace/is-zones.geojson?cb=20260611a",
           "kind": "feed",
@@ -1970,7 +1970,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 22d sedan",
+          "detail": "regler verifierade 23d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -2048,13 +2048,13 @@
         {
           "name": "Feed: ee-zones",
           "status": "ok",
-          "detail": "hämtad 13h sen, 243 kB",
-          "last_modified": "2026-12-25T06:21:20+00:00",
+          "detail": "hämtad 1h sen, 243 kB",
+          "last_modified": "2026-12-26T04:02:09+00:00",
           "url": "https://pappilappi.com/airspace/ee-zones.geojson?cb=20260611a",
           "kind": "feed",
           "titel": "Estlands drönarzoner",
           "explain": "Officiella zoner från flygtrafiktjänsten EANS drönarkarta. Hämtas varje dag (NOTAM-härledda zoner lever i dagar). Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2027-01-02"
+          "next_due": "2027-01-03"
         },
         {
           "name": "EU-Aerodromes Gist (ee.json)",
@@ -2079,7 +2079,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "warn",
-          "detail": "regler verifierade 121d sedan — dags för audit (nr 3 i kön, tak 90d)",
+          "detail": "regler verifierade 122d sedan — dags för audit (nr 3 i kön, tak 90d)",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -2157,13 +2157,13 @@
         {
           "name": "Feed: at-zones",
           "status": "ok",
-          "detail": "hämtad 16h sen, 548 kB",
-          "last_modified": "2026-12-25T03:31:26+00:00",
+          "detail": "hämtad 1h sen, 571 kB",
+          "last_modified": "2026-12-26T03:52:15+00:00",
           "url": "https://pappilappi.com/airspace/at-zones.geojson?cb=20260611a",
           "kind": "feed",
           "titel": "Österrikes drönarzoner",
           "explain": "Officiella geozoner från luftfartsmyndigheten Austro Control. Hämtas varje dag (evenemangsförbud publiceras med kort varsel). Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-27"
+          "next_due": "2026-12-28"
         },
         {
           "name": "EU-Aerodromes Gist (at.json)",
@@ -2177,8 +2177,8 @@
         },
         {
           "name": "AT: zonkanter mot myndighetens",
-          "status": "info",
-          "detail": "filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen",
+          "status": "ok",
+          "detail": "289 zoner mätta: 145 oförändrade, 144 med finare kant, 0 med myndighetens egen kant · sämsta förenklade zonen täcker 99.0 %",
           "last_modified": null,
           "url": "https://pappilappi.com/airspace/at-zones.geojson",
           "kind": "upstream",
@@ -2188,7 +2188,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 23d sedan",
+          "detail": "regler verifierade 24d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -2286,35 +2286,35 @@
         {
           "name": "Feed: dk-primary",
           "status": "ok",
-          "detail": "hämtad 14h sen, 2291 kB",
-          "last_modified": "2026-12-25T04:36:44+00:00",
+          "detail": "hämtad 1h sen, 2024 kB",
+          "last_modified": "2026-12-26T04:38:56+00:00",
           "url": "https://pappilappi.com/airspace/dk-primary.geojson?cb=20260604b",
           "kind": "feed",
           "titel": "Danmarks dronezoner",
           "explain": "Trafikstyrelsens samlade dronezoner: flygplatser, militära områden, fängelser, kungahusets slott m.m. Hämtas varje dag. Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-27"
+          "next_due": "2026-12-28"
         },
         {
           "name": "Feed: dk-natur",
           "status": "ok",
-          "detail": "hämtad 14h sen, 728 kB",
-          "last_modified": "2026-12-25T04:36:44+00:00",
+          "detail": "hämtad 1h sen, 567 kB",
+          "last_modified": "2026-12-26T04:38:56+00:00",
           "url": "https://pappilappi.com/airspace/dk-natur.geojson?cb=20260904a",
           "kind": "feed",
           "titel": "Naturskyddsområden",
           "explain": "Natura 2000- och fågelskyddsområden med drönarbegränsning, ur samma danska myndighetstjänst. Hämtas varje dag. Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-27"
+          "next_due": "2026-12-28"
         },
         {
           "name": "Feed: dk-gul",
           "status": "ok",
-          "detail": "hämtad 14h sen, 59 kB",
-          "last_modified": "2026-12-25T04:36:44+00:00",
+          "detail": "hämtad 1h sen, 59 kB",
+          "last_modified": "2026-12-26T04:38:56+00:00",
           "url": "https://pappilappi.com/airspace/dk-gul.geojson?cb=20260815a",
           "kind": "feed",
           "titel": "Gula restriktionsområden",
           "explain": "Danska R-områden vars begränsning aktiveras via NOTAM. Området ligger kvar på kartan även när ingen aktivering pågår. Ur Trafikstyrelsens och Naviairs R-områdeslager. Hämtas varje dag. Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-27"
+          "next_due": "2026-12-28"
         },
         {
           "name": "Feed: dk-indudflyv",
@@ -2361,8 +2361,8 @@
         },
         {
           "name": "DK: zonkanter mot myndighetens",
-          "status": "info",
-          "detail": "dk-primary: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen · dk-natur: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen",
+          "status": "ok",
+          "detail": "2 filer — dk-primary: 883 zoner mätta: 449 oförändrade, 434 med finare kant, 0 med myndighetens egen kant · sämsta förenklade zonen täcker 99.0 % · dk-natur: 140 zoner mätta: 128 oförändrade, 12 med finare kant, 0 med myndighetens egen kant · sämsta förenklade zonen täcker 99.0 %",
           "last_modified": null,
           "url": "https://pappilappi.com/airspace/dk-primary.geojson",
           "kind": "upstream",
@@ -2392,7 +2392,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "warn",
-          "detail": "regler verifierade 121d sedan — dags för audit (nr 2 i kön, tak 90d)",
+          "detail": "regler verifierade 122d sedan — dags för audit (nr 2 i kön, tak 90d)",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -2474,7 +2474,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -2506,7 +2506,7 @@
         {
           "name": "Feed: ro-zones",
           "status": "ok",
-          "detail": "hämtad 12h sen, 891 kB",
+          "detail": "hämtad 22h sen, 891 kB",
           "last_modified": "2026-12-25T06:41:01+00:00",
           "url": "https://pappilappi.com/airspace/ro-zones.geojson?cb=20260827a",
           "kind": "feed",
@@ -2547,7 +2547,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 22d sedan",
+          "detail": "regler verifierade 23d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -2629,7 +2629,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -2825,7 +2825,7 @@
         {
           "name": "Feed: de-temporaere_betriebseinschraenkungen",
           "status": "ok",
-          "detail": "data oförändrad sedan 13h sen, 58 kB",
+          "detail": "data oförändrad sedan 23h sen, 58 kB",
           "last_modified": "2026-12-25T05:49:26+00:00",
           "url": "https://pappilappi.com/airspace/de/temporaere_betriebseinschraenkungen.geojson?cb=20260714a",
           "kind": "feed",
@@ -3150,7 +3150,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "warn",
-          "detail": "regler verifierade 121d sedan — dags för audit (nr 1 i kön, tak 90d)",
+          "detail": "regler verifierade 122d sedan — dags för audit (nr 1 i kön, tak 90d)",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -3178,7 +3178,7 @@
         {
           "name": "Länk: Droniq – TraX Drohnen-App",
           "status": "ok",
-          "detail": "200 OK (HEAD blockerad: 429 — WAF, inte död länk)",
+          "detail": "200 OK",
           "last_modified": null,
           "url": "https://droniq.de/drohnenapp-trax",
           "kind": "link",
@@ -3266,7 +3266,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 22d sedan",
+          "detail": "regler verifierade 23d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -3350,7 +3350,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -3363,7 +3363,7 @@
       "iso": "FR",
       "name": "France",
       "flag": "🇫🇷",
-      "status": "warn",
+      "status": "ok",
       "group": "overlay",
       "has_notam": true,
       "firs": [
@@ -3394,29 +3394,29 @@
         {
           "name": "Feed: fr-drones",
           "status": "ok",
-          "detail": "hämtad 4d sen, 16389 kB",
-          "last_modified": "2026-12-21T12:42:17+00:00",
+          "detail": "hämtad 9h sen, 15680 kB",
+          "last_modified": "2026-12-25T20:12:20+00:00",
           "url": "https://pappilappi.com/airspace/fr-drones.geojson?cb=20260609a",
           "kind": "feed",
           "titel": "Drönarrestriktioner med höjdgränser",
           "explain": "IGN:s officiella drönarkarta: var man inte får flyga alls och var det finns höjdtak (30/50/60/100 m). Hämtas varje vecka. Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-29"
+          "next_due": "2027-01-02"
         },
         {
           "name": "Feed: zicad",
           "status": "ok",
-          "detail": "hämtad 4d sen, 275 kB",
-          "last_modified": "2026-12-21T12:42:17+00:00",
+          "detail": "hämtad 9h sen, 263 kB",
+          "last_modified": "2026-12-25T20:12:20+00:00",
           "url": "https://pappilappi.com/airspace/fr-zicad.geojson",
           "kind": "feed",
           "titel": "Fotoförbudszoner (ZICAD)",
           "explain": "Områden där flygfotografering är förbjuden — militära och andra känsliga anläggningar. Från IGN. Hämtas varje vecka. Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-29"
+          "next_due": "2027-01-02"
         },
         {
           "name": "Feed: fr-parcs",
           "status": "ok",
-          "detail": "hämtad 4h sen, 341 kB",
+          "detail": "hämtad 14h sen, 341 kB",
           "last_modified": "2026-12-25T14:44:43+00:00",
           "url": "https://pappilappi.com/airspace/fr-parcs.geojson?cb=20260604b",
           "kind": "feed",
@@ -3435,6 +3435,36 @@
           "explain": "Flygplatslistan bakom kartans flygplats-pins i Frankrike (inkl. helikopterplattor), från OurAirports. Hämtas varje månad. Ligger som liten datafil på GitHub (kallas gist) och är live direkt när den uppdateras — appen läser den med några timmars mellanlagring i telefonen."
         },
         {
+          "name": "FR: två drönarfiler",
+          "status": "info",
+          "detail": "den finare filen är inte publicerad än (HTTP 404)",
+          "last_modified": null,
+          "url": "https://pappilappi.com/airspace/fr-drones.geojson",
+          "kind": "feed",
+          "titel": "Frankrikes två drönarfiler: följs de åt?",
+          "explain": "Samma zoner ligger i två filer: en med grövre kanter för äldre appversioner och en med finare för nyare. De ska ha samma innehåll. Raden blir gul när den ena halkat efter eller har andra zoner, och röd när en fil som appen läser saknas, är tom eller är halv."
+        },
+        {
+          "name": "FR: förbuden i filen för äldre appar",
+          "status": "ok",
+          "detail": "5543 zoner utanför tätort, sämsta täcker 91.5 % · 498 platser med fotoförbud, sämsta 95.0 % · 5211 tätorter under hälften (vägledande gräns) · 1 zoner i källan saknar yta",
+          "last_modified": null,
+          "url": "https://pappilappi.com/airspace/fr-drones.geojson",
+          "kind": "feed",
+          "titel": "Frankrikes förbud i filen för äldre appar",
+          "explain": "Filen för äldre appversioner har grova kanter. Hämtaren mäter därför den färdiga filen mot myndighetens zoner: alla flygfält, sjukhus och militära områden och alla platser med fotoförbud ska täckas till minst 90 %, annars ligger den gamla filen kvar. Raden är gul när det senaste bygget stannade (skälet står på raden), när något inte är mätt, när en zon ligger under gränsen men inte är sämre än förut, eller när kartan inte når ut till Frankrikes ytterkanter. Den är röd om en zon ligger under utan skäl."
+        },
+        {
+          "name": "FR: zonkanter mot myndighetens",
+          "status": "info",
+          "detail": "fr-drones-fin: _meta ej läst (HTTP 404) · fr-parcs: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen",
+          "last_modified": null,
+          "url": "https://pappilappi.com/airspace/fr-drones-fin.geojson",
+          "kind": "upstream",
+          "titel": "Zonernas kant mot myndighetens",
+          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent."
+        },
+        {
           "name": "Uppströms: IGN Géoportail WFS",
           "status": "ok",
           "detail": "200 OK, ?B",
@@ -3446,7 +3476,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 22d sedan",
+          "detail": "regler verifierade 23d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -3464,8 +3494,8 @@
         },
         {
           "name": "Länk: AlphaTango — S'enregistrer comme exploitant",
-          "status": "warn",
-          "detail": "HTTP 503 (flaky — verifiera i browser)",
+          "status": "info",
+          "detail": "HTTP 503 från CI (datacenter-IP blockeras ofta) — klicka för manuell koll",
           "last_modified": null,
           "url": "https://alphatango.aviation-civile.gouv.fr",
           "kind": "link",
@@ -3473,8 +3503,8 @@
         },
         {
           "name": "Länk: cartes.gouv.fr — Restrictions UAS catégorie Ouverte et aéromodélisme",
-          "status": "warn",
-          "detail": "URLError: [Errno 8] nodename nor servname provided, or not known — obekräftad DNS-miss (8.8.8.8 svarar att cartes.gouv.fr finns — systemets resolver hickade (negativ cache?)) (flaky — verifiera i browser)",
+          "status": "ok",
+          "detail": "200 OK",
           "last_modified": null,
           "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/DGAC_RESTRICTIONS-UAS",
           "kind": "link",
@@ -3530,7 +3560,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -3578,62 +3608,62 @@
         {
           "name": "Feed: fi-primary",
           "status": "ok",
-          "detail": "hämtad 14h sen, 873 kB",
-          "last_modified": "2026-12-25T04:51:57+00:00",
+          "detail": "hämtad 47 min sen, 789 kB",
+          "last_modified": "2026-12-26T04:52:54+00:00",
           "url": "https://pappilappi.com/airspace/fi-primary.geojson?cb=20260604a",
           "kind": "feed",
           "titel": "Finlands drönarzoner",
           "explain": "Traficoms officiella zonlista i EU-standardformatet ED-269: flygplatser, förbudsområden, restriktioner. Hämtas varje dag. Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-27"
+          "next_due": "2026-12-28"
         },
         {
           "name": "Feed: fi-natur",
           "status": "ok",
-          "detail": "hämtad 14h sen, 8989 kB",
-          "last_modified": "2026-12-25T04:51:57+00:00",
+          "detail": "hämtad 47 min sen, 9804 kB",
+          "last_modified": "2026-12-26T04:52:54+00:00",
           "url": "https://pappilappi.com/airspace/fi-natur.geojson?cb=20260802b",
           "kind": "feed",
           "titel": "Naturskyddsområden",
           "explain": "Skyddad natur från Finlands miljöcentral SYKE. Hämtas varje dag. Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-27"
+          "next_due": "2026-12-28"
         },
         {
           "name": "Feed: fi-permanent",
           "status": "ok",
-          "detail": "hämtad 14h sen, 182 kB",
-          "last_modified": "2026-12-25T04:51:57+00:00",
+          "detail": "hämtad 47 min sen, 182 kB",
+          "last_modified": "2026-12-26T04:52:54+00:00",
           "url": "https://pappilappi.com/airspace/fi-permanent.geojson?cb=20260802a",
           "kind": "feed",
           "titel": "Finlands permanenta reservationer",
           "explain": "Traficoms permanenta förbuds-, restriktions- och faroområden (Ilmatilasovellus), kompletterade med de områden som bara står i flyghandboken (eAIP ENR 5.1) — 18 av 245 zoner kommer därifrån. Hämtas varje dag. Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-27"
+          "next_due": "2026-12-28"
         },
         {
           "name": "Feed: fi-temporary",
           "status": "ok",
-          "detail": "hämtad 14h sen, 284 kB",
-          "last_modified": "2026-12-25T04:51:57+00:00",
+          "detail": "hämtad 47 min sen, 284 kB",
+          "last_modified": "2026-12-26T04:52:54+00:00",
           "url": "https://pappilappi.com/airspace/fi-temporary.geojson?cb=20260802a",
           "kind": "feed",
           "titel": "Finlands tillfälliga reservationer",
           "explain": "Traficoms aktiva och kommande tillfälliga luftrums-reservationer, med giltighetstider per zon. Hämtas varje dag. Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-27"
+          "next_due": "2026-12-28"
         },
         {
           "name": "Feed: fi-advisory",
           "status": "ok",
-          "detail": "hämtad 14h sen, 170 kB",
-          "last_modified": "2026-12-25T04:52:01+00:00",
+          "detail": "hämtad 47 min sen, 170 kB",
+          "last_modified": "2026-12-26T04:52:58+00:00",
           "url": "https://pappilappi.com/airspace/fi-advisory.geojson?cb=20260907a",
           "kind": "feed",
           "titel": "Finlands rådgivande fara- och hinderområden",
           "explain": "Flyghandbokens ENR 5.3 (AIS Finland): avolouhokset där sprängning sker utan förhandsbesked, luotauspallot, ampumarata-alueet, ett teollisuuslaitos och två lasermätområden. Myndigheten FÖRBJUDER inget här — den råder piloten att undvika områdena, och skriver för avolouhoksen själv att sprängningarna varken kungörs via AIS eller är kända av flygtrafikledningen. Hämtas ur den AIRAC-utgåva flyghandbokens eget index pekar ut. Hämtas varje dag. Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-27"
+          "next_due": "2026-12-28"
         },
         {
           "name": "Aerodromes Gist (fi.json)",
           "status": "ok",
-          "detail": "8h sen, 115 fält",
+          "detail": "18h sen, 115 fält",
           "last_modified": "2026-12-25T11:14:11.185961+00:00",
           "url": null,
           "kind": "gist",
@@ -3642,8 +3672,8 @@
         },
         {
           "name": "FI: zonkanter mot myndighetens",
-          "status": "info",
-          "detail": "fi-primary: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen · fi-natur: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen",
+          "status": "ok",
+          "detail": "2 filer — fi-primary: 746 zoner mätta: 724 oförändrade, 22 med finare kant, 0 med myndighetens egen kant · sämsta förenklade zonen täcker 99.1 % · fi-natur: 10755 zoner mätta: 6168 oförändrade, 4576 med finare kant, 11 med myndighetens egen kant · sämsta förenklade zonen täcker 90.0 % (golvet är 90 % i den här filen) · sämsta med myndighetens egen kant 98.9 % (filens upplösning på 1 m)",
           "last_modified": null,
           "url": "https://pappilappi.com/airspace/fi-primary.geojson",
           "kind": "upstream",
@@ -3653,7 +3683,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 22d sedan",
+          "detail": "regler verifierade 23d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -3680,8 +3710,8 @@
         },
         {
           "name": "Länk: Fintraffic Sky – Ilmatilakartta",
-          "status": "ok",
-          "detail": "200 OK",
+          "status": "info",
+          "detail": "HTTP 403 från CI (datacenter-IP blockeras ofta) — klicka för manuell koll",
           "last_modified": null,
           "url": "https://sky.fintraffic.fi/",
           "kind": "link",
@@ -3735,7 +3765,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -3772,7 +3802,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -3808,7 +3838,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -3860,13 +3890,13 @@
         {
           "name": "Feed: se-natur",
           "status": "ok",
-          "detail": "hämtad 1d sen, 9986 kB",
-          "last_modified": "2026-12-24T19:30:34+00:00",
+          "detail": "hämtad 10h sen, 10428 kB",
+          "last_modified": "2026-12-25T19:37:23+00:00",
           "url": "https://pappilappi.com/airspace/se-natur.geojson?cb=20260809a",
           "kind": "feed",
           "titel": "Nationalparker och naturreservat",
           "explain": "Sveriges nationalparker och naturreservat ur Naturvårdsverkets naturvårdsregister. LFV:s drönarkarta visar dem inte, men start- och landningsförbud kan gälla enligt varje områdes föreskrifter — appen visar dem som gröna informationszoner med hänvisning till länsstyrelsen eller kommunen. Laddas när piloten zoomar in. Hämtas var fjärde vecka (körs hemma). Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2027-01-21"
+          "next_due": "2027-01-22"
         },
         {
           "name": "Feed: se-heliports-aip",
@@ -3923,7 +3953,7 @@
         {
           "name": "Aerodromes Gist (se.json)",
           "status": "ok",
-          "detail": "23d sen, 204 fält",
+          "detail": "24d sen, 204 fält",
           "last_modified": "2026-12-02T02:37:34.034093+00:00",
           "url": null,
           "kind": "gist",
@@ -3933,7 +3963,7 @@
         {
           "name": "Flygplatsinfo Gist (se.json)",
           "status": "ok",
-          "detail": "22d sen",
+          "detail": "23d sen",
           "last_modified": "2026-12-03T00:00:00+00:00",
           "url": null,
           "kind": "gist",
@@ -3952,8 +3982,8 @@
         },
         {
           "name": "SE: zonkanter mot myndighetens",
-          "status": "info",
-          "detail": "filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen",
+          "status": "ok",
+          "detail": "7625 zoner mätta: 7289 oförändrade, 325 med finare kant, 11 med myndighetens egen kant · sämsta förenklade zonen täcker 99.0 % · sämsta med myndighetens egen kant 97.6 % (filens upplösning på 1 m)",
           "last_modified": null,
           "url": "https://pappilappi.com/airspace/se-natur.geojson",
           "kind": "upstream",
@@ -3963,7 +3993,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 22d sedan",
+          "detail": "regler verifierade 23d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -4047,7 +4077,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 22d sedan",
+          "detail": "regler verifierade 23d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -4092,7 +4122,7 @@
         {
           "name": "Primär (geojson-static)",
           "status": "ok",
-          "detail": "data oförändrad sedan 8h sen, 997 kB",
+          "detail": "data oförändrad sedan 18h sen, 997 kB",
           "last_modified": "2026-12-25T11:06:52+00:00",
           "url": "https://pappilappi.com/airspace/no.geojson?v=11",
           "kind": "feed",
@@ -4103,7 +4133,7 @@
         {
           "name": "Feed: no-nature",
           "status": "ok",
-          "detail": "data oförändrad sedan 8h sen, 22899 kB",
+          "detail": "data oförändrad sedan 18h sen, 22899 kB",
           "last_modified": "2026-12-25T11:06:52+00:00",
           "url": "https://pappilappi.com/airspace/no-nature.geojson?cb=20260802a",
           "kind": "feed",
@@ -4125,7 +4155,7 @@
         {
           "name": "Feed: no-nsm-sensor",
           "status": "ok",
-          "detail": "hämtad 8h sen, 279 kB",
+          "detail": "hämtad 18h sen, 279 kB",
           "last_modified": "2026-12-25T11:06:52+00:00",
           "url": "https://pappilappi.com/airspace/no-nsm-sensor.geojson",
           "kind": "feed",
@@ -4136,7 +4166,7 @@
         {
           "name": "Aerodromes Gist (no.json)",
           "status": "ok",
-          "detail": "23d sen, 271 fält",
+          "detail": "24d sen, 271 fält",
           "last_modified": "2026-12-02T02:36:15.200706+00:00",
           "url": null,
           "kind": "gist",
@@ -4231,7 +4261,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 22d sedan",
+          "detail": "regler verifierade 23d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -4316,7 +4346,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -4353,7 +4383,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -4469,13 +4499,13 @@
         {
           "name": "Feed: tfrs",
           "status": "ok",
-          "detail": "data oförändrad sedan 3h sen, 358 kB",
-          "last_modified": "2026-12-25T16:17:48+00:00",
+          "detail": "data oförändrad sedan 1h sen, 358 kB",
+          "last_modified": "2026-12-26T04:18:49+00:00",
           "url": "https://pappilappi.com/tfrs/us.geojson",
           "kind": "feed",
           "titel": "Tillfälliga flygförbud (TFR)",
           "explain": "Presidentbesök, skogsbränder, stora evenemang — förbud som kommer och går med kort varsel. Hämtas var 4:e timme (molnroboten), dagligen som backstopp hemma. Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-26"
+          "next_due": "2026-12-27"
         },
         {
           "name": "Feed: nps",
@@ -4601,7 +4631,7 @@
         {
           "name": "Feed: noaa-sanctuaries",
           "status": "ok",
-          "detail": "data oförändrad sedan 4h sen, 38 kB",
+          "detail": "data oförändrad sedan 14h sen, 38 kB",
           "last_modified": "2026-12-25T15:07:30+00:00",
           "url": "https://pappilappi.com/airspace/us-noaa-sanctuaries.geojson",
           "kind": "feed",
@@ -4612,7 +4642,7 @@
         {
           "name": "Aerodromes Gist (us.json)",
           "status": "ok",
-          "detail": "5h sen, 5162 fält",
+          "detail": "15h sen, 5162 fält",
           "last_modified": "2026-12-25T14:10:59.218559+00:00",
           "url": null,
           "kind": "gist",
@@ -4622,7 +4652,7 @@
         {
           "name": "Flygplatser USA — hela mängden (us-aerodromes.json)",
           "status": "ok",
-          "detail": "5h sen, 19298 fält",
+          "detail": "15h sen, 19298 fält",
           "last_modified": "2026-12-25T14:10:59.218559+00:00",
           "url": "https://pappilappi.com/airspace/us-aerodromes.json",
           "kind": "feed",
@@ -4642,7 +4672,7 @@
         {
           "name": "US TFR: förbud som publicerats med passerat slut",
           "status": "ok",
-          "detail": "28 förbud med slutdatum, inget passerat vid hämtningen 2026-12-25 16:17Z",
+          "detail": "28 förbud med slutdatum, inget passerat vid hämtningen 2026-12-26 04:18Z",
           "last_modified": null,
           "url": "https://pappilappi.com/tfrs/us.geojson",
           "kind": "upstream",
@@ -4662,7 +4692,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 22d sedan",
+          "detail": "regler verifierade 23d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -4759,7 +4789,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 93d sedan",
+          "detail": "regler verifierade 94d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -4799,7 +4829,7 @@
         {
           "name": "Regler (lastVerified)",
           "status": "info",
-          "detail": "regler verifierade 22d sedan",
+          "detail": "regler verifierade 23d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -4816,7 +4846,7 @@
         {
           "name": "NOTAMs Gist (FIR-based)",
           "status": "ok",
-          "detail": "13h sen, 4324 NOTAMs, max cirkel 60 NM, 31 GNSS-områden i egen kanal, 142 restriktioner utan plats i texten (ritas inte), 0 med radie som inte gick att läsa",
+          "detail": "23h sen, 4324 NOTAMs, max cirkel 60 NM, 31 GNSS-områden i egen kanal, 142 restriktioner utan plats i texten (ritas inte), 0 med radie som inte gick att läsa",
           "last_modified": "2026-12-25T05:57:22.617059+00:00",
           "url": null,
           "kind": "gist",
@@ -4881,8 +4911,8 @@
         {
           "name": "cell-endpoint es/NL",
           "status": "ok",
-          "detail": "12h sen, 7 kB",
-          "last_modified": "2026-12-25T07:25:24+00:00",
+          "detail": "22h sen, 7 kB",
+          "last_modified": "2026-12-25T07:25:19+00:00",
           "url": null,
           "kind": "other"
         },
@@ -4902,7 +4932,7 @@
         {
           "name": "Flippkön",
           "status": "ok",
-          "detail": "kön är tom — inga flippar väntar · asc_versions.json skriven 2026-12-25 (0 d sedan)",
+          "detail": "kön är tom — inga flippar väntar · asc_versions.json skriven 2026-12-25 (1 d sedan)",
           "last_modified": null,
           "url": "https://pappilappi.com/status/asc_versions.json",
           "kind": "rules",
@@ -4922,7 +4952,7 @@
         {
           "name": "Regler (OTHER)",
           "status": "info",
-          "detail": "fallbacktexterna verifierade 69d sedan",
+          "detail": "fallbacktexterna verifierade 70d sedan",
           "last_modified": null,
           "url": null,
           "kind": "rules",
@@ -4932,7 +4962,7 @@
         {
           "name": "Veckoräkningen (feed_counts)",
           "status": "info",
-          "detail": "82 flöden · senaste veckopunkten 2026-12-25 (2026-W52), 0 d sedan",
+          "detail": "82 flöden · senaste veckopunkten 2026-12-25 (2026-W52), 1 d sedan",
           "last_modified": null,
           "url": null,
           "kind": "other",
@@ -4962,7 +4992,7 @@
         {
           "name": "Hemmadrift-manifestet",
           "status": "ok",
-          "detail": "57 pipelines täcker alla 81 pappilappi-feeds — lokal redundans komplett",
+          "detail": "58 pipelines täcker alla 81 pappilappi-feeds — lokal redundans komplett",
           "last_modified": null,
           "url": null,
           "kind": "other",
@@ -4972,8 +5002,8 @@
         {
           "name": "Hemmadriftens puls",
           "status": "ok",
-          "detail": "senaste körning 3h sen (2 pipelines körda)",
-          "last_modified": "2026-12-25T15:30:56.584899+00:00",
+          "detail": "senaste körning 9h sen (1 pipelines körda)",
+          "last_modified": "2026-12-25T19:37:26.217396+00:00",
           "url": "https://pappilappi.com/status/hemmadrift_heartbeat.json",
           "kind": "other",
           "titel": "Hemmadriftens puls",
@@ -4982,7 +5012,7 @@
         {
           "name": "Hemmadriftens kod",
           "status": "ok",
-          "detail": "körde 1fdbf0e8 från 2026-12-25, samma som main",
+          "detail": "körde 1fdbf0e8 från 2026-12-25; main har 5 nyare steg, det första för 10 h sedan — tas vid nästa körning",
           "last_modified": "2026-12-25T15:00:43+01:00",
           "url": "https://pappilappi.com/status/hemmadrift_heartbeat.json",
           "kind": "other",
@@ -4992,7 +5022,7 @@
         {
           "name": "Förvaltningsrutinens puls",
           "status": "ok",
-          "detail": "senaste avslutade körning 13h sen, 51 beslut väntar på Kristoffer",
+          "detail": "senaste avslutade körning 23h sen, 51 beslut väntar på Kristoffer",
           "last_modified": "2026-12-25T05:55:00+00:00",
           "url": "https://pappilappi.com/status/hemmadrift_heartbeat.json",
           "kind": "other",
@@ -5002,8 +5032,8 @@
         {
           "name": "Sajtens publicering",
           "status": "ok",
-          "detail": "allt i repot är publicerat — senaste publiceringen blev klar för 1 h 48 min sedan · 60 senaste publiceringarna (1,2 d): ingen föll · självläkningen påslagen",
-          "last_modified": "2026-12-25T17:42:18+00:00",
+          "detail": "allt i repot är publicerat — senaste publiceringen blev klar för 28 min sedan · 60 senaste publiceringarna (1,4 d): ingen föll · självläkningen påslagen",
+          "last_modified": "2026-12-26T05:09:34+00:00",
           "url": "https://github.com/KodKust/pappilappi.com/actions",
           "kind": "other",
           "titel": "Sajtens publicering",
@@ -5021,8 +5051,8 @@
         },
         {
           "name": "QA-regressionsvakten",
-          "status": "info",
-          "detail": "fixade zonkontrollfynd (DK-höjder, DK-säsonger, DK-tidsfönster, EE open category, ES-parknamn, NO-forsvar + dubbletter, IS-myndigheter, FI-höjder) håller; ej kollat här: dk-primary, no",
+          "status": "ok",
+          "detail": "fixade zonkontrollfynd (DK-höjder, DK-säsonger, DK-tidsfönster, EE open category, ES-parknamn, NO-forsvar + dubbletter, IS-myndigheter, FI-höjder) håller",
           "last_modified": null,
           "url": null,
           "kind": "upstream",
@@ -5232,7 +5262,7 @@
         {
           "name": "AIRAC-cykel",
           "status": "info",
-          "detail": "AIRAC 13-2026, 27d kvar av cykeln",
+          "detail": "AIRAC 13-2026, 26d kvar av cykeln",
           "last_modified": null,
           "url": null,
           "kind": "other",
@@ -5242,7 +5272,7 @@
         {
           "name": "Bundlar (ålder)",
           "status": "info",
-          "detail": "äldsta 204 d (fr-parcs), 3 utan _meta-datum (de-natur, ienw-ed269, si-aviation) · 40 bundlar totalt",
+          "detail": "äldsta 203 d (ch-ctr), 2 utan _meta-datum (de-natur, ienw-ed269) · 2 helt utan datum (de-natur, ienw-ed269) · 40 bundlar totalt",
           "last_modified": null,
           "url": null,
           "kind": "other",
@@ -5287,7 +5317,7 @@
         {
           "name": "Kommande lagändringar (S6)",
           "status": "ok",
-          "detail": "DK Ny drönarförordning BEK 1025/2026: gäller 2027-01-01 (om 7 dagar), utkast: tools/dk_bek1025.py + apprevision/forvaltning_daglig/UTKAST_DK_BEK1025_nyar_2026-12-21.md · NL Vadehavet: ny art. 6a förbjuder obemannad flygning upp till 450 m över: gäller 2027-01-01 (om 7 dagar), inget att ändra i appen: appen ritar redan zonen 8.1 Millieubeschermingsgebied Waddenzee som förbjuden, 0–457 m, »Vluchten in de OPEN categorie zijn hier niet toegestaan« (airspace/nl-ed269.geojson, läst 2026-12-25), och ministeriets zonfil gäller t.o.m. 2027-12-31 · SE Färnebofjärden: översynen räknade 1/1 som start för förbudet att flyga: gäller 2027-01-01 (om 7 dagar), inget att ändra i appen: enligt NFS 2014:16 3 § 11–12 är start, landning och flygning närmare marken än 300 m förbjudna i hela parken hela året, och regeltexten SE:SE_NP säger redan »hela året« (assets/airspace_rules.json, läst 2026-12-25). Perioden 1/1–31/7 hör till 3 § 16, tillträdesförbudet i skyltade områden, som återkommer varje år · AT Salzburg: Nationalparkgesetz 2014 § 6 nämner drönare uttryckligen (LGB: gäller 2027-01-01 (om 7 dagar), inget att ändra i appen: appen ritar inga nationalparker i AT (det gör inte Austro Control heller) och säger att ytterligare begränsningar gäller; tydligare regeltext föreslås i AT.md fynd 7 · AT LO R 19 Vorarlberg: »Betrieb von unbemannten Luftfahrzeugen ist verbot: gäller 2027-01-15 (om 21 dagar), utkast: tools/data/at_aip_sup.json#LOR19 · 11 rader; senare än 60 dagar: DK 2027-07-01",
+          "detail": "DK Ny drönarförordning BEK 1025/2026: gäller 2027-01-01 (om 6 dagar), utkast: tools/dk_bek1025.py + apprevision/forvaltning_daglig/UTKAST_DK_BEK1025_nyar_2026-12-21.md · NL Vadehavet: ny art. 6a förbjuder obemannad flygning upp till 450 m över: gäller 2027-01-01 (om 6 dagar), inget att ändra i appen: appen ritar redan zonen 8.1 Millieubeschermingsgebied Waddenzee som förbjuden, 0–457 m, »Vluchten in de OPEN categorie zijn hier niet toegestaan« (airspace/nl-ed269.geojson, läst 2026-12-25), och ministeriets zonfil gäller t.o.m. 2027-12-31 · SE Färnebofjärden: översynen räknade 1/1 som start för förbudet att flyga: gäller 2027-01-01 (om 6 dagar), inget att ändra i appen: enligt NFS 2014:16 3 § 11–12 är start, landning och flygning närmare marken än 300 m förbjudna i hela parken hela året, och regeltexten SE:SE_NP säger redan »hela året« (assets/airspace_rules.json, läst 2026-12-25). Perioden 1/1–31/7 hör till 3 § 16, tillträdesförbudet i skyltade områden, som återkommer varje år · AT Salzburg: Nationalparkgesetz 2014 § 6 nämner drönare uttryckligen (LGB: gäller 2027-01-01 (om 6 dagar), inget att ändra i appen: appen ritar inga nationalparker i AT (det gör inte Austro Control heller) och säger att ytterligare begränsningar gäller; tydligare regeltext föreslås i AT.md fynd 7 · AT LO R 19 Vorarlberg: »Betrieb von unbemannten Luftfahrzeugen ist verbot: gäller 2027-01-15 (om 20 dagar), utkast: tools/data/at_aip_sup.json#LOR19 · 11 rader; senare än 60 dagar: DK 2027-07-01",
           "last_modified": null,
           "url": null,
           "kind": "other",
@@ -5379,6 +5409,346 @@
   ],
   "github_actions_24h": [
     {
+      "name": "ASC version watch",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Airspace data source health check",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "App Store sales digest",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Apple Ads keyword monitor",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Apple Ads spend digest",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Data health (all sources)",
+      "status": "ok",
+      "detail": "2/2 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Fetch & publish AIP Supplements",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Fetch & publish CH airspace (BAZL/BAFU/VBS via geo.admin.ch)",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Fetch & publish NL LVNL zones (Parajump + Maastricht CTR 2/3)",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Fetch & publish NO airspace (Avinor + Miljø + Forsvaret + NVE)",
+      "status": "ok",
+      "detail": "2/2 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Fetch & publish US NOAA sanctuary overflight zones (GFNMS SWPZ)",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Fetch & publish US TFRs (FAA WFS)",
+      "status": "ok",
+      "detail": "6/6 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Fetch & publish US aerodromes data",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Fetch & publish US completeness layers (DC SFRA, NSUFR, NSUFR standing, USFWS, FRIA, rec sites, SUA, heliports, wilderness)",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Fetch DE airspace (dipul-spegel + BfN-natur)",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Fetch FR drone zones (IGN Géoportail)",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Fetch IE + EE + NL zones",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Fetch NOTAMs (FIR-based)",
+      "status": "ok",
+      "detail": "2/2 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Flutter CI",
+      "status": "ok",
+      "detail": "3/3 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Kör om kastade schemakörningar",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Publish countries.json to Gist",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Tools-tester",
+      "status": "ok",
+      "detail": "3/3 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "feed-renderbarhet",
+      "status": "ok",
+      "detail": "2/2 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "fetch-at-zones",
+      "status": "ok",
+      "detail": "2/2 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "fetch-dk-airspace",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "fetch-dronekoll-analytics",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "fetch-ee-zones",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "fetch-fi-airspace",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "fetch-fi-efr",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "fetch-fi-tower-hours",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "fetch-is-zones",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "fetch-lu-zones",
+      "status": "fail",
+      "detail": "2/2 FAIL",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "fetch-si-airspace",
+      "status": "warn",
+      "detail": "1/2 FAIL",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "fetch-sk-reservations",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "fetch-sk-zones",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "web-optimize-airspace",
+      "status": "ok",
+      "detail": "1/1 OK",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "GitHub Actions (24h): täckning",
+      "status": "info",
+      "detail": "52 körningar över 36 workflows bedömda — hela dygnet täckt",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Cron-pulsen",
+      "status": "ok",
+      "detail": "44 schemalagda workflows, 1 i grace efter cron-omläggning — alla tickar enligt schema",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Puls: fetch-si-zones.yml",
+      "status": "info",
+      "detail": "avstängd enligt beslut — utfasad 2026-08-05 — CAA-licensen underkändes 2026-07-23, ersatt av si-aviation/si-nature/si-built",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Puls: dagliga-rapporter.yml",
+      "status": "info",
+      "detail": "cron ändrad för 1d sedan — inväntar första körningen enligt nya schemat",
+      "last_modified": null,
+      "url": null,
+      "kind": "other"
+    },
+    {
+      "name": "Kastade schemakörningar (7 d)",
+      "status": "ok",
+      "detail": "0 av 223 schemalagda körningar avbrutna utan senare lyckad körning",
+      "last_modified": null,
+      "url": null,
+      "kind": "other",
+      "titel": "Kastade schemakörningar",
+      "explain": "Robotarna i molnet står i en gemensam kö för att inte skriva över varandra. Kön har bara EN väntplats: kommer morgonens körningar sent knuffas de väntande ut och avbryts — och en avbruten körning gör ingenting alls, larmar inte heller. Måndagen den 31 augusti 2026 försvann åtta schemalagda hämtningar så, utan att någon rad på den här sidan såg det. Raden räknar avbrutna schemalagda körningar de senaste sju dygnen som inte redan körts om med lyckat resultat. Sedan 2 september 2026 kör en daglig robot (13:07 UTC) om dem automatiskt; gul här betyder att en hämtning uteblev och att omkörningen ännu inte lyckats."
+    },
+    {
+      "name": "Actions-minuter",
+      "status": "ok",
+      "detail": "≈2305 min hittills (855 körningar, 25 dygn in). Störst: Flutter CI 447, Tools-tester 291. Prognos hela månaden ≈2831 av 3000 min. Golv: rundat per körning, GitHub debiterar per jobb",
+      "last_modified": null,
+      "url": null,
+      "kind": "other",
+      "titel": "Actions-minuter (molnrobotarnas budget)",
+      "explain": "Robotarna som hämtar luftrumsdata kör på GitHubs servrar, och kontot har ett tak för hur många minuter de får kosta per månad. Tar minuterna slut stannar ALLT: hämtningarna, den här besiktningen, och därmed den här sidan — utan felmeddelande. Det ser likadant ut som en lugn dag. Raden räknar förbrukningen hittills i månaden och räknar upp den till en prognos för hela månaden. Gul betyder att takten pekar mot att taket spräcks, inte att det redan har hänt. Siffran är en lägsta uppskattning — den exakta finns hos GitHub."
+    },
+    {
       "name": "Shapely-vakten",
       "status": "ok",
       "detail": "25 workflows kör shapely-beroende kod — alla installerar shapely",
@@ -5437,7 +5807,7 @@
     {
       "name": "SI/PT regeltexter",
       "status": "info",
-      "detail": "regelsidan har ändrats sedan baselinen: PT — läs igenom och avancera baselinen om ändringen är redaktionell",
+      "detail": "1 sidor oförändrade med ankare på plats, men (1 ej nådda: pt) — ej fullt bedömbar",
       "last_modified": null,
       "url": "https://www.anac.pt/vPT/Generico/drones/categoria_aberta/Paginas/CategoriaAberta.aspx",
       "kind": "rules",
@@ -5458,8 +5828,8 @@
   "flippko": {
     "matbar": true,
     "status": "ok",
-    "detalj": "kön är tom — inga flippar väntar · asc_versions.json skriven 2026-12-25 (0 d sedan)",
-    "asc_alder_dygn": 0,
+    "detalj": "kön är tom — inga flippar väntar · asc_versions.json skriven 2026-12-25 (1 d sedan)",
+    "asc_alder_dygn": 1,
     "antal": 0,
     "nyckel": "e3b0c44298fc1c14",
     "titel": "🕰️ Flippkön: 0 försenade",
@@ -5750,5 +6120,222 @@
         "fornya": []
       }
     }
+  },
+  "schema_drift": [
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "US",
+      "label": "rec-sites",
+      "url": "https://pappilappi.com/airspace/us-rec-sites.geojson",
+      "changes": [
+        "fält borttagna: remark"
+      ],
+      "diagnosis": "Fältet remark har tagits bort helt ur egenskapsuppsättningen, medan antalet features (2172), geometrityp (Polygon) och övriga nycklar är oförändrade. Den troligaste orsaken är en mindre uppströmsändring i formatet där det beskrivande remark-fältet strukits, vilket även syns i att texterna för authority och conditions har omformulerats något. Påverkan är begränsad: parserns uppslag av remark kommer sluta ge värden och eventuell visning av det beskrivande fältet blir tomt, men eftersom geometri och antal zoner är intakta försvinner inga zoner från kartan."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "US",
+      "label": "fria",
+      "url": "https://pappilappi.com/airspace/us-fria.geojson",
+      "changes": [
+        "fält borttagna: remark"
+      ],
+      "diagnosis": "Fältet remark har tagits bort från egenskaperna, medan alla övriga nycklar (authority, conditions, dataSource, identifier, licenseId, lowerLimit, name, siteUrl, type, upperLimit) kvarstår oförändrade och geometrin fortfarande är Polygon. Eftersom antalet features samtidigt ökat från 2688 till 2771 pekar detta mot en uppströms uppdatering av datakällan där remark-fältet slopats, snarare än ett trunkerat eller partiellt dataset. Konsekvensen är att parsern inte längre kan slå upp remark-attributet (eventuella beskrivningstexter eller tilläggsinfo försvinner), men zonerna själva bör fortsätta ritas ut på kartan eftersom geometri och övriga identifierande fält är intakta."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "US",
+      "label": "wildlife-refuges",
+      "url": "https://pappilappi.com/airspace/us-wildlife-refuges.geojson",
+      "changes": [
+        "fält borttagna: remark"
+      ],
+      "diagnosis": "Egenskapsfältet \"remark\" har tagits bort helt ur feeden, medan övriga nycklar är oförändrade; samtidigt har siteUrl bytt målformat från fws.gov till ecfr.gov och antalet features sjunkit från 1094 till 1085. Den mest sannolika orsaken är en uppströmsändring i datakällan där fältet remark utgått och länkarna pekats om, snarare än en ren namnbyte, eftersom inget nytt ersättande fält tillkommit. Konsekvensen för parsern är att alla referenser till remark slutar resolvera och kan bli tomma eller ge fel, medan geometrityperna (MultiPolygon/Polygon) är intakta så zonerna i sig bör fortsatt ritas ut. De nio features som försvunnit innebär dock att ett fåtal refugzoner kan saknas på kartan."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "US",
+      "label": "nsufr",
+      "url": "https://pappilappi.com/airspace/us-nsufr.geojson",
+      "changes": [
+        "fält borttagna: remark",
+        "geometrityper: MultiPolygon, Polygon → Polygon"
+      ],
+      "diagnosis": "Fältet remark har försvunnit helt ur egenskapsuppsättningen, och geometrityperna har reducerats från MultiPolygon och Polygon till enbart Polygon. Antalet features är oförändrat (5), vilket pekar på en uppströms formatjustering snarare än ett trunkerat dataset — troligen att remark-fältet tagits bort och att tidigare MultiPolygon-geometrier nu kodas som enskilda Polygon. Dessutom har lowerLimit i exemplet ändrat värdenotation från \"Surface\" till \"GND\", vilket kan vara en värdekodningsändring.\n\nKonsekvensen är att parserns remark-attribut slutar lösas upp och blir tomt, medan zonerna i sig bör fortsätta ritas ut eftersom Polygon stöds; om parsern specifikt förväntar sig MultiPolygon-struktur kan dock enstaka zoner falla bort. Om lowerLimit tolkas mot en fast värdelista bör mappningen för \"GND\" verifieras."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "US",
+      "label": "dc-sfra",
+      "url": "https://pappilappi.com/airspace/us-dc-sfra.geojson",
+      "changes": [
+        "fält borttagna: remark"
+      ],
+      "diagnosis": "Fältet remark har tagits bort från egenskaperna, medan övriga nycklar, geometrityp (Polygon) och antalet features (1) är oförändrade. Innehållet i remark verkar delvis ha flyttats över till conditions, som nu innehåller den regelhänvisning till 14 CFR part 93 subpart V som tidigare låg i remark — detta pekar på en mindre uppströms formatändring där informationen omfördelats snarare än ett namnbyte eller geometriändring. Observera även att upperLimit ändrats från \"18,000 ft MSL\" till \"18000 ft MSL\" (borttaget tusentalskomma), vilket kan störa parsning om värdet tolkas som text med specifikt format. Den sannolika effekten är att attributet remark slutar resolvas och visas som tomt i appen, men själva zonen bör fortsatt ritas ut på kartan eftersom geometrin och identifierande fält är intakta."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "US",
+      "label": "heliports",
+      "url": "https://pappilappi.com/airspace/us-heliports.geojson",
+      "changes": [
+        "fält borttagna: remark"
+      ],
+      "diagnosis": "Fältet remark saknas i den nya fingeravtrycket, och dess tidigare innehåll (\"Hospital helipad · FAA ID: AK38 · Privat\") återfinns nu i fältet conditions, vars gamla text (\"FAA does NOT mandate a specific buffer d\") försvunnit; samtidigt har siteUrl bytt värde. Detta pekar mot en uppströms formatändring där remark tagits bort och conditions återanvänts för att bära remark-texten, snarare än en ren omdöpning. Parsern kommer sluta hitta attributet remark och istället läsa helipad-beskrivningen under conditions, vilket kan förvränga visade villkorstexter; feature-antalet sjönk marginellt (1636 → 1635), så enstaka zon kan ha fallit bort men geometrin (Point) är oförändrad och zonerna bör i huvudsak finnas kvar på kartan."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "US",
+      "label": "sua",
+      "url": "https://pappilappi.com/airspace/us-sua.geojson",
+      "changes": [
+        "fält borttagna: remark",
+        "geometrityper: MultiPolygon, Polygon → Polygon"
+      ],
+      "diagnosis": "Fältet remark har tagits bort helt ur egenskaperna, och geometrierna som tidigare innehöll både MultiPolygon och Polygon består nu enbart av Polygon; samtidigt har antalet features ökat marginellt från 1498 till 1501. Den troligaste orsaken är en uppströmsförändring i FAA-feeden där tidigare MultiPolygon-zoner delats upp i separata Polygon-features (vilket förklarar det högre antalet) och där remark-fältet slopats, möjligen sammanslaget med conditions som nu har annan textformulering. Konsekvensen är att parsern inte längre kan slå upp remark-attributet (det blir tomt/null i gränssnittet), medan logik som förutsätter MultiPolygon-geometri bör ses över; själva zonerna bör dock fortsatt visas på kartan eftersom identifier, name och geometri finns kvar."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "US",
+      "label": "classes",
+      "url": "https://pappilappi.com/airspace/us-classes.geojson",
+      "changes": [
+        "fält borttagna: remark",
+        "geometrityper: MultiPolygon, Polygon → Polygon"
+      ],
+      "diagnosis": "Fältet remark har tagits bort helt, och geometrityperna har reducerats från både MultiPolygon och Polygon till enbart Polygon; samtidigt verkar remarkens innehåll ha flyttats in i conditions (jämför gamla conditions \"See UASFM grid...\" mot nya \"Class B controlled airspace...\" som liknar den gamla remark-texten). Antalet features är oförändrat (1798), vilket tyder på en uppströms formatändring där tidigare MultiPolygon-geometrier konverterats till Polygon och fältet remark slagits ihop med eller ersatts av conditions, snarare än ett trunkerat dataset. Parsern slutar sannolikt resolva attributet remark (blir null/saknas), och om parsern förväntar sig MultiPolygon kan vissa zoner med sammansatt geometri felritas eller försvinna från kartan; dessutom har conditions nu ett annat innehåll än tidigare, vilket kan påverka texter som visas för användaren."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "US",
+      "label": "nps",
+      "url": "https://pappilappi.com/airspace/us-nps.geojson",
+      "changes": [
+        "fält borttagna: remark, upperLimit"
+      ],
+      "diagnosis": "Två egenskapsfält har försvunnit i den nya versionen: remark och upperLimit är borttagna, medan geometrityperna (Polygon och MultiPolygon) är oförändrade och antalet features endast minskat marginellt från 442 till 437. Den mest sannolika orsaken är en förändring uppströms där dessa fält tagits bort eller slagits ihop med andra, vilket också antyds av att innehållet i conditions och siteUrl har ändrat karaktär. För appens parser innebär det att attributen remark och upperLimit inte längre går att lösa upp och därför blir tomma, vilket särskilt påverkar höjdbegränsningen (upperLimit); zonerna själva bör dock fortsätta ritas ut på kartan eftersom geometrin är intakt."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "NO",
+      "label": "no-nve-infra",
+      "url": "https://pappilappi.com/airspace/no-nve-infra.geojson",
+      "changes": [
+        "nya fält: _zoneType, authority, dataSource, municipality, name, operator, siteUrl, status, type"
+      ],
+      "diagnosis": "Strukturellt har nio nya fält tillkommit (_zoneType, authority, dataSource, municipality, name, operator, siteUrl, status, type) medan samtliga gamla nycklar finns kvar, och flera av de nya speglar befintliga: name motsvarar SaksTittel, operator motsvarar Tiltakshaver, municipality motsvarar Lokalisering och siteUrl motsvarar sakslenke. Den mest sannolika orsaken är ett uppströms formatbyte där feedet berikats med ett normaliserat, app-anpassat fältskikt (_zoneType \"NO_INFRA_NVE\", dataSource \"nve\") ovanpå de råa NVE-/ESRI-fälten, snarare än en ren namnändring. Eftersom inga gamla fält försvunnit bör parsern fortsätta fungera, men den missar nu de standardiserade fälten om den bara läser de gamla nycklarna; feature_count har dessutom minskat från 36 till 35, så en zon kan ha fallit bort från kartan."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "FI",
+      "label": "fi-temporary",
+      "url": "https://pappilappi.com/airspace/fi-temporary.geojson",
+      "changes": [
+        "fält borttagna: lowerLimit",
+        "nya fält: end_time, message, start_time"
+      ],
+      "diagnosis": "Fältet lowerLimit har försvunnit medan tre nya fält tillkommit: start_time, end_time och message, där start_time respektive end_time i exemplet innehåller samma värden som startDate/endDate och message speglar innehållet i notes. Detta tyder på en uppströms formatändring där tidsfälten dubblerats under nya namn och notes-innehållet speglats till message, snarare än en ren omdöpning, eftersom de gamla fälten startDate, endDate och notes finns kvar. Borttagningen av lowerLimit innebär att zonens nedre höjdgräns inte längre kan resolveras och riskerar att tolkas som noll eller saknad, vilket kan påverka höjdfiltrering i appen. Samtidigt sjönk antalet features från 314 till 299, vilket kan vara en normal variation i tillfälliga zoner men bör bevakas för att utesluta ett trunkerat dataset."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "FI",
+      "label": "fi-permanent",
+      "url": "https://pappilappi.com/airspace/fi-permanent.geojson",
+      "changes": [
+        "nya fält: authority, authority_url, country, dataSource, identifier, lowerLimit, source, start_time, uom, upperLimit, upperRef, url"
+      ],
+      "diagnosis": "Strukturellt har tolv nya fält tillkommit (authority, authority_url, country, dataSource, identifier, lowerLimit, source, start_time, uom, upperLimit, upperRef, url) medan samtliga tidigare fält finns kvar; geometrityp är oförändrad (Polygon) och antalet features har ökat från 233 till 245. Notera att start_time i exemplet speglar samma värde som startDate, vilket tillsammans med nya höjdfält (lowerLimit/upperLimit/upperRef/uom) och metadatafält tyder på en uppströms formatändring där feeden berikats med höjdbegränsningar och källinformation, snarare än en ren namnändring. Eftersom inga gamla nycklar försvunnit bör befintlig parsning av zoner, namn och datum fortsätta fungera och zonerna kvarstå på kartan, men den nya höjd- och myndighetsinformationen (lowerLimit, upperLimit, authority m.fl.) ignoreras tills parsern uppdateras. De tolv extra features kan vara nya zoner eller enbart tillkomna poster — detta kan inte avgöras ur fingeravtrycket."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "FI",
+      "label": "fi-natur",
+      "url": "https://pappilappi.com/airspace/fi-natur.geojson",
+      "changes": [
+        "fält borttagna: lowerLimit, lowerRef, uom, upperLimit, upperRef"
+      ],
+      "diagnosis": "De fem höjdrelaterade fälten lowerLimit, lowerRef, upperLimit, upperRef och uom har försvunnit helt ur egenskapsuppsättningen, samtidigt som antalet features minskat från 2099 till 1778. Eftersom inga nya fält tillkommit som ersättning tyder detta inte på en ren omdöpning utan snarare på en förändring i uppströmsformatet där höjdinformationen tagits bort, kombinerat med ett beskuret eller delvis dataset givet de ~321 bortfallna zonerna. I appens parser slutar höjdattributen (undre/övre gräns, referens och enhet) att resolvera och kan falla tillbaka på standardvärden eller null, och de 321 zoner som saknas försvinner från kartan."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "ES",
+      "label": "es-parques",
+      "url": "https://pappilappi.com/airspace/es-parques.geojson",
+      "changes": [
+        "nya fält: park_name"
+      ],
+      "diagnosis": "Ett nytt fält, park_name, har tillkommit medan alla tidigare property-nycklar finns kvar oförändrade; antalet features (27), geometrityperna (MultiPolygon, Polygon) och övriga värden är identiska. Det mest sannolika är en additiv förändring uppströms där leverantören lagt till ett extra namnfält, möjligen för att komplettera eller framtidsersätta befintliga \"Nombre\"/\"Nombre Parque\"/\"name\". Eftersom inga befintliga fält försvunnit eller bytt namn bör appens parser fortsätta lösa samma attribut som tidigare och inga zoner bör falla bort från kartan; det nya park_name ignoreras tills parsern uttryckligen mappar det."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "DE",
+      "label": "de-schifffahrtsanlagen",
+      "url": "https://pappilappi.com/airspace/de/schifffahrtsanlagen.geojson",
+      "changes": [
+        "fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit",
+        "nya fält: lower_limit_m_agl"
+      ],
+      "diagnosis": "De tre fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har försvunnit och ersatts av ett enda fält lower_limit_m_agl, som i exemplet bär samma värde (0) med enhet och referens (meter AGL) inbakade i fältnamnet. Den troligaste orsaken är en uppströms formatförändring där den undre höjdgränsen konsoliderats till en förutbestämd enhet och referens istället för tre separata attribut. Feature-antalet (437) och geometrityperna (Polygon) är oförändrade, så inga zoner bör försvinna från kartan, men parserns läsning av lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit slutar fungera och undre höjdgränsen kommer att sakna värde tills den mappas mot lower_limit_m_agl."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "DE",
+      "label": "de-seewasserstrassen",
+      "url": "https://pappilappi.com/airspace/de/seewasserstrassen.geojson",
+      "changes": [
+        "fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit",
+        "nya fält: lower_limit_m_agl"
+      ],
+      "diagnosis": "De tre separata fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har försvunnit och ersatts av ett enda fält lower_limit_m_agl, vilket tyder på att höjdinformationen slagits samman till ett konsoliderat fält där enhet (meter) och referens (AGL) nu är inbakade i fältnamnet istället för att anges explicit. Den troligaste orsaken är en förändring i uppströmsformatet där den nedre höjdgränsens kodning gjorts om. Parsern kommer sannolikt att sluta hitta de tre gamla fälten och därmed misslyckas med att läsa ut nedre höjdgräns, enhet och referens om den inte uppdateras för det nya fältet. Dessutom har antalet features minskat från 14 till 12, så två zoner kan ha försvunnit från kartan."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "DE",
+      "label": "de-labore",
+      "url": "https://pappilappi.com/airspace/de/labore.geojson",
+      "changes": [
+        "fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit",
+        "nya fält: lower_limit_m_agl"
+      ],
+      "diagnosis": "De tre tidigare fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har tagits bort och ersatts av ett enda nytt fält lower_limit_m_agl, som i exempelfeaturen bär samma värde (int:0) med enheten meter och referensen AGL nu inbakade i fältnamnet. Sannolik orsak är en uppströms formatändring där den tredelade höjdangivelsen slagits ihop till ett förenklat, enhetsnormaliserat fält; feature_count (4) och geometrityp (Polygon) är oförändrade, så datamängden verkar komplett och inte trunkerad. Konsekvensen är att parserns uppslag mot lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit slutar fungera och ger tomma höjdvärden om inte parsern uppdateras till lower_limit_m_agl. Zonerna bör dock fortsatt ritas ut på kartan eftersom geometrin och övriga nyckelfält är intakta."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "DE",
+      "label": "de-internationale_organisationen",
+      "url": "https://pappilappi.com/airspace/de/internationale_organisationen.geojson",
+      "changes": [
+        "fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit",
+        "nya fält: lower_limit_m_agl"
+      ],
+      "diagnosis": "De tre fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har försvunnit och ersatts av ett enda fält lower_limit_m_agl, som i exemplet bär samma värde (int:0) som den tidigare lower_limit_altitude. Detta ser ut som en konsolidering uppströms där höjdreferens (AGL) och enhet (meter) nu bakats in i fältnamnet istället för att anges separat, alltså en förändring av källans format snarare än en ren omdöpning. Parsern slutar sannolikt att hitta de tre gamla nyckelnamnen för undre höjdgräns och måste läsa lower_limit_m_agl istället, annars riskerar undre gränsen att bli tom; geometrin är oförändrad (Polygon) och antalet features ökade från 59 till 61, så zonerna bör inte försvinna från kartan."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "DE",
+      "label": "de-diplomatische_vertretungen",
+      "url": "https://pappilappi.com/airspace/de/diplomatische_vertretungen.geojson",
+      "changes": [
+        "fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit",
+        "nya fält: lower_limit_m_agl"
+      ],
+      "diagnosis": "De tre fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har försvunnit och ersatts av ett enda fält lower_limit_m_agl, som i exemplet bär värdet int:0 — alltså tycks den tidigare höjden, höjdreferensen (AGL) och enheten (m) ha slagits ihop till ett förkodat fält i meter över mark. Den mest sannolika orsaken är en förändring i formatet uppströms där höjdangivelsen normaliserats, inte en trunkering, eftersom feature_count till och med ökat något (303 till 305) och geometrin fortsatt är Polygon. Konsekvensen är att parserns uppslag mot lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit slutar matcha och ger tomma värden, så nedre höjdgränsen måste nu läsas från lower_limit_m_agl. Zonerna bör fortfarande ritas ut på kartan eftersom geometri och antal är intakta, men höjdinformationen riskerar att visas fel eller saknas tills parsern uppdateras."
+    },
+    {
+      "detected": "2026-12-10T12:27:35.987114+00:00",
+      "iso": "DE",
+      "label": "de-justizvollzugsanstalten",
+      "url": "https://pappilappi.com/airspace/de/justizvollzugsanstalten.geojson",
+      "changes": [
+        "fält borttagna: lower_limit_alt_ref, lower_limit_altitude, lower_limit_unit",
+        "nya fält: lower_limit_m_agl"
+      ],
+      "diagnosis": "De tre tidigare fälten lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit har tagits bort och ersatts av ett enda nytt fält lower_limit_m_agl, som i exemplet har värdet int:0 — alltså verkar höjdangivelsen ha slagits ihop till ett fält med fast enhet (meter) och referens (AGL) inbyggd i namnet. Den mest sannolika orsaken är en förändring i uppströmsformatet där höjdinformationen omstrukturerats, inte ett trunkerat dataset, eftersom antalet features är oförändrat (353) och geometrin fortfarande är Polygon. Konsekvensen är att parserns uppslag av lower_limit_alt_ref, lower_limit_altitude och lower_limit_unit slutar fungera, så den nedre höjdgränsen kan bli oläsbar eller saknas tills parsern läser lower_limit_m_agl i stället; zonerna själva bör dock finnas kvar på kartan eftersom geometri och antal är intakta."
+    }
+  ],
+  "incident": {
+    "summary": "Dagens körning visar ett fel bland 450 kontroller: hämtningen av zondata för Luxemburg (fetch-lu-zones) misslyckades på båda sina försök. Eftersom felet är isolerat till just denna källa och inga andra feeds i samma körning rapporterar fel, finns det inget som tyder på en gemensam orsak som en nedsläckt värd eller ett brett CI-avbrott. Sannolikt handlar det om ett problem specifikt för den luxemburgska källan, exempelvis ett tillfälligt avbrott hos uppströmsmyndigheten eller en ändrad URL/endpoint. De elva varningarna är separata och bör bedömas för sig. Som första åtgärd rekommenderas att manuellt öppna käll-URL:en för fetch-lu-zones och kontrollera svaret (statuskod och innehåll) för att avgöra om det är ett uppströmsavbrott eller en trasig endpoint.",
+    "model": "claude-opus-4-8",
+    "generated": "2026-12-26T05:41:03.521689+00:00"
   }
 }
