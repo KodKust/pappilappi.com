@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-27T05:59:40.472493+00:00",
+  "generated": "2026-12-27T11:35:07.167662+00:00",
   "summary": {
     "fail": 0,
     "fail_provpunkter": 2,
     "warn": 13,
-    "ok": 289,
+    "ok": 281,
     "total_checks": 408,
     "countries_total": 55,
     "countries_ok": 49
@@ -635,7 +635,7 @@
         {
           "name": "EU-Aerodromes Gist (lu.json)",
           "status": "ok",
-          "detail": "31d sen, 14 fält",
+          "detail": "32d sen, 14 fält",
           "last_modified": "2026-11-25T06:09:51.168263+00:00",
           "url": null,
           "kind": "gist",
@@ -691,7 +691,7 @@
         {
           "name": "Provpunkter: myndighetens svar",
           "status": "ok",
-          "detail": "18 punkter: 18 stämmer (zon och nivå), varav 2 med appen strängare · prövat 2026-12-27 05:56Z",
+          "detail": "18 punkter: 18 stämmer (zon och nivå), varav 2 med appen strängare · prövat 2026-12-27 11:32Z",
           "last_modified": null,
           "url": null,
           "kind": "upstream",
@@ -773,7 +773,7 @@
         {
           "name": "Feed: si-aviation",
           "status": "ok",
-          "detail": "data oförändrad sedan 1d sen, 86 kB",
+          "detail": "data oförändrad sedan 2d sen, 86 kB",
           "last_modified": "2026-12-25T06:45:33+00:00",
           "url": "https://pappilappi.com/airspace/si-aviation.geojson?cb=20260805a",
           "kind": "feed",
@@ -784,7 +784,7 @@
         {
           "name": "Feed: si-nature",
           "status": "ok",
-          "detail": "data oförändrad sedan 1d sen, 2717 kB",
+          "detail": "data oförändrad sedan 2d sen, 2717 kB",
           "last_modified": "2026-12-25T06:45:33+00:00",
           "url": "https://pappilappi.com/airspace/si-nature.geojson?cb=20260805a",
           "kind": "feed",
@@ -795,7 +795,7 @@
         {
           "name": "Feed: si-built",
           "status": "ok",
-          "detail": "hämtad 9h sen, 13 kB",
+          "detail": "hämtad 15h sen, 13 kB",
           "last_modified": "2026-12-26T20:02:51+00:00",
           "url": "https://pappilappi.com/airspace/si-built/",
           "kind": "feed",
@@ -805,7 +805,7 @@
         {
           "name": "EU-Aerodromes Gist (si.json)",
           "status": "ok",
-          "detail": "31d sen, 46 fält",
+          "detail": "32d sen, 46 fält",
           "last_modified": "2026-11-25T06:09:50.980038+00:00",
           "url": null,
           "kind": "gist",
@@ -814,13 +814,13 @@
         },
         {
           "name": "SI: zonkanter mot myndighetens",
-          "status": "ok",
-          "detail": "461 zoner mätta: 73 oförändrade, 388 med finare kant, 0 med myndighetens egen kant · sämsta förenklade zonen täcker 99.0 %",
+          "status": "info",
+          "detail": "si-nature, si-built-index: färdiga filen är INTE mätt mot källan (byggd innan hämtaren fick mätningen)",
           "last_modified": null,
           "url": "https://pappilappi.com/airspace/si-nature.geojson",
           "kind": "upstream",
           "titel": "Zonernas kant mot myndighetens",
-          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent."
+          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent. Här mäts också den färdiga filen: varje zon från myndigheten jämförs med det som ligger på servern, både hur stor del som täcks och hur långt in från kanten det djupaste hålet ligger. Den mätningen stoppar aldrig en publicering; hittar den något blir raden gul."
         },
         {
           "name": "SI flygplatser: hämtsteget",
@@ -881,7 +881,7 @@
         {
           "name": "Provpunkter: myndighetens svar",
           "status": "ok",
-          "detail": "23 punkter: 14 stämmer (zon och nivå), varav 1 med appen strängare, 9 kända och daterade avvikelser · 1 håller nu (märkningen kan strykas) · prövat 2026-12-27 05:56Z",
+          "detail": "23 punkter: 14 stämmer (zon och nivå), varav 1 med appen strängare, 9 kända och daterade avvikelser · 1 håller nu (märkningen kan strykas) · prövat 2026-12-27 11:32Z",
           "last_modified": null,
           "url": null,
           "kind": "upstream",
@@ -1045,7 +1045,7 @@
         {
           "name": "Feed: ch-uas-aktivitaetszonen",
           "status": "ok",
-          "detail": "hämtad 49 min sen, 64 kB",
+          "detail": "hämtad 6h sen, 64 kB",
           "last_modified": "2026-12-27T05:08:17+00:00",
           "url": "https://pappilappi.com/airspace/ch-uas-aktivitaetszonen.geojson",
           "kind": "feed",
@@ -1089,7 +1089,7 @@
         {
           "name": "Feed: ch-schiessanzeigen",
           "status": "ok",
-          "detail": "hämtad 49 min sen, 493 kB",
+          "detail": "hämtad 6h sen, 493 kB",
           "last_modified": "2026-12-27T05:08:17+00:00",
           "url": "https://pappilappi.com/airspace/ch-schiessanzeigen.geojson",
           "kind": "feed",
@@ -1100,7 +1100,7 @@
         {
           "name": "EU-Aerodromes Gist (ch.json)",
           "status": "ok",
-          "detail": "31d sen, 121 fält",
+          "detail": "32d sen, 121 fält",
           "last_modified": "2026-11-25T06:09:49.334045+00:00",
           "url": null,
           "kind": "gist",
@@ -1156,7 +1156,7 @@
         {
           "name": "Provpunkter: myndighetens svar",
           "status": "ok",
-          "detail": "22 punkter: 20 stämmer (zon och nivå), varav 1 med appen strängare, 1 kända och daterade avvikelser, 1 vilande · prövat 2026-12-27 05:56Z",
+          "detail": "22 punkter: 20 stämmer (zon och nivå), varav 1 med appen strängare, 1 kända och daterade avvikelser, 1 vilande · prövat 2026-12-27 11:32Z",
           "last_modified": null,
           "url": null,
           "kind": "upstream",
@@ -1192,19 +1192,19 @@
         {
           "name": "Feed: sk-zones",
           "status": "ok",
-          "detail": "hämtad 23h sen, 776 kB",
-          "last_modified": "2026-12-26T06:27:42+00:00",
+          "detail": "hämtad 5h sen, 776 kB",
+          "last_modified": "2026-12-27T06:27:25+00:00",
           "url": "https://pappilappi.com/airspace/sk-zones.geojson?cb=20260611a",
           "kind": "feed",
           "titel": "Slovakiens drönarzoner",
           "explain": "Officiella zoner från transportmyndigheten (Dopravný úrad). Hämtas varje dag (tillfälliga förbud läggs in med kort varsel). Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-28"
+          "next_due": "2026-12-29"
         },
         {
           "name": "Feed: sk-reservations",
           "status": "ok",
-          "detail": "hämtad 1 min sen, 61 kB",
-          "last_modified": "2026-12-27T05:56:24+00:00",
+          "detail": "hämtad 5h sen, 61 kB",
+          "last_modified": "2026-12-27T06:27:38+00:00",
           "url": "https://pappilappi.com/airspace/sk-reservations.geojson",
           "kind": "feed",
           "titel": "Slovakiens aktiva luftrumsreservationer",
@@ -1214,7 +1214,7 @@
         {
           "name": "EU-Aerodromes Gist (sk.json)",
           "status": "ok",
-          "detail": "31d sen, 118 fält",
+          "detail": "32d sen, 118 fält",
           "last_modified": "2026-11-25T06:09:50.791542+00:00",
           "url": null,
           "kind": "gist",
@@ -1234,7 +1234,7 @@
         {
           "name": "SK: flygplatsområden (ATZ) från LPS SR",
           "status": "ok",
-          "detail": "21 ATZ, hämtade hos LPS SR 2026-12-26 (1 dygn sedan)",
+          "detail": "21 ATZ, hämtade hos LPS SR 2026-12-27 (0 dygn sedan)",
           "last_modified": null,
           "url": "https://pappilappi.com/airspace/sk-zones.geojson",
           "kind": "upstream",
@@ -1319,7 +1319,7 @@
         {
           "name": "Provpunkter: myndighetens svar",
           "status": "ok",
-          "detail": "21 punkter: 18 stämmer (zon och nivå), varav 2 med appen strängare, 3 kända och daterade avvikelser · prövat 2026-12-27 05:56Z",
+          "detail": "21 punkter: 18 stämmer (zon och nivå), varav 2 med appen strängare, 3 kända och daterade avvikelser · prövat 2026-12-27 11:32Z",
           "last_modified": null,
           "url": null,
           "kind": "upstream",
@@ -1402,12 +1402,12 @@
         {
           "name": "NL: zonkanter mot myndighetens",
           "status": "info",
-          "detail": "filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen",
+          "detail": "nl-ed269, nl-pdok-natura: färdiga filen är INTE mätt mot källan (byggd innan hämtaren fick mätningen) · filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen",
           "last_modified": null,
           "url": "https://pappilappi.com/airspace/nl-pdok-natura.geojson",
           "kind": "upstream",
           "titel": "Zonernas kant mot myndighetens",
-          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent."
+          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent. Här mäts också den färdiga filen: varje zon från myndigheten jämförs med det som ligger på servern, både hur stor del som täcks och hur långt in från kanten det djupaste hålet ligger. Den mätningen stoppar aldrig en publicering; hittar den något blir raden gul."
         },
         {
           "name": "NL: zonfilen från IenW — utgåva och delzoner",
@@ -1468,7 +1468,7 @@
         {
           "name": "Provpunkter: myndighetens svar",
           "status": "ok",
-          "detail": "25 punkter: 20 stämmer (zon och nivå), varav 1 med appen strängare, 3 kända och daterade avvikelser, 2 vilande · prövat 2026-12-27 05:56Z",
+          "detail": "25 punkter: 20 stämmer (zon och nivå), varav 1 med appen strängare, 3 kända och daterade avvikelser, 2 vilande · prövat 2026-12-27 11:32Z",
           "last_modified": null,
           "url": null,
           "kind": "upstream",
@@ -1686,7 +1686,7 @@
         {
           "name": "Primär (geojson-static)",
           "status": "ok",
-          "detail": "hämtad 1h sen, 1508 kB",
+          "detail": "hämtad 7h sen, 1508 kB",
           "last_modified": "2026-12-27T04:02:05+00:00",
           "url": "https://pappilappi.com/airspace/ie-ed269.geojson",
           "kind": "feed",
@@ -1753,7 +1753,7 @@
         {
           "name": "Provpunkter: myndighetens svar",
           "status": "ok",
-          "detail": "23 punkter: 22 stämmer (zon och nivå), varav 17 med appen strängare, 1 kända och daterade avvikelser · prövat 2026-12-27 05:56Z",
+          "detail": "23 punkter: 22 stämmer (zon och nivå), varav 17 med appen strängare, 1 kända och daterade avvikelser · prövat 2026-12-27 11:32Z",
           "last_modified": null,
           "url": null,
           "kind": "upstream",
@@ -1797,7 +1797,7 @@
         {
           "name": "EU-Aerodromes Gist (pt.json)",
           "status": "ok",
-          "detail": "31d sen, 199 fält",
+          "detail": "32d sen, 199 fält",
           "last_modified": "2026-11-25T06:09:50.018810+00:00",
           "url": null,
           "kind": "gist",
@@ -1871,7 +1871,7 @@
         {
           "name": "Provpunkter: myndighetens svar",
           "status": "ok",
-          "detail": "17 punkter: 14 stämmer (zon och nivå), varav 4 med appen strängare, 2 kända och daterade avvikelser, 1 vilande · prövat 2026-12-27 05:56Z",
+          "detail": "17 punkter: 14 stämmer (zon och nivå), varav 4 med appen strängare, 2 kända och daterade avvikelser, 1 vilande · prövat 2026-12-27 11:32Z",
           "last_modified": null,
           "url": null,
           "kind": "upstream",
@@ -1950,7 +1950,7 @@
         {
           "name": "EU-Aerodromes Gist (is.json)",
           "status": "ok",
-          "detail": "31d sen, 78 fält",
+          "detail": "32d sen, 78 fält",
           "last_modified": "2026-11-25T06:09:50.214927+00:00",
           "url": null,
           "kind": "gist",
@@ -1959,13 +1959,13 @@
         },
         {
           "name": "IS: zonkanter mot myndighetens",
-          "status": "ok",
-          "detail": "287 zoner mätta: 38 oförändrade, 249 med finare kant, 0 med myndighetens egen kant · sämsta förenklade zonen täcker 99.0 %",
+          "status": "info",
+          "detail": "is-zones: färdiga filen är INTE mätt mot källan (byggd innan hämtaren fick mätningen)",
           "last_modified": null,
           "url": "https://pappilappi.com/airspace/is-zones.geojson",
           "kind": "upstream",
           "titel": "Zonernas kant mot myndighetens",
-          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent."
+          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent. Här mäts också den färdiga filen: varje zon från myndigheten jämförs med det som ligger på servern, både hur stor del som täcks och hur långt in från kanten det djupaste hålet ligger. Den mätningen stoppar aldrig en publicering; hittar den något blir raden gul."
         },
         {
           "name": "Regler (lastVerified)",
@@ -2016,7 +2016,7 @@
         {
           "name": "Provpunkter: myndighetens svar",
           "status": "ok",
-          "detail": "22 punkter: 13 stämmer (zon och nivå), 2 kända och daterade avvikelser, 7 vilande · 1 håller nu (märkningen kan strykas) · prövat 2026-12-27 05:56Z",
+          "detail": "22 punkter: 13 stämmer (zon och nivå), 2 kända och daterade avvikelser, 7 vilande · 1 håller nu (märkningen kan strykas) · prövat 2026-12-27 11:32Z",
           "last_modified": null,
           "url": null,
           "kind": "upstream",
@@ -2048,7 +2048,7 @@
         {
           "name": "Feed: ee-zones",
           "status": "ok",
-          "detail": "hämtad 1h sen, 246 kB",
+          "detail": "hämtad 7h sen, 246 kB",
           "last_modified": "2026-12-27T04:02:10+00:00",
           "url": "https://pappilappi.com/airspace/ee-zones.geojson?cb=20260611a",
           "kind": "feed",
@@ -2059,7 +2059,7 @@
         {
           "name": "EU-Aerodromes Gist (ee.json)",
           "status": "ok",
-          "detail": "31d sen, 46 fält",
+          "detail": "32d sen, 46 fält",
           "last_modified": "2026-11-25T06:09:50.411133+00:00",
           "url": null,
           "kind": "gist",
@@ -2068,13 +2068,13 @@
         },
         {
           "name": "EE: zonkanter mot myndighetens",
-          "status": "ok",
-          "detail": "207 zoner mätta: 160 oförändrade, 47 med finare kant, 0 med myndighetens egen kant · sämsta förenklade zonen täcker 99.1 %",
+          "status": "info",
+          "detail": "ee-zones: färdiga filen är INTE mätt mot källan (byggd innan hämtaren fick mätningen)",
           "last_modified": null,
           "url": "https://pappilappi.com/airspace/ee-zones.geojson",
           "kind": "upstream",
           "titel": "Zonernas kant mot myndighetens",
-          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent."
+          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent. Här mäts också den färdiga filen: varje zon från myndigheten jämförs med det som ligger på servern, både hur stor del som täcks och hur långt in från kanten det djupaste hålet ligger. Den mätningen stoppar aldrig en publicering; hittar den något blir raden gul."
         },
         {
           "name": "Regler (lastVerified)",
@@ -2125,7 +2125,7 @@
         {
           "name": "Provpunkter: myndighetens svar",
           "status": "ok",
-          "detail": "22 punkter: 18 stämmer (zon och nivå), varav 5 med appen strängare, 4 kända och daterade avvikelser · 1 håller nu (märkningen kan strykas) · prövat 2026-12-27 05:56Z",
+          "detail": "22 punkter: 18 stämmer (zon och nivå), varav 5 med appen strängare, 4 kända och daterade avvikelser · 1 håller nu (märkningen kan strykas) · prövat 2026-12-27 11:32Z",
           "last_modified": null,
           "url": null,
           "kind": "upstream",
@@ -2157,7 +2157,7 @@
         {
           "name": "Feed: at-zones",
           "status": "ok",
-          "detail": "hämtad 2h sen, 571 kB",
+          "detail": "hämtad 8h sen, 571 kB",
           "last_modified": "2026-12-27T03:32:02+00:00",
           "url": "https://pappilappi.com/airspace/at-zones.geojson?cb=20260611a",
           "kind": "feed",
@@ -2168,7 +2168,7 @@
         {
           "name": "EU-Aerodromes Gist (at.json)",
           "status": "ok",
-          "detail": "31d sen, 188 fält",
+          "detail": "32d sen, 188 fält",
           "last_modified": "2026-11-25T06:09:49.564032+00:00",
           "url": null,
           "kind": "gist",
@@ -2177,13 +2177,13 @@
         },
         {
           "name": "AT: zonkanter mot myndighetens",
-          "status": "ok",
-          "detail": "289 zoner mätta: 145 oförändrade, 144 med finare kant, 0 med myndighetens egen kant · sämsta förenklade zonen täcker 99.0 %",
+          "status": "info",
+          "detail": "at-zones: färdiga filen är INTE mätt mot källan (byggd innan hämtaren fick mätningen)",
           "last_modified": null,
           "url": "https://pappilappi.com/airspace/at-zones.geojson",
           "kind": "upstream",
           "titel": "Zonernas kant mot myndighetens",
-          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent."
+          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent. Här mäts också den färdiga filen: varje zon från myndigheten jämförs med det som ligger på servern, både hur stor del som täcks och hur långt in från kanten det djupaste hålet ligger. Den mätningen stoppar aldrig en publicering; hittar den något blir raden gul."
         },
         {
           "name": "Regler (lastVerified)",
@@ -2234,7 +2234,7 @@
         {
           "name": "Provpunkter: myndighetens svar",
           "status": "ok",
-          "detail": "21 punkter: 15 stämmer (zon och nivå), varav 1 med appen strängare, 1 kända och daterade avvikelser, 5 vilande · prövat 2026-12-27 05:56Z",
+          "detail": "21 punkter: 15 stämmer (zon och nivå), varav 1 med appen strängare, 1 kända och daterade avvikelser, 5 vilande · prövat 2026-12-27 11:32Z",
           "last_modified": null,
           "url": null,
           "kind": "upstream",
@@ -2286,7 +2286,7 @@
         {
           "name": "Feed: dk-primary",
           "status": "ok",
-          "detail": "hämtad 1h sen, 2024 kB",
+          "detail": "hämtad 6h sen, 2024 kB",
           "last_modified": "2026-12-27T04:35:58+00:00",
           "url": "https://pappilappi.com/airspace/dk-primary.geojson?cb=20260604b",
           "kind": "feed",
@@ -2297,7 +2297,7 @@
         {
           "name": "Feed: dk-natur",
           "status": "ok",
-          "detail": "hämtad 1h sen, 567 kB",
+          "detail": "hämtad 6h sen, 567 kB",
           "last_modified": "2026-12-27T04:35:58+00:00",
           "url": "https://pappilappi.com/airspace/dk-natur.geojson?cb=20260904a",
           "kind": "feed",
@@ -2308,7 +2308,7 @@
         {
           "name": "Feed: dk-gul",
           "status": "ok",
-          "detail": "hämtad 1h sen, 67 kB",
+          "detail": "hämtad 6h sen, 67 kB",
           "last_modified": "2026-12-27T04:35:58+00:00",
           "url": "https://pappilappi.com/airspace/dk-gul.geojson?cb=20260815a",
           "kind": "feed",
@@ -2352,7 +2352,7 @@
         {
           "name": "EU-Aerodromes Gist (dk.json)",
           "status": "ok",
-          "detail": "31d sen, 136 fält",
+          "detail": "32d sen, 136 fält",
           "last_modified": "2026-11-25T06:09:51.356925+00:00",
           "url": null,
           "kind": "gist",
@@ -2361,13 +2361,13 @@
         },
         {
           "name": "DK: zonkanter mot myndighetens",
-          "status": "ok",
-          "detail": "2 filer — dk-primary: 883 zoner mätta: 449 oförändrade, 434 med finare kant, 0 med myndighetens egen kant · sämsta förenklade zonen täcker 99.0 % · dk-natur: 140 zoner mätta: 128 oförändrade, 12 med finare kant, 0 med myndighetens egen kant · sämsta förenklade zonen täcker 99.0 %",
+          "status": "info",
+          "detail": "dk-primary, dk-natur: färdiga filen är INTE mätt mot källan (byggd innan hämtaren fick mätningen)",
           "last_modified": null,
           "url": "https://pappilappi.com/airspace/dk-primary.geojson",
           "kind": "upstream",
           "titel": "Zonernas kant mot myndighetens",
-          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent."
+          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent. Här mäts också den färdiga filen: varje zon från myndigheten jämförs med det som ligger på servern, både hur stor del som täcks och hur långt in från kanten det djupaste hålet ligger. Den mätningen stoppar aldrig en publicering; hittar den något blir raden gul."
         },
         {
           "name": "DK-ytor burna framåt (saknas hos Trafikstyrelsen)",
@@ -2438,7 +2438,7 @@
         {
           "name": "Provpunkter: myndighetens svar",
           "status": "fail",
-          "detail": "24 punkter: 13 stämmer (zon och nivå), varav 2 med appen strängare, 2 röda, 7 kända och daterade avvikelser, 2 vilande — känd avvikelse förvärrad: GRON_Nordvestlige_Kattegat_93_FYND2 (56.51352, 10.54354) — nytt fel (niva GRON_NATUR kontakta / tillstånd); bokfört: zon_saknas; i dag: förbjudet enligt Trafikstyrelsen (droneregler.dk, BEK 1649/2023; BEK 1025/2026 från 2027-01-01) (GRON_NATUR Kattegat), men appen ger zonen nivån kontakta / tillstånd — GRON_NATUR »Nordvestlige Kattegat« (F127) [dk-natur, golv 0 m AGL, atcContact] [väntar på fix/zonkanter (senast 2027-01-31)] · känd avvikelse förvärrad: GRON_Stevns_Klint_Bufferzone_140_FYND2 (55.25661, 12.41158) — nytt fel (niva GRON_NATUR kontakta / tillstånd); bokfört: zon_saknas; i dag: förbjudet enligt Trafikstyrelsen (droneregler.dk, BEK 1649/2023; BEK 1025/2026 från 2027-01-01) (GRON_NATUR Stevns), men appen ger zonen nivån kontakta / tillstånd — GRON_NATUR »Stevns Klint Bufferzone« (F 08202.00) [dk-natur, golv 0 m AGL, atcContact] [väntar på fix/zonkanter (senast 2027-01-31)] · prövat 2026-12-27 05:56Z",
+          "detail": "24 punkter: 13 stämmer (zon och nivå), varav 2 med appen strängare, 2 röda, 7 kända och daterade avvikelser, 2 vilande — känd avvikelse förvärrad: GRON_Nordvestlige_Kattegat_93_FYND2 (56.51352, 10.54354) — nytt fel (niva GRON_NATUR kontakta / tillstånd); bokfört: zon_saknas; i dag: förbjudet enligt Trafikstyrelsen (droneregler.dk, BEK 1649/2023; BEK 1025/2026 från 2027-01-01) (GRON_NATUR Kattegat), men appen ger zonen nivån kontakta / tillstånd — GRON_NATUR »Nordvestlige Kattegat« (F127) [dk-natur, golv 0 m AGL, atcContact] [väntar på fix/zonkanter (senast 2027-01-31)] · känd avvikelse förvärrad: GRON_Stevns_Klint_Bufferzone_140_FYND2 (55.25661, 12.41158) — nytt fel (niva GRON_NATUR kontakta / tillstånd); bokfört: zon_saknas; i dag: förbjudet enligt Trafikstyrelsen (droneregler.dk, BEK 1649/2023; BEK 1025/2026 från 2027-01-01) (GRON_NATUR Stevns), men appen ger zonen nivån kontakta / tillstånd — GRON_NATUR »Stevns Klint Bufferzone« (F 08202.00) [dk-natur, golv 0 m AGL, atcContact] [väntar på fix/zonkanter (senast 2027-01-31)] · prövat 2026-12-27 11:32Z",
           "last_modified": null,
           "url": null,
           "kind": "upstream",
@@ -2506,7 +2506,7 @@
         {
           "name": "Feed: ro-zones",
           "status": "ok",
-          "detail": "hämtad 1d sen, 891 kB",
+          "detail": "hämtad 2d sen, 891 kB",
           "last_modified": "2026-12-25T06:41:01+00:00",
           "url": "https://pappilappi.com/airspace/ro-zones.geojson?cb=20260827a",
           "kind": "feed",
@@ -2517,7 +2517,7 @@
         {
           "name": "EU-Aerodromes Gist (ro.json)",
           "status": "ok",
-          "detail": "31d sen, 183 fält",
+          "detail": "32d sen, 183 fält",
           "last_modified": "2026-11-25T06:09:50.601822+00:00",
           "url": null,
           "kind": "gist",
@@ -2536,13 +2536,13 @@
         },
         {
           "name": "RO: zonkanter mot myndighetens",
-          "status": "ok",
-          "detail": "1272 zoner mätta: 1213 oförändrade, 56 med finare kant, 3 med myndighetens egen kant · sämsta förenklade zonen täcker 99.0 % · sämsta med myndighetens egen kant 98.5 % (filens upplösning på 1 m)",
+          "status": "info",
+          "detail": "ro-zones: färdiga filen är INTE mätt mot källan (byggd innan hämtaren fick mätningen)",
           "last_modified": null,
           "url": "https://pappilappi.com/airspace/ro-zones.geojson",
           "kind": "upstream",
           "titel": "Zonernas kant mot myndighetens",
-          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent."
+          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent. Här mäts också den färdiga filen: varje zon från myndigheten jämförs med det som ligger på servern, både hur stor del som täcks och hur långt in från kanten det djupaste hålet ligger. Den mätningen stoppar aldrig en publicering; hittar den något blir raden gul."
         },
         {
           "name": "Regler (lastVerified)",
@@ -2593,7 +2593,7 @@
         {
           "name": "Provpunkter: myndighetens svar",
           "status": "ok",
-          "detail": "20 punkter: 18 stämmer (zon och nivå), varav 1 med appen strängare, 2 kända och daterade avvikelser · 7 håller nu (märkningen kan strykas) · prövat 2026-12-27 05:56Z",
+          "detail": "20 punkter: 18 stämmer (zon och nivå), varav 1 med appen strängare, 2 kända och daterade avvikelser · 7 håller nu (märkningen kan strykas) · prövat 2026-12-27 11:32Z",
           "last_modified": null,
           "url": null,
           "kind": "upstream",
@@ -2825,7 +2825,7 @@
         {
           "name": "Feed: de-temporaere_betriebseinschraenkungen",
           "status": "ok",
-          "detail": "data oförändrad sedan 2 min sen, 58 kB",
+          "detail": "data oförändrad sedan 5h sen, 58 kB",
           "last_modified": "2026-12-27T05:56:17+00:00",
           "url": "https://pappilappi.com/airspace/de/temporaere_betriebseinschraenkungen.geojson?cb=20260714a",
           "kind": "feed",
@@ -3103,12 +3103,12 @@
         {
           "name": "DE: zonkanter mot myndighetens",
           "status": "info",
-          "detail": "natur: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen · natur2000: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen",
+          "detail": "natur, natur2000: färdiga filen är INTE mätt mot källan (byggd innan hämtaren fick mätningen) · natur: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen · natur2000: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen",
           "last_modified": null,
           "url": "https://pappilappi.com/airspace/de/natur.geojson",
           "kind": "upstream",
           "titel": "Zonernas kant mot myndighetens",
-          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent."
+          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent. Här mäts också den färdiga filen: varje zon från myndigheten jämförs med det som ligger på servern, både hur stor del som täcks och hur långt in från kanten det djupaste hålet ligger. Den mätningen stoppar aldrig en publicering; hittar den något blir raden gul."
         },
         {
           "name": "Uppströms: DFS dipul WFS",
@@ -3187,7 +3187,7 @@
         {
           "name": "Provpunkter: myndighetens svar",
           "status": "ok",
-          "detail": "24 punkter: 21 stämmer (zon och nivå), varav 4 med appen strängare, 3 kända och daterade avvikelser · prövat 2026-12-27 05:56Z",
+          "detail": "24 punkter: 21 stämmer (zon och nivå), varav 4 med appen strängare, 3 kända och daterade avvikelser · prövat 2026-12-27 11:32Z",
           "last_modified": null,
           "url": null,
           "kind": "upstream",
@@ -3246,7 +3246,7 @@
         {
           "name": "EU-Aerodromes Gist (es.json)",
           "status": "ok",
-          "detail": "31d sen, 552 fält",
+          "detail": "32d sen, 552 fält",
           "last_modified": "2026-11-25T06:09:49.110759+00:00",
           "url": null,
           "kind": "gist",
@@ -3256,12 +3256,12 @@
         {
           "name": "ES: zonkanter mot myndighetens",
           "status": "info",
-          "detail": "filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen",
+          "detail": "es-parques: färdiga filen är INTE mätt mot källan (byggd innan hämtaren fick mätningen) · filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen",
           "last_modified": null,
           "url": "https://pappilappi.com/airspace/es-parques.geojson",
           "kind": "upstream",
           "titel": "Zonernas kant mot myndighetens",
-          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent."
+          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent. Här mäts också den färdiga filen: varje zon från myndigheten jämförs med det som ligger på servern, både hur stor del som täcks och hur långt in från kanten det djupaste hålet ligger. Den mätningen stoppar aldrig en publicering; hittar den något blir raden gul."
         },
         {
           "name": "Regler (lastVerified)",
@@ -3312,7 +3312,7 @@
         {
           "name": "Provpunkter: myndighetens svar",
           "status": "ok",
-          "detail": "23 punkter: 18 stämmer (zon och nivå), varav 8 med appen strängare, 5 kända och daterade avvikelser · 4 håller nu (märkningen kan strykas) · prövat 2026-12-27 05:56Z",
+          "detail": "23 punkter: 18 stämmer (zon och nivå), varav 8 med appen strängare, 5 kända och daterade avvikelser · 4 håller nu (märkningen kan strykas) · prövat 2026-12-27 11:32Z",
           "last_modified": null,
           "url": null,
           "kind": "upstream",
@@ -3462,7 +3462,7 @@
           "url": "https://pappilappi.com/airspace/fr-drones-fin.geojson",
           "kind": "upstream",
           "titel": "Zonernas kant mot myndighetens",
-          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent."
+          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent. Här mäts också den färdiga filen: varje zon från myndigheten jämförs med det som ligger på servern, både hur stor del som täcks och hur långt in från kanten det djupaste hålet ligger. Den mätningen stoppar aldrig en publicering; hittar den något blir raden gul."
         },
         {
           "name": "Uppströms: IGN Géoportail WFS",
@@ -3495,7 +3495,7 @@
         {
           "name": "Länk: AlphaTango — S'enregistrer comme exploitant",
           "status": "warn",
-          "detail": "URLError: [Errno 8] nodename nor servname provided, or not known — obekräftad DNS-miss (8.8.8.8 svarar att alphatango.aviation-civile.gouv.fr finns — systemets resolver hickade (negativ cache?)) (flaky — verifiera i browser)",
+          "detail": "HTTP 503 (flaky — verifiera i browser)",
           "last_modified": null,
           "url": "https://alphatango.aviation-civile.gouv.fr",
           "kind": "link",
@@ -3522,7 +3522,7 @@
         {
           "name": "Provpunkter: myndighetens svar",
           "status": "fail",
-          "detail": "21 punkter: 16 stämmer (zon och nivå), 1 röda, 4 kända och daterade avvikelser — ZICAD_Serris_ensam (48.83870, 2.78820): fritt under 120 m enligt DGAC (restrictions UAS, Géoportail) / Guide catégorie Ouverte, men FR_FORBIDDEN »?« [fr-drones, golv 0 m AGL, forbidden] täcker platsen · 6 håller nu (märkningen kan strykas) · prövat 2026-12-27 05:56Z",
+          "detail": "21 punkter: 16 stämmer (zon och nivå), 1 röda, 4 kända och daterade avvikelser — ZICAD_Serris_ensam (48.83870, 2.78820): fritt under 120 m enligt DGAC (restrictions UAS, Géoportail) / Guide catégorie Ouverte, men FR_FORBIDDEN »?« [fr-drones, golv 0 m AGL, forbidden] täcker platsen · 6 håller nu (märkningen kan strykas) · prövat 2026-12-27 11:32Z",
           "last_modified": null,
           "url": null,
           "kind": "upstream",
@@ -3608,7 +3608,7 @@
         {
           "name": "Feed: fi-primary",
           "status": "ok",
-          "detail": "hämtad 1h sen, 789 kB",
+          "detail": "hämtad 6h sen, 789 kB",
           "last_modified": "2026-12-27T04:51:39+00:00",
           "url": "https://pappilappi.com/airspace/fi-primary.geojson?cb=20260604a",
           "kind": "feed",
@@ -3619,7 +3619,7 @@
         {
           "name": "Feed: fi-natur",
           "status": "ok",
-          "detail": "hämtad 1h sen, 9804 kB",
+          "detail": "hämtad 6h sen, 9804 kB",
           "last_modified": "2026-12-27T04:51:39+00:00",
           "url": "https://pappilappi.com/airspace/fi-natur.geojson?cb=20260802b",
           "kind": "feed",
@@ -3630,7 +3630,7 @@
         {
           "name": "Feed: fi-permanent",
           "status": "ok",
-          "detail": "hämtad 1h sen, 182 kB",
+          "detail": "hämtad 6h sen, 182 kB",
           "last_modified": "2026-12-27T04:51:39+00:00",
           "url": "https://pappilappi.com/airspace/fi-permanent.geojson?cb=20260802a",
           "kind": "feed",
@@ -3641,7 +3641,7 @@
         {
           "name": "Feed: fi-temporary",
           "status": "ok",
-          "detail": "hämtad 1h sen, 284 kB",
+          "detail": "hämtad 6h sen, 284 kB",
           "last_modified": "2026-12-27T04:51:39+00:00",
           "url": "https://pappilappi.com/airspace/fi-temporary.geojson?cb=20260802a",
           "kind": "feed",
@@ -3652,7 +3652,7 @@
         {
           "name": "Feed: fi-advisory",
           "status": "ok",
-          "detail": "hämtad 1h sen, 170 kB",
+          "detail": "hämtad 6h sen, 170 kB",
           "last_modified": "2026-12-27T04:51:42+00:00",
           "url": "https://pappilappi.com/airspace/fi-advisory.geojson?cb=20260907a",
           "kind": "feed",
@@ -3663,7 +3663,7 @@
         {
           "name": "Aerodromes Gist (fi.json)",
           "status": "ok",
-          "detail": "1d sen, 115 fält",
+          "detail": "2d sen, 115 fält",
           "last_modified": "2026-12-25T11:14:11.185961+00:00",
           "url": null,
           "kind": "gist",
@@ -3672,13 +3672,13 @@
         },
         {
           "name": "FI: zonkanter mot myndighetens",
-          "status": "ok",
-          "detail": "2 filer — fi-primary: 746 zoner mätta: 724 oförändrade, 22 med finare kant, 0 med myndighetens egen kant · sämsta förenklade zonen täcker 99.1 % · fi-natur: 10755 zoner mätta: 6168 oförändrade, 4576 med finare kant, 11 med myndighetens egen kant · sämsta förenklade zonen täcker 90.0 % (golvet är 90 % i den här filen) · sämsta med myndighetens egen kant 98.9 % (filens upplösning på 1 m)",
+          "status": "info",
+          "detail": "fi-primary, fi-natur: färdiga filen är INTE mätt mot källan (byggd innan hämtaren fick mätningen)",
           "last_modified": null,
           "url": "https://pappilappi.com/airspace/fi-primary.geojson",
           "kind": "upstream",
           "titel": "Zonernas kant mot myndighetens",
-          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent."
+          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent. Här mäts också den färdiga filen: varje zon från myndigheten jämförs med det som ligger på servern, både hur stor del som täcks och hur långt in från kanten det djupaste hålet ligger. Den mätningen stoppar aldrig en publicering; hittar den något blir raden gul."
         },
         {
           "name": "Regler (lastVerified)",
@@ -3729,7 +3729,7 @@
         {
           "name": "Provpunkter: myndighetens svar",
           "status": "ok",
-          "detail": "24 punkter: 18 stämmer (zon och nivå), varav 1 med appen strängare, 6 kända och daterade avvikelser · prövat 2026-12-27 05:56Z",
+          "detail": "24 punkter: 18 stämmer (zon och nivå), varav 1 med appen strängare, 6 kända och daterade avvikelser · prövat 2026-12-27 11:32Z",
           "last_modified": null,
           "url": null,
           "kind": "upstream",
@@ -3901,7 +3901,7 @@
         {
           "name": "Feed: se-heliports-aip",
           "status": "ok",
-          "detail": "hämtad 9h sen, 4 kB",
+          "detail": "hämtad 15h sen, 4 kB",
           "last_modified": "2026-12-26T20:34:11+00:00",
           "url": "https://pappilappi.com/airspace/se-heliports-aip.geojson?cb=20260810a",
           "kind": "feed",
@@ -3912,7 +3912,7 @@
         {
           "name": "Feed: se-exes-ctr",
           "status": "ok",
-          "detail": "hämtad 9h sen, 5 kB",
+          "detail": "hämtad 15h sen, 5 kB",
           "last_modified": "2026-12-26T20:34:14+00:00",
           "url": "https://pappilappi.com/airspace/se-exes-ctr.geojson?cb=20260902b",
           "kind": "feed",
@@ -3982,13 +3982,13 @@
         },
         {
           "name": "SE: zonkanter mot myndighetens",
-          "status": "ok",
-          "detail": "7625 zoner mätta: 7289 oförändrade, 325 med finare kant, 11 med myndighetens egen kant · sämsta förenklade zonen täcker 99.0 % · sämsta med myndighetens egen kant 97.6 % (filens upplösning på 1 m)",
+          "status": "info",
+          "detail": "se-natur, se-zones: färdiga filen är INTE mätt mot källan (byggd innan hämtaren fick mätningen)",
           "last_modified": null,
           "url": "https://pappilappi.com/airspace/se-natur.geojson",
           "kind": "upstream",
           "titel": "Zonernas kant mot myndighetens",
-          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent."
+          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent. Här mäts också den färdiga filen: varje zon från myndigheten jämförs med det som ligger på servern, både hur stor del som täcks och hur långt in från kanten det djupaste hålet ligger. Den mätningen stoppar aldrig en publicering; hittar den något blir raden gul."
         },
         {
           "name": "Regler (lastVerified)",
@@ -4039,7 +4039,7 @@
         {
           "name": "Provpunkter: myndighetens svar",
           "status": "ok",
-          "detail": "25 punkter: 20 stämmer (zon och nivå), varav 2 med appen strängare, 4 kända och daterade avvikelser, 1 vilande · prövat 2026-12-27 05:56Z",
+          "detail": "25 punkter: 20 stämmer (zon och nivå), varav 2 med appen strängare, 4 kända och daterade avvikelser, 1 vilande · prövat 2026-12-27 11:32Z",
           "last_modified": null,
           "url": null,
           "kind": "upstream",
@@ -4122,7 +4122,7 @@
         {
           "name": "Primär (geojson-static)",
           "status": "ok",
-          "detail": "data oförändrad sedan 1d sen, 997 kB",
+          "detail": "data oförändrad sedan 2d sen, 997 kB",
           "last_modified": "2026-12-25T11:06:52+00:00",
           "url": "https://pappilappi.com/airspace/no.geojson?v=11",
           "kind": "feed",
@@ -4133,7 +4133,7 @@
         {
           "name": "Feed: no-nature",
           "status": "ok",
-          "detail": "data oförändrad sedan 1d sen, 22899 kB",
+          "detail": "data oförändrad sedan 2d sen, 22899 kB",
           "last_modified": "2026-12-25T11:06:52+00:00",
           "url": "https://pappilappi.com/airspace/no-nature.geojson?cb=20260802a",
           "kind": "feed",
@@ -4155,7 +4155,7 @@
         {
           "name": "Feed: no-nsm-sensor",
           "status": "ok",
-          "detail": "hämtad 1d sen, 279 kB",
+          "detail": "hämtad 2d sen, 279 kB",
           "last_modified": "2026-12-25T11:06:52+00:00",
           "url": "https://pappilappi.com/airspace/no-nsm-sensor.geojson",
           "kind": "feed",
@@ -4206,12 +4206,12 @@
         {
           "name": "NO: zonkanter mot myndighetens",
           "status": "info",
-          "detail": "no-nve-infra: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen",
+          "detail": "no, no-nature, no-nve-infra: färdiga filen är INTE mätt mot källan (byggd innan hämtaren fick mätningen) · no-nve-infra: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen",
           "last_modified": null,
           "url": "https://pappilappi.com/airspace/no.geojson",
           "kind": "upstream",
           "titel": "Zonernas kant mot myndighetens",
-          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent."
+          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent. Här mäts också den färdiga filen: varje zon från myndigheten jämförs med det som ligger på servern, både hur stor del som täcks och hur långt in från kanten det djupaste hålet ligger. Den mätningen stoppar aldrig en publicering; hittar den något blir raden gul."
         },
         {
           "name": "Uppströms: Avinor Dronerestriksjonsomraader",
@@ -4307,7 +4307,7 @@
         {
           "name": "Provpunkter: myndighetens svar",
           "status": "ok",
-          "detail": "22 punkter: 21 stämmer (zon och nivå), 1 kända och daterade avvikelser · prövat 2026-12-27 05:56Z",
+          "detail": "22 punkter: 21 stämmer (zon och nivå), 1 kända och daterade avvikelser · prövat 2026-12-27 11:32Z",
           "last_modified": null,
           "url": null,
           "kind": "upstream",
@@ -4488,19 +4488,19 @@
         {
           "name": "Primär (geojson-static)",
           "status": "ok",
-          "detail": "data oförändrad sedan 6d sen, 16908 kB",
-          "last_modified": "2026-12-20T09:58:20+00:00",
+          "detail": "data oförändrad sedan 34 min sen, 16908 kB",
+          "last_modified": "2026-12-27T11:00:30+00:00",
           "url": "https://pappilappi.com/airspace/us.geojson",
           "kind": "feed",
           "titel": "FAA:s drönarkarta (UASFM)",
           "explain": "USA:s rutnätskarta med högsta tillåtna drönarhöjd runt varje flygplats, från luftfartsmyndigheten FAA. Hämtas varje vecka. Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2026-12-29"
+          "next_due": "2027-01-05"
         },
         {
           "name": "Feed: tfrs",
           "status": "ok",
-          "detail": "data oförändrad sedan 1h sen, 370 kB",
-          "last_modified": "2026-12-27T04:18:52+00:00",
+          "detail": "data oförändrad sedan 3h sen, 370 kB",
+          "last_modified": "2026-12-27T08:19:02+00:00",
           "url": "https://pappilappi.com/tfrs/us.geojson",
           "kind": "feed",
           "titel": "Tillfälliga flygförbud (TFR)",
@@ -4521,7 +4521,7 @@
         {
           "name": "Feed: classes",
           "status": "ok",
-          "detail": "data oförändrad sedan 6d sen, 2856 kB",
+          "detail": "data oförändrad sedan 7d sen, 2856 kB",
           "last_modified": "2026-12-20T10:32:26+00:00",
           "url": "https://pappilappi.com/airspace/us-classes.geojson",
           "kind": "feed",
@@ -4532,101 +4532,101 @@
         {
           "name": "Feed: sua",
           "status": "ok",
-          "detail": "data oförändrad sedan 6d sen, 1988 kB",
-          "last_modified": "2026-12-20T10:29:31+00:00",
+          "detail": "data oförändrad sedan 3 min sen, 2021 kB",
+          "last_modified": "2026-12-27T11:31:34+00:00",
           "url": "https://pappilappi.com/airspace/us-sua.geojson",
           "kind": "feed",
           "titel": "Militära övningsområden",
           "explain": "Special Use Airspace — militärens övningsluft, från FAA. Hämtas varje vecka (innehållet ändras sällan). Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2027-02-03"
+          "next_due": "2027-02-10"
         },
         {
           "name": "Feed: heliports",
           "status": "ok",
-          "detail": "data oförändrad sedan 6d sen, 1804 kB",
-          "last_modified": "2026-12-20T10:29:35+00:00",
+          "detail": "data oförändrad sedan 3 min sen, 1807 kB",
+          "last_modified": "2026-12-27T11:31:38+00:00",
           "url": "https://pappilappi.com/airspace/us-heliports.geojson",
           "kind": "feed",
           "titel": "Helikopterplattor",
           "explain": "Registrerade helikopterplatser, från FAA. Hämtas varje vecka (innehållet ändras sällan). Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2027-02-03"
+          "next_due": "2027-02-10"
         },
         {
           "name": "Feed: dc-sfra",
           "status": "ok",
-          "detail": "data oförändrad sedan 6d sen, 4 kB",
-          "last_modified": "2026-12-20T10:22:05+00:00",
+          "detail": "data oförändrad sedan 11 min sen, 4 kB",
+          "last_modified": "2026-12-27T11:23:07+00:00",
           "url": "https://pappilappi.com/airspace/us-dc-sfra.geojson",
           "kind": "feed",
           "titel": "Washington DC-zonen",
           "explain": "Huvudstadens särskilda säkerhetsluftrum (SFRA). Hämtas varje vecka (innehållet ändras sällan). Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2027-02-03"
+          "next_due": "2027-02-10"
         },
         {
           "name": "Feed: nsufr",
           "status": "ok",
-          "detail": "data oförändrad sedan 2d sen, 8 kB",
-          "last_modified": "2026-12-24T15:43:23+00:00",
+          "detail": "data oförändrad sedan 11 min sen, 10 kB",
+          "last_modified": "2026-12-27T11:23:11+00:00",
           "url": "https://pappilappi.com/airspace/us-nsufr.geojson",
           "kind": "feed",
           "titel": "Tidsbegränsade militära drönarförbud",
           "explain": "Försvarsanläggningar där drönarförbud gäller när restriktionen är aktiv (NSUFR, 14 CFR 99.7), från FAA. Hämtas varje vecka (innehållet ändras sällan). Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2027-02-07"
+          "next_due": "2027-02-10"
         },
         {
           "name": "Feed: nsufr-fulltime",
           "status": "ok",
-          "detail": "data oförändrad sedan 2d sen, 2384 kB",
-          "last_modified": "2026-12-24T15:43:19+00:00",
+          "detail": "data oförändrad sedan 11 min sen, 2941 kB",
+          "last_modified": "2026-12-27T11:23:44+00:00",
           "url": "https://pappilappi.com/airspace/us-nsufr-fulltime.geojson",
           "kind": "feed",
           "titel": "Stående militära drönarförbud",
           "explain": "Försvars- och säkerhetsanläggningar med drönarförbud dygnet runt (NSUFR, 14 CFR 99.7), från FAA:s stående lager och listan över beslutade förbud som inte börjat gälla. Hämtas varje vecka (innehållet ändras sällan). Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2027-02-07"
+          "next_due": "2027-02-10"
         },
         {
           "name": "Feed: wildlife-refuges",
           "status": "ok",
-          "detail": "data oförändrad sedan 6d sen, 13219 kB",
-          "last_modified": "2026-12-20T10:28:35+00:00",
+          "detail": "data oförändrad sedan 4 min sen, 19384 kB",
+          "last_modified": "2026-12-27T11:30:28+00:00",
           "url": "https://pappilappi.com/airspace/us-wildlife-refuges.geojson",
           "kind": "feed",
           "titel": "Viltreservat",
           "explain": "Skyddade viltområden från naturmyndigheten FWS. Hämtas varje vecka (innehållet ändras sällan). Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2027-02-03"
+          "next_due": "2027-02-10"
         },
         {
           "name": "Feed: fria",
           "status": "ok",
-          "detail": "data oförändrad sedan 6d sen, 3662 kB",
-          "last_modified": "2026-12-20T10:28:48+00:00",
+          "detail": "data oförändrad sedan 4 min sen, 3892 kB",
+          "last_modified": "2026-12-27T11:30:43+00:00",
           "url": "https://pappilappi.com/airspace/us-fria.geojson",
           "kind": "feed",
           "titel": "Modellflygområden (FRIA)",
           "explain": "Godkända områden där modellflyg får flyga utan fjärr-ID. Hämtas varje vecka (innehållet ändras sällan). Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2027-02-03"
+          "next_due": "2027-02-10"
         },
         {
           "name": "Feed: rec-sites",
           "status": "ok",
-          "detail": "data oförändrad sedan 6d sen, 3436 kB",
-          "last_modified": "2026-12-20T10:29:01+00:00",
+          "detail": "data oförändrad sedan 4 min sen, 4384 kB",
+          "last_modified": "2026-12-27T11:31:00+00:00",
           "url": "https://pappilappi.com/airspace/us-rec-sites.geojson",
           "kind": "feed",
           "titel": "Registrerade modellflygfält",
           "explain": "Klubbfält för hobbyflygare, från FAA. Hämtas varje vecka (innehållet ändras sällan). Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2027-02-03"
+          "next_due": "2027-02-10"
         },
         {
           "name": "Feed: us-wilderness",
           "status": "ok",
-          "detail": "data oförändrad sedan 6d sen, 2823 kB",
-          "last_modified": "2026-12-20T10:22:47+00:00",
+          "detail": "data oförändrad sedan 10 min sen, 5515 kB",
+          "last_modified": "2026-12-27T11:24:29+00:00",
           "url": "https://pappilappi.com/airspace/us-wilderness.geojson",
           "kind": "feed",
           "titel": "Vildmarksområden (Wilderness)",
           "explain": "Federala vildmarksområden (USFS och BLM) där start, landning och flygning från marken är förbjudet. Hämtas varje vecka (innehållet ändras sällan). Filen ligger färdig på vår webbserver (pappilappi.com) och är live i samma stund den publiceras — appen läser den därifrån med högst ett dygns mellanlagring i telefonen.",
-          "next_due": "2027-02-03"
+          "next_due": "2027-02-10"
         },
         {
           "name": "Feed: noaa-sanctuaries",
@@ -4662,17 +4662,17 @@
         {
           "name": "US: zonkanter mot myndighetens",
           "status": "info",
-          "detail": "us-nsufr-fulltime: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen · us-nsufr: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen · us-sua: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen · us-classes: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen · us-fria: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen · us-rec-sites: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen · us-wildlife-refuges: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen · us-nps: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen · us-wilderness: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen",
+          "detail": "us-nsufr-fulltime, us-nsufr, us-sua, us-fria, us-rec-sites, us-wildlife-refuges, us-wilderness: färdiga filen är inte mätt än, väntar sedan 2026-12-27 (mäts vid en schemalagd körning i början av en månad) · us-classes, us-nps, us-noaa-sanctuaries: färdiga filen är INTE mätt mot källan (byggd innan hämtaren fick mätningen) · us-classes: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen · us-nps: filen saknar kantkontrollen (byggd innan hämtaren fick den) — zonernas yta mot källan är inte mätt i den här filen",
           "last_modified": null,
           "url": "https://pappilappi.com/airspace/us-nsufr-fulltime.geojson",
           "kind": "upstream",
           "titel": "Zonernas kant mot myndighetens",
-          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent."
+          "explain": "När en zons kant förenklas för att filen ska bli mindre hamnar den nya kanten lite innanför den riktiga. Hämtaren mäter därför varje zon mot myndighetens egen kant: små zoner får finare kant tills de täcker minst 99 % av ytan, och räcker inte det används myndighetens kant som den är. Raden visar hämtarens mätning och blir gul om en nyhämtad fil saknar den, om någon zon inte mättes eller om golvet inte höll. För zoner med myndighetens egen kant är filens upplösning (1 m) gränsen; på zoner om några tiotal meter kan det kosta någon procent. Här mäts också den färdiga filen: varje zon från myndigheten jämförs med det som ligger på servern, både hur stor del som täcks och hur långt in från kanten det djupaste hålet ligger. Den mätningen stoppar aldrig en publicering; hittar den något blir raden gul."
         },
         {
           "name": "US TFR: förbud som publicerats med passerat slut",
           "status": "ok",
-          "detail": "33 förbud med slutdatum, inget passerat vid hämtningen 2026-12-27 04:18Z",
+          "detail": "33 förbud med slutdatum, inget passerat vid hämtningen 2026-12-27 08:19Z",
           "last_modified": null,
           "url": "https://pappilappi.com/tfrs/us.geojson",
           "kind": "upstream",
@@ -4747,7 +4747,7 @@
         {
           "name": "Provpunkter: myndighetens svar",
           "status": "ok",
-          "detail": "25 punkter: 17 stämmer (zon och nivå), varav 4 med appen strängare, 7 kända och daterade avvikelser, 1 vilande · prövat 2026-12-27 05:56Z",
+          "detail": "25 punkter: 20 stämmer (zon och nivå), varav 4 med appen strängare, 4 kända och daterade avvikelser, 1 vilande · 3 håller nu (märkningen kan strykas) · prövat 2026-12-27 11:32Z",
           "last_modified": null,
           "url": null,
           "kind": "upstream",
@@ -4846,7 +4846,7 @@
         {
           "name": "NOTAMs Gist (FIR-based)",
           "status": "ok",
-          "detail": "15h sen, 4627 NOTAMs, max cirkel 60 NM, 31 GNSS-områden i egen kanal, 141 restriktioner utan plats i texten (ritas inte), Spanien (ENAIRE): 25 områden och 255 anmälda drönarflygningar utöver SkyLink, läst 1d sen, 0 med radie som inte gick att läsa",
+          "detail": "21h sen, 4627 NOTAMs, max cirkel 60 NM, 31 GNSS-områden i egen kanal, 141 restriktioner utan plats i texten (ritas inte), Spanien (ENAIRE): 25 områden och 255 anmälda drönarflygningar utöver SkyLink, läst 1d sen, 0 med radie som inte gick att läsa",
           "last_modified": "2026-12-26T14:09:14.408208+00:00",
           "url": null,
           "kind": "gist",
@@ -4911,8 +4911,8 @@
         {
           "name": "cell-endpoint es/NL",
           "status": "ok",
-          "detail": "9h sen, 7 kB",
-          "last_modified": "2026-12-26T20:33:38+00:00",
+          "detail": "4h sen, 7 kB",
+          "last_modified": "2026-12-27T07:24:52+00:00",
           "url": null,
           "kind": "other"
         },
@@ -5002,8 +5002,8 @@
         {
           "name": "Hemmadriftens puls",
           "status": "ok",
-          "detail": "senaste körning 9h sen (3 pipelines körda)",
-          "last_modified": "2026-12-26T20:34:16.847201+00:00",
+          "detail": "senaste körning 5h sen (2 pipelines körda, 1 felade (pt-zones))",
+          "last_modified": "2026-12-27T05:56:26.279911+00:00",
           "url": "https://pappilappi.com/status/hemmadrift_heartbeat.json",
           "kind": "other",
           "titel": "Hemmadriftens puls",
@@ -5012,7 +5012,7 @@
         {
           "name": "Hemmadriftens kod",
           "status": "ok",
-          "detail": "körde c664bfad från 2026-12-26, samma som main",
+          "detail": "körde c664bfad från 2026-12-26; main har 7 nyare steg, det första för 12 h sedan — tas vid nästa körning",
           "last_modified": "2026-12-26T20:32:40+00:00",
           "url": "https://pappilappi.com/status/hemmadrift_heartbeat.json",
           "kind": "other",
@@ -5022,8 +5022,8 @@
         {
           "name": "Förvaltningsrutinens puls",
           "status": "ok",
-          "detail": "senaste avslutade körning 23h sen, 52 beslut väntar på Kristoffer",
-          "last_modified": "2026-12-26T06:20:00+00:00",
+          "detail": "senaste avslutade körning 5h sen, 53 beslut väntar på Kristoffer",
+          "last_modified": "2026-12-27T06:05:00+00:00",
           "url": "https://pappilappi.com/status/hemmadrift_heartbeat.json",
           "kind": "other",
           "titel": "Förvaltningsrutinens puls",
@@ -5032,8 +5032,8 @@
         {
           "name": "Sajtens publicering",
           "status": "ok",
-          "detail": "publicering på väg ut — det senaste i repot är 0 min gammalt, sajten visar läget från för 14 min sedan · 60 senaste publiceringarna (1,6 d): ingen föll · självläkningen påslagen",
-          "last_modified": "2026-12-27T05:42:09+00:00",
+          "detail": "publicering på väg ut — det senaste i repot är 2 min gammalt, sajten visar läget från för 6 min sedan · 60 senaste publiceringarna (1,3 d): ingen föll · självläkningen påslagen",
+          "last_modified": "2026-12-27T11:25:52+00:00",
           "url": "https://github.com/KodKust/pappilappi.com/actions",
           "kind": "other",
           "titel": "Sajtens publicering",
@@ -5192,7 +5192,7 @@
         {
           "name": "zone-numbers-traceability",
           "status": "info",
-          "detail": "141 otäckta talvärden i 47 nycklar (av 18808 siffertoken) — revisionens restlista",
+          "detail": "144 otäckta talvärden i 47 nycklar (av 18916 siffertoken) — revisionens restlista",
           "last_modified": null,
           "url": null,
           "kind": "other",
@@ -5307,7 +5307,7 @@
         {
           "name": "Myndighetens publicering → oss (S4)",
           "status": "ok",
-          "detail": "i fas: AT Austro Control, fullständig fil: publicerad 2026-11-27, hämtad 2026-12-26; AT Austro Control, tillfälliga zoner: publicerad 2026-12-22, hämtad 2026-12-26, varsel 80 h; SK NSAT zonfil: publicerad 2026-11-19, hämtad 2026-12-26; IE IAA zonfil: publicerad 2026-12-22, hämtad 2026-12-26; US FAA, stående säkerhetsförbud (gällande och kommande): publicerad 2026-12-22, hämtad 2026-12-24, 2240 förbud jämförda id för id (1 utan användbar geometri hoppas över, som hämtaren gör: 20241015-DOD-Edwards AFB-Installation 1) · 4 åldersgränser över 90 d eller 3× kadensen (raden står grön så länge, röd först efter tre gånger): de-full 120 d, de-full 180 d, nl-ed269 200 d, si-aviation 180 d",
+          "detail": "i fas: AT Austro Control, fullständig fil: publicerad 2026-11-27, hämtad 2026-12-27; AT Austro Control, tillfälliga zoner: publicerad 2026-12-22, hämtad 2026-12-27, varsel 80 h; SK NSAT zonfil: publicerad 2026-11-19, hämtad 2026-12-27; IE IAA zonfil: publicerad 2026-12-22, hämtad 2026-12-27; US FAA, stående säkerhetsförbud (gällande och kommande): publicerad 2026-12-22, hämtad 2026-12-27, 2240 förbud jämförda id för id (1 utan användbar geometri hoppas över, som hämtaren gör: 20241015-DOD-Edwards AFB-Installation 1) · 4 åldersgränser över 90 d eller 3× kadensen (raden står grön så länge, röd först efter tre gånger): de-full 120 d, de-full 180 d, nl-ed269 200 d, si-aviation 180 d",
           "last_modified": null,
           "url": "https://pappilappi.com/status/skydd_publiceringstid.json",
           "kind": "other",
@@ -5505,8 +5505,8 @@
     "larm": []
   },
   "provpunkter": {
-    "tid": "2026-12-27T05:56:39.423464+00:00",
-    "matt": "2026-12-27T05:56:57.561098+00:00",
+    "tid": "2026-12-27T11:32:26.642988+00:00",
+    "matt": "2026-12-27T11:32:50.495992+00:00",
     "punktfil_sha": "2d7c5746a4114159",
     "kod_sha": "405114deafc2458e",
     "countries_kalla": "gisten",
@@ -5767,13 +5767,13 @@
       },
       "US": {
         "status": "ok",
-        "detalj": "25 punkter: 17 stämmer (zon och nivå), varav 4 med appen strängare, 7 kända och daterade avvikelser, 1 vilande",
+        "detalj": "25 punkter: 20 stämmer (zon och nivå), varav 4 med appen strängare, 4 kända och daterade avvikelser, 1 vilande · 3 håller nu (märkningen kan strykas)",
         "rakna": {
-          "gron": 17,
+          "gron": 20,
           "gul": 0,
           "rod": 0,
           "vilande": 1,
-          "kand": 7,
+          "kand": 4,
           "fornya": 0
         },
         "fel_lager": [],
