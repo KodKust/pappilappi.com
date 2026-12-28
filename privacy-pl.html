@@ -12,17 +12,25 @@
 </head>
 <body>
   <h1>Polityka prywatności</h1>
-  <p><strong>DroneKoll</strong> — ostatnia aktualizacja: 2026-08-08</p>
+  <p><strong>DroneKoll</strong> — ostatnia aktualizacja: 2026-12-28</p>
 
   <h2>Podsumowanie</h2>
-  <p>Wszystko, co wprowadzasz, zostaje na Twoim urządzeniu. Nie sprzedajemy, nie udostępniamy ani nie przechowujemy Twoich danych na naszych serwerach. Jedyne, co opuszcza urządzenie, to raporty o awariach — patrz niżej.</p>
+  <p>To, co wprowadzasz, jest zapisywane na Twoim urządzeniu. Nie sprzedajemy Twoich danych i nie odbieramy ich na własnych serwerach. Aby pokazać pogodę, ruch lotniczy, mapy i właściwy kraj, aplikacja wysyła Twoją lokalizację do usług wymienionych poniżej. Raporty o awariach są wysyłane do Google.</p>
 
   <h2>Dane lokalizacyjne</h2>
-  <p>Aplikacja wykorzystuje Twoją pozycję GPS w celu wyświetlania odpowiednich informacji pogodowych i o ruchu lotniczym w pobliżu. Twoja lokalizacja <strong>nigdy nie opuszcza Twojego urządzenia</strong> — nie jest wysyłana na żadne serwery ani nie jest przechowywana na stałe.</p>
-  <p>Aplikacja wykonuje anonimowe zapytania API do otwartych usług (Open-Meteo, adsb.fi, Nominatim/OpenStreetMap), używając Twojej przybliżonej pozycji. Usługi te mogą rejestrować adresy IP zgodnie ze swoimi własnymi regulaminami.</p>
+  <p>Aplikacja używa Twojej lokalizacji, aby pokazać przestrzeń powietrzną, pogodę i ruch lotniczy tam, gdzie jesteś. Lokalizacja jest wysyłana bezpośrednio z Twojego urządzenia do tych usług:</p>
+  <ul>
+    <li><strong>Open-Meteo</strong> otrzymuje lokalizację (z dokładnością do około 10 metrów), gdy pobierana jest pogoda.</li>
+    <li><strong>adsb.fi</strong> otrzymuje lokalizację (z dokładnością do około 10 metrów), gdy wyświetlany jest ruch lotniczy, a przy włączonym ostrzeżeniu o ruchu lotniczym także przy wygaszonym ekranie.</li>
+    <li><strong>Aviation Weather Center (NOAA)</strong> otrzymuje obszar wokół lokalizacji, gdy pobierana jest pogoda na lotniskach.</li>
+    <li><strong>Photon (Komoot)</strong> otrzymuje lokalizację (z dokładnością do około 1 metra), gdy aplikacja się uruchamia i musi ustalić, w którym kraju jesteś. Dzieje się tak w dużej części Europy, nie tylko w pobliżu granic. Gdy szukasz adresu, Photon otrzymuje wyszukiwany tekst, wybrany adres i Twoją lokalizację (z dokładnością do około 10 metrów).</li>
+    <li><strong>OpenStreetMap / Nominatim</strong> otrzymuje miejsce startu i lądowania (z dokładnością do około 1 metra), gdy zapisujesz lot, aby dziennik zawierał nazwę miejscowości. Usługa służy też jako rezerwa przy wyszukiwaniu adresów i otrzymuje wtedy wyszukiwany tekst oraz obszar wokół Twojej lokalizacji.</li>
+    <li><strong>Usługi map, radaru i przestrzeni powietrznej</strong> otrzymują obszar widoczny na mapie.</li>
+  </ul>
+  <p>Nie wysyłamy Twojego imienia i nazwiska ani żadnego identyfikatora użytkownika. Usługi mogą widzieć i rejestrować Twój adres IP zgodnie z własnymi warunkami. Nie przechowujemy Twojej lokalizacji na własnych serwerach.</p>
 
   <h2>Dziennik lotów</h2>
-  <p>Zarejestrowane loty (czas, lokalizacja, dron) są przechowywane <strong>wyłącznie lokalnie na Twoim urządzeniu</strong> za pomocą standardowej pamięci urządzenia. Żadne dane nie są synchronizowane z chmurą ani udostępniane osobom trzecim.</p>
+  <p>Zapisane loty (czas, miejsce, dron) są przechowywane na Twoim urządzeniu. Nie są synchronizowane z żadnym serwerem. Miejsce startu i lądowania jest wysyłane do OpenStreetMap, aby ustalić nazwę miejscowości. Jeśli ukryjesz miejsce w dzienniku lotów, nie zostanie ono wysłane do OpenStreetMap.</p>
 
   <h2>Certyfikat drona</h2>
   <p>Przesyłane przez Ciebie obrazy są przechowywane <strong>wyłącznie lokalnie na Twoim urządzeniu</strong>.</p>
@@ -31,28 +39,37 @@
   <p>Jeśli korzystasz z trybu Pro, wprowadzane dane — imię i nazwisko, adres e-mail, numer telefonu, numery certyfikatów, ID operatora, dane ubezpieczenia i Twój podpis — są przechowywane w <strong>bezpiecznym magazynie</strong> urządzenia (Keychain w iOS, Keystore w Android). Służą do wypełniania dziennika lotów, karty drona i eksportów PDF. <strong>Nigdy nie są przesyłane</strong> do nas ani do osób trzecich.</p>
 
   <h2>Ustawienia i preferencje</h2>
-  <p>Ustawienia aplikacji (np. wybrany kraj, model drona) są przechowywane lokalnie w ustawieniach aplikacji na Twoim urządzeniu i nie są przesyłane.</p>
+  <p>Ustawienia aplikacji (np. wybrany kraj, model drona) są przechowywane lokalnie w ustawieniach aplikacji na Twoim urządzeniu.</p>
 
   <h2>Usługi stron trzecich</h2>
   <p>Aplikacja komunikuje się z następującymi usługami zewnętrznymi. Usługi te przetwarzają żądania (potencjalnie zawierające adresy IP) zgodnie z własnymi politykami prywatności:</p>
   <ul>
-    <li><a href="https://open-meteo.com/en/terms">Open-Meteo</a> — prognozy pogody</li>
-    <li><a href="https://adsb.fi">adsb.fi</a> — ruch lotniczy w czasie rzeczywistym (ADS-B)</li>
-    <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap / Nominatim</a> — kafelki map i geokodowanie</li>
-    <li><a href="https://www.rainviewer.com/privacy-policy.html">RainViewer</a> — radar opadów</li>
-    <li><a href="https://aviationweather.gov">FAA Aviation Weather Center</a> — informacje NOTAM</li>
+    <li><a href="https://open-meteo.com/en/terms">Open-Meteo</a> — pogoda</li>
+    <li><a href="https://adsb.fi">adsb.fi</a> — ruch lotniczy</li>
+    <li><a href="https://www.planespotters.net">Planespotters</a> — zdjęcia statków powietrznych, których dotkniesz</li>
+    <li><a href="https://aviationweather.gov">Aviation Weather Center (NOAA)</a> — pogoda na lotniskach (METAR)</li>
+    <li><a href="https://www.swpc.noaa.gov">NOAA</a> — pogoda kosmiczna (lokalizacja nie jest wysyłana)</li>
+    <li><a href="https://photon.komoot.io">Photon (Komoot)</a> — wyszukiwanie adresów i kraj</li>
+    <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap / Nominatim</a> — obrazy mapy, nazwy miejscowości i wyszukiwanie adresów</li>
+    <li><a href="https://www.esri.com">Esri</a> — obrazy mapy</li>
+    <li>Amazon Web Services — dane wysokościowe</li>
+    <li><a href="https://librewxr.net">LibreWXR</a> — radar opadów</li>
+    <li>Usługi mapowe urzędów, na przykład LFV — przestrzeń powietrzna</li>
+    <li>GitHub, pappilappi.com — własne pliki danych aplikacji (lokalizacja nie jest wysyłana)</li>
+    <li>Google Firebase Crashlytics</li>
   </ul>
-  <p>Do tych usług nie są przesyłane żadne dane osobowe. Zapytania zawierają jedynie współrzędne geograficzne umożliwiające pobranie danych lokalizacyjnych.</p>
 
   <h2>Raporty o awariach (Firebase Crashlytics)</h2>
-  <p>Aplikacja korzysta z Firebase Crashlytics (Google LLC) do analizy awarii. W razie awarii na serwery Google wysyłane są następujące dane techniczne:</p>
+  <p>Aplikacja korzysta z Firebase Crashlytics (Google LLC) do analizy awarii. W razie awarii lub błędu technicznego na serwery Google wysyłane są następujące dane techniczne:</p>
   <ul>
     <li>Model urządzenia i wersja systemu operacyjnego</li>
     <li>Wersja aplikacji</li>
     <li>Znacznik czasu i ślad stosu awarii</li>
     <li>Identyfikator instalacji, którego nie można powiązać z Tobą jako osobą</li>
+    <li>Wybrany kraj, wybrany model drona, czy ostrzeżenie o ruchu lotniczym jest włączone i czy masz subskrypcję</li>
+    <li>Ostatnie zdarzenia w aplikacji, na przykład zmiana kraju lub włączenie ostrzeżenia o ruchu lotniczym</li>
   </ul>
-  <p>Nie są wysyłane żadne dane lokalizacyjne ani dane osobowe. Więcej informacji: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
+  <p>Lokalizacja nie jest wysyłana. W wersji 1.4.1 i starszych lokalizacja mogła zostać dołączona, gdy nie udało się pobrać pogody. Więcej informacji: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
   <p>Poza Crashlytics aplikacja nie korzysta z usług analitycznych, śledzących ani reklamowych. Nie są tworzone profile użytkowników.</p>
 
   <h2>Kontakt</h2>

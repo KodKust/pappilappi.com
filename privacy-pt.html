@@ -12,17 +12,25 @@
 </head>
 <body>
   <h1>Política de Privacidade</h1>
-  <p><strong>DroneKoll</strong> — última atualização: 2026-08-08</p>
+  <p><strong>DroneKoll</strong> — última atualização: 2026-12-28</p>
 
   <h2>Resumo</h2>
-  <p>Tudo o que introduz fica no seu dispositivo. Não vendemos, partilhamos nem armazenamos os seus dados nos nossos servidores. A única coisa que sai do dispositivo são os relatórios de falhas — ver abaixo.</p>
+  <p>O que introduz é guardado no seu dispositivo. Não vendemos os seus dados nem os recebemos em servidores próprios. Para mostrar a meteorologia, o tráfego aéreo, os mapas e o país correto, a aplicação envia a sua localização aos serviços indicados abaixo. Os relatórios de falhas são enviados à Google.</p>
 
   <h2>Dados de localização</h2>
-  <p>A aplicação utiliza a sua posição GPS para apresentar informações meteorológicas e de tráfego aéreo relevantes nas proximidades. A sua localização <strong>nunca sai do seu dispositivo</strong> — não é enviada para qualquer servidor e não é armazenada permanentemente.</p>
-  <p>A aplicação efetua pedidos API anónimos a serviços abertos (Open-Meteo, adsb.fi, Nominatim/OpenStreetMap) utilizando a sua posição aproximada. Estes serviços podem registar endereços IP de acordo com os seus próprios termos.</p>
+  <p>A aplicação utiliza a sua localização para mostrar o espaço aéreo, a meteorologia e o tráfego aéreo onde está. A localização é enviada diretamente do seu dispositivo para estes serviços:</p>
+  <ul>
+    <li><strong>Open-Meteo</strong> recebe a localização (com uma precisão de cerca de 10 metros) quando a meteorologia é obtida.</li>
+    <li><strong>adsb.fi</strong> recebe a localização (com uma precisão de cerca de 10 metros) enquanto o tráfego aéreo é mostrado e, quando o alerta de voo está ativo, também com o ecrã desligado.</li>
+    <li><strong>Aviation Weather Center (NOAA)</strong> recebe uma área em redor da localização quando a meteorologia dos aeroportos é obtida.</li>
+    <li><strong>Photon (Komoot)</strong> recebe a localização (com uma precisão de cerca de 1 metro) quando a aplicação arranca e precisa de determinar em que país está. Isto acontece em grande parte da Europa, não apenas perto de fronteiras. Quando procura um endereço, o Photon recebe o texto da pesquisa, o endereço que escolhe e a sua localização (com uma precisão de cerca de 10 metros).</li>
+    <li><strong>OpenStreetMap / Nominatim</strong> recebe o local de descolagem e de aterragem (com uma precisão de cerca de 1 metro) quando regista um voo, para que o registo tenha um nome de local. O serviço também é usado como reserva na pesquisa de endereços e recebe então o texto da pesquisa e uma área em redor da sua localização.</li>
+    <li><strong>Os serviços de mapas, radar e espaço aéreo</strong> recebem a área que o mapa mostra.</li>
+  </ul>
+  <p>Não enviamos o seu nome nem qualquer identificação de utilizador. Os serviços podem ver e registar o seu endereço IP de acordo com os seus próprios termos. Não guardamos a sua localização em servidores próprios.</p>
 
   <h2>Registo de voos</h2>
-  <p>Os voos registados (hora, localização, drone) são armazenados <strong>apenas localmente no seu dispositivo</strong> através do armazenamento padrão do dispositivo. Nenhum dado é sincronizado com a cloud nem partilhado com terceiros.</p>
+  <p>Os voos registados (hora, localização, drone) são guardados no seu dispositivo. Não são sincronizados com nenhum servidor. O local de descolagem e de aterragem é enviado ao OpenStreetMap para obter o nome do local. Se optar por ocultar o local no registo de voos, este não é enviado ao OpenStreetMap.</p>
 
   <h2>Certificado de drone</h2>
   <p>As imagens que carrega são armazenadas <strong>apenas localmente no seu dispositivo</strong>.</p>
@@ -31,28 +39,37 @@
   <p>Se utilizar o modo Pro, os dados que introduz — nome, endereço de e-mail, telefone, números de certificado, ID de operador, dados do seguro e a sua assinatura — são guardados no <strong>armazenamento seguro</strong> do dispositivo (Keychain no iOS, Keystore no Android). São usados para preencher o diário de voo, o cartão de drone e as exportações PDF. <strong>Nunca são transmitidos</strong> para nós nem para terceiros.</p>
 
   <h2>Definições e preferências</h2>
-  <p>As definições da aplicação (por exemplo, país selecionado, modelo de drone) são armazenadas localmente nas definições da aplicação no seu dispositivo e não são transmitidas.</p>
+  <p>As definições da aplicação (por exemplo, país selecionado, modelo de drone) são armazenadas localmente nas definições da aplicação no seu dispositivo.</p>
 
   <h2>Serviços de terceiros</h2>
   <p>A aplicação comunica com os seguintes serviços externos. Estes serviços processam os pedidos (potencialmente incluindo endereços IP) de acordo com as suas próprias políticas de privacidade:</p>
   <ul>
-    <li><a href="https://open-meteo.com/en/terms">Open-Meteo</a> — previsões meteorológicas</li>
-    <li><a href="https://adsb.fi">adsb.fi</a> — tráfego aéreo em tempo real (ADS-B)</li>
-    <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap / Nominatim</a> — mosaicos de mapa e geocodificação</li>
-    <li><a href="https://www.rainviewer.com/privacy-policy.html">RainViewer</a> — radar de precipitação</li>
-    <li><a href="https://aviationweather.gov">FAA Aviation Weather Center</a> — informações NOTAM</li>
+    <li><a href="https://open-meteo.com/en/terms">Open-Meteo</a> — meteorologia</li>
+    <li><a href="https://adsb.fi">adsb.fi</a> — tráfego aéreo</li>
+    <li><a href="https://www.planespotters.net">Planespotters</a> — fotografias das aeronaves em que toca</li>
+    <li><a href="https://aviationweather.gov">Aviation Weather Center (NOAA)</a> — meteorologia dos aeroportos (METAR)</li>
+    <li><a href="https://www.swpc.noaa.gov">NOAA</a> — meteorologia espacial (não é enviada qualquer localização)</li>
+    <li><a href="https://photon.komoot.io">Photon (Komoot)</a> — pesquisa de endereços e país</li>
+    <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap / Nominatim</a> — imagens de mapa, nomes de locais e pesquisa de endereços</li>
+    <li><a href="https://www.esri.com">Esri</a> — imagens de mapa</li>
+    <li>Amazon Web Services — dados de elevação</li>
+    <li><a href="https://librewxr.net">LibreWXR</a> — radar de precipitação</li>
+    <li>Os serviços cartográficos das autoridades, por exemplo LFV — espaço aéreo</li>
+    <li>GitHub, pappilappi.com — ficheiros de dados da própria aplicação (não é enviada qualquer localização)</li>
+    <li>Google Firebase Crashlytics</li>
   </ul>
-  <p>Nenhum dado pessoal é transmitido a estes serviços. Os pedidos contêm apenas coordenadas geográficas para obter dados baseados em localização.</p>
 
   <h2>Relatórios de falhas (Firebase Crashlytics)</h2>
-  <p>A app utiliza o Firebase Crashlytics (Google LLC) para análise de falhas. Quando ocorre uma falha, os seguintes dados técnicos são enviados para os servidores da Google:</p>
+  <p>A app utiliza o Firebase Crashlytics (Google LLC) para análise de falhas. Quando ocorre uma falha ou um erro técnico, os seguintes dados técnicos são enviados para os servidores da Google:</p>
   <ul>
     <li>Modelo do dispositivo e versão do sistema operativo</li>
     <li>Versão da app</li>
     <li>Data/hora e registo de erro da falha</li>
     <li>Um ID de instalação que não pode ser associado a si como pessoa</li>
+    <li>O país escolhido, o modelo de drone escolhido, se o alerta de voo está ativo e se tem uma subscrição</li>
+    <li>Os últimos eventos na aplicação, por exemplo uma mudança de país ou a ativação do alerta de voo</li>
   </ul>
-  <p>Não são enviados dados de localização nem dados pessoais. Mais informação: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
+  <p>Não é enviada qualquer localização. Na versão 1.4.1 e anteriores, a localização podia ser incluída quando não era possível obter a meteorologia. Mais informação: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
   <p>Além do Crashlytics, a app não utiliza serviços de análise, rastreamento ou publicidade. Não são criados perfis de utilizador.</p>
 
   <h2>Contacto</h2>

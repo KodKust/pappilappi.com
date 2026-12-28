@@ -12,7 +12,7 @@
 </head>
 <body>
   <h1>Datenschutzerklärung</h1>
-  <p><strong>DrohnenKoll</strong> — zuletzt aktualisiert: 2026-08-08</p>
+  <p><strong>DrohnenKoll</strong> — zuletzt aktualisiert: 2026-12-28</p>
 
   <h2>1. Verantwortlicher</h2>
   <p>Verantwortlicher im Sinne der Datenschutz-Grundverordnung (DSGVO):</p>
@@ -20,17 +20,24 @@
   E-Mail: <a href="mailto:twistcase@gmail.com">twistcase@gmail.com</a></p>
 
   <h2>2. Kurzfassung</h2>
-  <p>Alles, was Sie eingeben, verbleibt auf Ihrem Gerät. Es werden keine Ihrer Daten auf unseren Servern gespeichert, verkauft oder weitergegeben. Das Einzige, was Ihr Gerät verlässt, sind Absturzberichte — siehe Abschnitt 5.</p>
+  <p>Was Sie eingeben, wird auf Ihrem Gerät gespeichert. Wir verkaufen Ihre Daten nicht und empfangen sie nicht auf eigenen Servern. Um Wetter, Flugverkehr, Karten und das richtige Land anzuzeigen, sendet die App den Standort an die unten aufgeführten Dienste. Absturzberichte werden an Google gesendet.</p>
 
   <h2>3. Erhobene Daten und Rechtsgrundlage</h2>
 
   <h3>Standortdaten</h3>
-  <p>Die App verwendet Ihren GPS-Standort, um relevante Luftrauminformationen, Wetterdaten und Flugverkehr in Ihrer Nähe anzuzeigen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. a DSGVO (Einwilligung), die Sie beim ersten Start der App erteilen.</p>
-  <p>Ihr Standort <strong>verlässt niemals Ihr Gerät</strong> — er wird nicht an Server übertragen und nicht dauerhaft gespeichert.</p>
-  <p>Die App führt anonyme API-Anfragen an externe Dienste (Open-Meteo, adsb.fi, Nominatim/OpenStreetMap) mit Ihrem ungefähren Standort durch. Diese Dienste können IP-Adressen gemäß ihren eigenen Datenschutzbedingungen protokollieren.</p>
+  <p>Die App verwendet Ihren Standort, um Luftraum, Wetter und Flugverkehr an Ihrem Standort anzuzeigen. Der Standort wird direkt von Ihrem Gerät an diese Dienste gesendet:</p>
+  <ul>
+    <li><strong>Open-Meteo</strong> erhält den Standort (auf etwa 10 Meter genau), wenn das Wetter abgerufen wird.</li>
+    <li><strong>adsb.fi</strong> erhält den Standort (auf etwa 10 Meter genau), während Flugverkehr angezeigt wird, und bei eingeschalteter Flugwarnung auch bei ausgeschaltetem Bildschirm.</li>
+    <li><strong>Aviation Weather Center (NOAA)</strong> erhält ein Gebiet rund um den Standort, wenn das Flugplatzwetter abgerufen wird.</li>
+    <li><strong>Photon (Komoot)</strong> erhält den Standort (auf etwa 1 Meter genau), wenn die App startet und bestimmen muss, in welchem Land Sie sind. Das geschieht in großen Teilen Europas, nicht nur nahe an Grenzen. Wenn Sie eine Adresse suchen, erhält Photon den Suchtext, die gewählte Adresse und Ihren Standort (auf etwa 10 Meter genau).</li>
+    <li><strong>OpenStreetMap / Nominatim</strong> erhält den Start- und Landeort (auf etwa 1 Meter genau), wenn Sie einen Flug eintragen, damit das Flugbuch einen Ortsnamen bekommt. Der Dienst wird auch als Reserve bei der Adresssuche verwendet und erhält dann den Suchtext und ein Gebiet rund um Ihren Standort.</li>
+    <li><strong>Karten-, Radar- und Luftraumdienste</strong> erfahren, welches Gebiet die Karte zeigt.</li>
+  </ul>
+  <p>Weder Ihr Name noch eine Benutzerkennung wird mitgesendet. Die Dienste können Ihre IP-Adresse sehen und gemäß ihren eigenen Bedingungen protokollieren. Wir speichern Ihren Standort nicht auf eigenen Servern. Rechtsgrundlage ist Art. 6 Abs. 1 lit. a DSGVO (Einwilligung), die Sie beim ersten Start der App erteilen.</p>
 
   <h3>Flugbuch</h3>
-  <p>Aufgezeichnete Flüge (Zeit, Ort, Drohne) werden <strong>ausschließlich lokal auf Ihrem Gerät</strong> gespeichert (Standardspeicher des Geräts). Es erfolgt keine Synchronisierung mit der Cloud und keine Weitergabe an Dritte.</p>
+  <p>Aufgezeichnete Flüge (Zeit, Ort, Drohne) werden auf Ihrem Gerät gespeichert. Sie werden mit keinem Server synchronisiert. Der Start- und Landeort wird an OpenStreetMap gesendet, um den Ortsnamen zu ermitteln. Wenn Sie den Ort im Flugbuch ausblenden, wird er nicht an OpenStreetMap gesendet.</p>
 
   <h3>Drohnenausweis</h3>
   <p>Bilder, die Sie hochladen, werden <strong>ausschließlich lokal auf Ihrem Gerät</strong> gespeichert.</p>
@@ -39,32 +46,41 @@
   <p>Wenn Sie den Pro-Modus nutzen, werden die von Ihnen eingegebenen Angaben — Name, E-Mail-Adresse, Telefonnummer, Zeugnisnummern, Betreiber-ID, Versicherungsangaben und Ihre Unterschrift — im <strong>sicheren Speicher Ihres Geräts</strong> abgelegt (Keychain unter iOS, Keystore unter Android). Sie dienen dazu, Flugbuch, Drohnenausweis und PDF-Exporte auszufüllen. Eine Übermittlung an uns oder an Dritte findet <strong>zu keinem Zeitpunkt</strong> statt; wir haben keinen Zugriff auf diese Daten.</p>
 
   <h3>Einstellungen und Präferenzen</h3>
-  <p>App-Einstellungen (z. B. ausgewähltes Land, Drohnenmodell) werden lokal in den App-Einstellungen Ihres Geräts gespeichert und nicht übertragen.</p>
+  <p>App-Einstellungen (z. B. ausgewähltes Land, Drohnenmodell) werden lokal in den App-Einstellungen Ihres Geräts gespeichert.</p>
 
   <h2>4. Drittanbieter</h2>
   <p>Die App kommuniziert mit folgenden externen Diensten. Diese Dienste verarbeiten Anfragen (ggf. inkl. IP-Adresse) gemäß ihren eigenen Datenschutzrichtlinien:</p>
   <ul>
-    <li><a href="https://open-meteo.com/en/terms">Open-Meteo</a> — Wettervorhersagen</li>
-    <li><a href="https://adsb.fi">adsb.fi</a> — Echtzeit-Flugverkehr (ADS-B)</li>
-    <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap / Nominatim</a> — Kartenkacheln und Geocodierung</li>
-    <li><a href="https://www.rainviewer.com/privacy-policy.html">RainViewer</a> — Niederschlagsradar</li>
-    <li><a href="https://aviationweather.gov">FAA Aviation Weather Center</a> — NOTAM-Informationen</li>
+    <li><a href="https://open-meteo.com/en/terms">Open-Meteo</a> — Wetter</li>
+    <li><a href="https://adsb.fi">adsb.fi</a> — Flugverkehr</li>
+    <li><a href="https://www.planespotters.net">Planespotters</a> — Fotos von Flugzeugen, die Sie antippen</li>
+    <li><a href="https://aviationweather.gov">Aviation Weather Center (NOAA)</a> — Flugplatzwetter (METAR)</li>
+    <li><a href="https://www.swpc.noaa.gov">NOAA</a> — Weltraumwetter (es wird kein Standort gesendet)</li>
+    <li><a href="https://photon.komoot.io">Photon (Komoot)</a> — Adresssuche und Land</li>
+    <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap / Nominatim</a> — Kartenbilder, Ortsnamen und Adresssuche</li>
+    <li><a href="https://www.esri.com">Esri</a> — Kartenbilder</li>
+    <li>Amazon Web Services — Höhendaten</li>
+    <li><a href="https://librewxr.net">LibreWXR</a> — Niederschlagsradar</li>
+    <li>Kartendienste der Behörden, zum Beispiel LFV — Luftraum</li>
+    <li>GitHub, pappilappi.com — eigene Datendateien der App (es wird kein Standort gesendet)</li>
+    <li>Google Firebase Crashlytics</li>
   </ul>
-  <p>Es findet keine Übermittlung personenbezogener Daten an diese Dienste statt. Die Anfragen enthalten lediglich geografische Koordinaten zur Abfrage ortsbezogener Daten.</p>
 
   <h2>5. Absturzberichte (Firebase Crashlytics)</h2>
-  <p>Die App verwendet <strong>Firebase Crashlytics</strong> (Google LLC) zur anonymen Absturzanalyse. Im Falle eines App-Absturzes werden folgende technische Daten an Google-Server übertragen:</p>
+  <p>Die App verwendet <strong>Firebase Crashlytics</strong> (Google LLC) zur Absturzanalyse. Im Falle eines App-Absturzes oder eines technischen Fehlers werden folgende technische Daten an Google-Server übertragen:</p>
   <ul>
     <li>Gerätemodell und Betriebssystemversion</li>
     <li>App-Version</li>
     <li>Zeitstempel und Stack-Trace des Absturzes</li>
-    <li>Eine anonyme Installations-ID (keine Verknüpfung mit Ihrer Person)</li>
+    <li>Eine Installations-ID, die nicht mit Ihnen als Person verknüpft werden kann</li>
+    <li>Ausgewähltes Land, ausgewähltes Drohnenmodell, ob die Flugwarnung eingeschaltet ist und ob Sie ein Abonnement haben</li>
+    <li>Die letzten Ereignisse in der App, zum Beispiel ein Landwechsel oder das Einschalten der Flugwarnung</li>
   </ul>
-  <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an Stabilität und Fehlerbehebung). Es werden keine Standortdaten oder personenbezogenen Nutzerdaten übertragen. Weitere Informationen: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
+  <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an Stabilität und Fehlerbehebung). Es wird kein Standort übertragen. In Version 1.4.1 und älter konnte der Standort enthalten sein, wenn das Wetter nicht abgerufen werden konnte. Weitere Informationen: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
   <p>Abgesehen von Crashlytics verwendet die App <strong>keine</strong> weiteren Analyse-, Tracking- oder Werbedienste. Es werden keine Nutzungsprofile erstellt.</p>
 
   <h2>6. Betroffenenrechte</h2>
-  <p>Da keine personenbezogenen Daten auf externen Servern gespeichert werden, sind folgende Rechte eingeschränkt anwendbar. Soweit Daten lokal auf Ihrem Gerät vorliegen, können Sie diese jederzeit in den App-Einstellungen einsehen oder löschen.</p>
+  <p>Da wir keine personenbezogenen Daten auf eigenen Servern speichern, sind folgende Rechte eingeschränkt anwendbar. Soweit Daten lokal auf Ihrem Gerät vorliegen, können Sie diese jederzeit in den App-Einstellungen einsehen oder löschen.</p>
   <p>Sie haben gemäß DSGVO folgende Rechte:</p>
   <ul>
     <li>Recht auf Auskunft (Art. 15 DSGVO)</li>

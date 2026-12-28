@@ -12,17 +12,25 @@
 </head>
 <body>
   <h1>Tietosuojakäytäntö</h1>
-  <p><strong>DroneKoll</strong> — viimeksi päivitetty: 2026-08-08</p>
+  <p><strong>DroneKoll</strong> — viimeksi päivitetty: 2026-12-28</p>
 
   <h2>Yhteenveto</h2>
-  <p>Kaikki syöttämäsi tiedot pysyvät laitteessasi. Emme myy, jaa emmekä säilytä tietojasi palvelimillamme. Ainoa laitteesta lähtevä tieto ovat kaatumisraportit — katso alta.</p>
+  <p>Syöttämäsi tiedot tallennetaan laitteellesi. Emme myy tietojasi emmekä vastaanota niitä omille palvelimillemme. Näyttääkseen sään, lentoliikenteen, kartat ja oikean maan sovellus lähettää sijaintisi alla lueteltuihin palveluihin. Kaatumisraportit lähetetään Googlelle.</p>
 
   <h2>Sijaintitiedot</h2>
-  <p>Sovellus käyttää GPS-sijaintiasi näyttääkseen lähellä olevat asiaankuuluvat sää- ja lentoliikennetiedot. Sijaintisi <strong>ei koskaan poistu laitteeltasi</strong> — sitä ei lähetetä millekään palvelimille eikä sitä tallenneta pysyvästi.</p>
-  <p>Sovellus tekee anonyymejä API-pyyntöjä avoimiin palveluihin (Open-Meteo, adsb.fi, Nominatim/OpenStreetMap) käyttämällä likimääräistä sijaintiasi. Nämä palvelut voivat kirjata IP-osoitteita omien ehtojensa mukaisesti.</p>
+  <p>Sovellus käyttää sijaintiasi näyttääkseen ilmatilan, sään ja lentoliikenteen siellä missä olet. Sijainti lähetetään suoraan laitteestasi näihin palveluihin:</p>
+  <ul>
+    <li><strong>Open-Meteo</strong> saa sijainnin (noin 10 metrin tarkkuudella), kun sää haetaan.</li>
+    <li><strong>adsb.fi</strong> saa sijainnin (noin 10 metrin tarkkuudella), kun lentoliikenne on näkyvissä, ja lentovaroituksen ollessa päällä myös näytön ollessa sammutettuna.</li>
+    <li><strong>Aviation Weather Center (NOAA)</strong> saa alueen sijainnin ympäriltä, kun lentopaikkojen sää haetaan.</li>
+    <li><strong>Photon (Komoot)</strong> saa sijainnin (noin 1 metrin tarkkuudella), kun sovellus käynnistyy ja sen täytyy päätellä, missä maassa olet. Näin tapahtuu suuressa osassa Eurooppaa, ei vain rajojen lähellä. Kun haet osoitetta, Photon saa hakutekstin, valitsemasi osoitteen ja sijaintisi (noin 10 metrin tarkkuudella).</li>
+    <li><strong>OpenStreetMap / Nominatim</strong> saa lähtö- ja laskeutumispaikan (noin 1 metrin tarkkuudella), kun kirjaat lennon, jotta lentokirjaan saadaan paikannimi. Palvelua käytetään myös varalla osoitehaussa, ja silloin se saa hakutekstin ja alueen sijaintisi ympäriltä.</li>
+    <li><strong>Kartta-, tutka- ja ilmatilapalvelut</strong> saavat tiedon siitä, mitä aluetta kartta näyttää.</li>
+  </ul>
+  <p>Emme lähetä nimeäsi emmekä mitään käyttäjätunnistetta. Palvelut voivat nähdä ja kirjata IP-osoitteesi omien ehtojensa mukaisesti. Emme tallenna sijaintiasi omille palvelimillemme.</p>
 
   <h2>Lentokirja</h2>
-  <p>Kirjatut lennot (aika, sijainti, drone) tallennetaan <strong>vain paikallisesti laitteellesi</strong> laitteen vakiotallennuksen kautta. Mitään tietoja ei synkronoida pilveen eikä jaeta kolmansille osapuolille.</p>
+  <p>Kirjatut lennot (aika, sijainti, drone) tallennetaan laitteellesi. Niitä ei synkronoida millekään palvelimelle. Lähtö- ja laskeutumispaikka lähetetään OpenStreetMapiin paikannimen selvittämiseksi. Jos piilotat paikan lentokirjassa, sitä ei lähetetä OpenStreetMapiin.</p>
 
   <h2>Dronen sertifikaatti</h2>
   <p>Lataamasi kuvat tallennetaan <strong>vain paikallisesti laitteellesi</strong>.</p>
@@ -31,28 +39,37 @@
   <p>Jos käytät Pro-tilaa, syöttämäsi tiedot — nimi, sähköpostiosoite, puhelinnumero, todistusnumerot, toimijatunnus, vakuutustiedot ja allekirjoituksesi — säilytetään laitteesi <strong>suojatussa tallennustilassa</strong> (Keychain iOS:ssä, Keystore Androidissa). Niitä käytetään lentopäiväkirjan, dronekortin ja PDF-vientien täyttämiseen. Niitä <strong>ei koskaan lähetetä</strong> meille eikä kolmansille osapuolille.</p>
 
   <h2>Asetukset ja mieltymykset</h2>
-  <p>Sovelluksen asetukset (esim. valittu maa, dronen malli) tallennetaan paikallisesti sovelluksen asetuksiin laitteellasi, eikä niitä lähetetä.</p>
+  <p>Sovelluksen asetukset (esim. valittu maa, dronen malli) tallennetaan paikallisesti sovelluksen asetuksiin laitteellasi.</p>
 
   <h2>Kolmansien osapuolten palvelut</h2>
   <p>Sovellus kommunikoi seuraavien ulkoisten palveluiden kanssa. Nämä palvelut käsittelevät pyyntöjä (mahdollisesti mukaan lukien IP-osoitteet) omien tietosuojakäytäntöjensä mukaisesti:</p>
   <ul>
-    <li><a href="https://open-meteo.com/en/terms">Open-Meteo</a> — sääennusteet</li>
-    <li><a href="https://adsb.fi">adsb.fi</a> — reaaliaikainen lentoliikenne (ADS-B)</li>
-    <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap / Nominatim</a> — karttaruudut ja geokoodaus</li>
-    <li><a href="https://www.rainviewer.com/privacy-policy.html">RainViewer</a> — sadetutka</li>
-    <li><a href="https://aviationweather.gov">FAA Aviation Weather Center</a> — NOTAM-tiedot</li>
+    <li><a href="https://open-meteo.com/en/terms">Open-Meteo</a> — sää</li>
+    <li><a href="https://adsb.fi">adsb.fi</a> — lentoliikenne</li>
+    <li><a href="https://www.planespotters.net">Planespotters</a> — valokuvat ilma-aluksista, joita napautat</li>
+    <li><a href="https://aviationweather.gov">Aviation Weather Center (NOAA)</a> — lentopaikkojen sää (METAR)</li>
+    <li><a href="https://www.swpc.noaa.gov">NOAA</a> — avaruussää (sijaintia ei lähetetä)</li>
+    <li><a href="https://photon.komoot.io">Photon (Komoot)</a> — osoitehaku ja maa</li>
+    <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap / Nominatim</a> — karttakuvat, paikannimet ja osoitehaku</li>
+    <li><a href="https://www.esri.com">Esri</a> — karttakuvat</li>
+    <li>Amazon Web Services — korkeustiedot</li>
+    <li><a href="https://librewxr.net">LibreWXR</a> — sadetutka</li>
+    <li>Viranomaisten karttapalvelut, esimerkiksi LFV — ilmatila</li>
+    <li>GitHub, pappilappi.com — sovelluksen omat datatiedostot (sijaintia ei lähetetä)</li>
+    <li>Google Firebase Crashlytics</li>
   </ul>
-  <p>Näihin palveluihin ei lähetetä henkilötietoja. Pyynnöt sisältävät vain maantieteellisiä koordinaatteja sijaintipohjaisten tietojen hakemiseksi.</p>
 
   <h2>Kaatumisraportit (Firebase Crashlytics)</h2>
-  <p>Sovellus käyttää Firebase Crashlyticsia (Google LLC) kaatumisten analysointiin. Kaatumisen yhteydessä Googlen palvelimille lähetetään seuraavat tekniset tiedot:</p>
+  <p>Sovellus käyttää Firebase Crashlyticsia (Google LLC) kaatumisten analysointiin. Kaatumisen tai teknisen virheen yhteydessä Googlen palvelimille lähetetään seuraavat tekniset tiedot:</p>
   <ul>
     <li>Laitemalli ja käyttöjärjestelmän versio</li>
     <li>Sovelluksen versio</li>
     <li>Kaatumisen aikaleima ja virhejälki</li>
     <li>Asennustunnus, jota ei voi yhdistää sinuun henkilönä</li>
+    <li>Valittu maa, valittu dronemalli, onko lentovaroitus päällä ja onko sinulla tilaus</li>
+    <li>Sovelluksen viimeisimmät tapahtumat, esimerkiksi maan vaihto tai lentovaroituksen kytkeminen päälle</li>
   </ul>
-  <p>Sijaintitietoja tai henkilötietoja ei lähetetä. Lisätietoja: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
+  <p>Sijaintia ei lähetetä. Versiossa 1.4.1 ja sitä vanhemmissa sijainti saattoi olla mukana, kun säätä ei voitu hakea. Lisätietoja: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
   <p>Crashlyticsin lisäksi sovellus ei käytä analytiikka-, seuranta- tai mainospalveluita. Käyttäjäprofiileja ei luoda.</p>
 
   <h2>Yhteystiedot</h2>

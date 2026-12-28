@@ -12,17 +12,25 @@
 </head>
 <body>
   <h1>Politique de confidentialité</h1>
-  <p><strong>DroneKoll</strong> — dernière mise à jour : 2026-08-08</p>
+  <p><strong>DroneKoll</strong> — dernière mise à jour : 2026-12-28</p>
 
   <h2>Résumé</h2>
-  <p>Tout ce que vous saisissez reste sur votre appareil. Nous ne vendons, ne partageons ni ne stockons vos données sur nos serveurs. La seule chose qui quitte votre appareil, ce sont les rapports de plantage — voir ci-dessous.</p>
+  <p>Ce que vous saisissez est enregistré sur votre appareil. Nous ne vendons pas vos données et ne les recevons pas sur nos propres serveurs. Pour afficher la météo, le trafic aérien, les cartes et le bon pays, l'application envoie votre position aux services indiqués ci-dessous. Les rapports de plantage sont envoyés à Google.</p>
 
   <h2>Données de localisation</h2>
-  <p>L'application utilise votre position GPS pour afficher les informations météorologiques et le trafic aérien pertinents à proximité. Votre position <strong>ne quitte jamais votre appareil</strong> — elle n'est envoyée à aucun serveur et n'est pas stockée de manière permanente.</p>
-  <p>L'application effectue des requêtes API anonymes vers des services ouverts (Open-Meteo, adsb.fi, Nominatim/OpenStreetMap) en utilisant votre position approximative. Ces services peuvent enregistrer les adresses IP conformément à leurs propres conditions.</p>
+  <p>L'application utilise votre position pour afficher l'espace aérien, la météo et le trafic aérien là où vous êtes. La position est envoyée directement depuis votre appareil à ces services :</p>
+  <ul>
+    <li><strong>Open-Meteo</strong> reçoit la position (précision d'environ 10 mètres) lorsque la météo est récupérée.</li>
+    <li><strong>adsb.fi</strong> reçoit la position (précision d'environ 10 mètres) tant que le trafic aérien est affiché et, lorsque l'alerte de vol est activée, même écran éteint.</li>
+    <li><strong>Aviation Weather Center (NOAA)</strong> reçoit une zone autour de la position lorsque la météo des aérodromes est récupérée.</li>
+    <li><strong>Photon (Komoot)</strong> reçoit la position (précision d'environ 1 mètre) lorsque l'application démarre et doit déterminer dans quel pays vous êtes. Cela se produit dans de grandes parties de l'Europe, pas seulement près des frontières. Lorsque vous cherchez une adresse, Photon reçoit le texte recherché, l'adresse choisie et votre position (précision d'environ 10 mètres).</li>
+    <li><strong>OpenStreetMap / Nominatim</strong> reçoit le lieu de décollage et d'atterrissage (précision d'environ 1 mètre) lorsque vous enregistrez un vol, afin que le journal comporte un nom de lieu. Le service sert aussi de secours pour la recherche d'adresse et reçoit alors le texte recherché et une zone autour de votre position.</li>
+    <li><strong>Les services de cartes, de radar et d'espace aérien</strong> reçoivent la zone affichée sur la carte.</li>
+  </ul>
+  <p>Nous n'envoyons ni votre nom ni aucun identifiant d'utilisateur. Les services peuvent voir et enregistrer votre adresse IP selon leurs propres conditions. Nous ne stockons pas votre position sur nos propres serveurs.</p>
 
   <h2>Journal de vol</h2>
-  <p>Les vols enregistrés (heure, lieu, drone) sont stockés <strong>uniquement localement sur votre appareil</strong> via le stockage standard de l'appareil. Aucune donnée n'est synchronisée avec le cloud ni partagée avec des tiers.</p>
+  <p>Les vols enregistrés (heure, lieu, drone) sont stockés sur votre appareil. Ils ne sont synchronisés avec aucun serveur. Le lieu de décollage et d'atterrissage est envoyé à OpenStreetMap pour trouver le nom du lieu. Si vous choisissez de masquer le lieu dans le journal de vol, il n'est pas envoyé à OpenStreetMap.</p>
 
   <h2>Certificat de drone</h2>
   <p>Les images que vous téléchargez sont stockées <strong>uniquement localement sur votre appareil</strong>.</p>
@@ -31,28 +39,37 @@
   <p>Si vous utilisez le mode Pro, les informations que vous saisissez — nom, adresse e-mail, numéro de téléphone, numéros de certificat, identifiant d'exploitant, informations d'assurance et votre signature — sont conservées dans le <strong>stockage sécurisé</strong> de votre appareil (Keychain sur iOS, Keystore sur Android). Elles servent à remplir le carnet de vol, la carte de drone et les exports PDF. Elles ne nous sont <strong>jamais transmises</strong>, ni à des tiers.</p>
 
   <h2>Paramètres et préférences</h2>
-  <p>Les paramètres de l'application (par exemple le pays sélectionné, le modèle de drone) sont stockés localement dans les paramètres de l'application sur votre appareil et ne sont pas transmis.</p>
+  <p>Les paramètres de l'application (par exemple le pays sélectionné, le modèle de drone) sont stockés localement dans les paramètres de l'application sur votre appareil.</p>
 
   <h2>Services tiers</h2>
   <p>L'application communique avec les services externes suivants. Ces services traitent les requêtes (pouvant inclure des adresses IP) conformément à leurs propres politiques de confidentialité :</p>
   <ul>
-    <li><a href="https://open-meteo.com/en/terms">Open-Meteo</a> — prévisions météorologiques</li>
-    <li><a href="https://adsb.fi">adsb.fi</a> — trafic aérien en temps réel (ADS-B)</li>
-    <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap / Nominatim</a> — tuiles cartographiques et géocodage</li>
-    <li><a href="https://www.rainviewer.com/privacy-policy.html">RainViewer</a> — radar de précipitations</li>
-    <li><a href="https://aviationweather.gov">FAA Aviation Weather Center</a> — informations NOTAM</li>
+    <li><a href="https://open-meteo.com/en/terms">Open-Meteo</a> — météo</li>
+    <li><a href="https://adsb.fi">adsb.fi</a> — trafic aérien</li>
+    <li><a href="https://www.planespotters.net">Planespotters</a> — photos des aéronefs que vous touchez</li>
+    <li><a href="https://aviationweather.gov">Aviation Weather Center (NOAA)</a> — météo des aérodromes (METAR)</li>
+    <li><a href="https://www.swpc.noaa.gov">NOAA</a> — météo spatiale (aucune position n'est envoyée)</li>
+    <li><a href="https://photon.komoot.io">Photon (Komoot)</a> — recherche d'adresse et pays</li>
+    <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap / Nominatim</a> — images de carte, noms de lieux et recherche d'adresse</li>
+    <li><a href="https://www.esri.com">Esri</a> — images de carte</li>
+    <li>Amazon Web Services — données d'altitude</li>
+    <li><a href="https://librewxr.net">LibreWXR</a> — radar de précipitations</li>
+    <li>Les services cartographiques des autorités, par exemple LFV — espace aérien</li>
+    <li>GitHub, pappilappi.com — fichiers de données de l'application (aucune position n'est envoyée)</li>
+    <li>Google Firebase Crashlytics</li>
   </ul>
-  <p>Aucune donnée personnelle n'est transmise à ces services. Les requêtes ne contiennent que des coordonnées géographiques permettant de récupérer des données basées sur la localisation.</p>
 
   <h2>Rapports de plantage (Firebase Crashlytics)</h2>
-  <p>L'application utilise Firebase Crashlytics (Google LLC) pour l'analyse des plantages. Lors d'un plantage, les données techniques suivantes sont envoyées aux serveurs de Google :</p>
+  <p>L'application utilise Firebase Crashlytics (Google LLC) pour l'analyse des plantages. Lors d'un plantage ou d'une erreur technique, les données techniques suivantes sont envoyées aux serveurs de Google :</p>
   <ul>
     <li>Modèle d'appareil et version du système d'exploitation</li>
     <li>Version de l'application</li>
     <li>Horodatage et trace d'appels du plantage</li>
     <li>Un identifiant d'installation qui ne peut pas vous être associé personnellement</li>
+    <li>Le pays choisi, le modèle de drone choisi, si l'alerte de vol est activée et si vous avez un abonnement</li>
+    <li>Les derniers événements dans l'application, par exemple un changement de pays ou l'activation de l'alerte de vol</li>
   </ul>
-  <p>Aucune donnée de localisation ni donnée personnelle n'est envoyée. En savoir plus : <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
+  <p>Aucune position n'est envoyée. Dans la version 1.4.1 et les versions antérieures, la position pouvait être incluse lorsque la météo ne pouvait pas être récupérée. En savoir plus : <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
   <p>En dehors de Crashlytics, l'application n'utilise aucun service d'analyse, de suivi ou de publicité. Aucun profil utilisateur n'est créé.</p>
 
   <h2>Contact</h2>

@@ -12,17 +12,25 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p><strong>DroneKoll</strong> — last updated: 2026-08-08</p>
+  <p><strong>DroneKoll</strong> — last updated: 2026-12-28</p>
 
   <h2>Summary</h2>
-  <p>Everything you enter stays on your device. We do not sell, share or store your data on our servers. The only data that leaves your device is crash reports — see below.</p>
+  <p>What you enter is stored on your device. We do not sell your data and do not receive it on our own servers. To show weather, air traffic, maps and the right country, the app sends your location to the services listed below. Crash reports are sent to Google.</p>
 
   <h2>Location data</h2>
-  <p>The app uses your GPS position to display relevant weather and air traffic information nearby. Your location <strong>never leaves your device</strong> — it is not sent to any servers and is not stored permanently.</p>
-  <p>The app makes anonymous API requests to open services (Open-Meteo, adsb.fi, Nominatim/OpenStreetMap) using your approximate position. These services may log IP addresses according to their own terms.</p>
+  <p>The app uses your location to show airspace, weather and air traffic where you are. The location is sent directly from your device to these services:</p>
+  <ul>
+    <li><strong>Open-Meteo</strong> receives the location (accurate to about 10 metres) when the weather is fetched.</li>
+    <li><strong>adsb.fi</strong> receives the location (accurate to about 10 metres) while air traffic is shown and, when the flight warning is on, also with the screen off.</li>
+    <li><strong>Aviation Weather Center (NOAA)</strong> receives an area around the location when airport weather is fetched.</li>
+    <li><strong>Photon (Komoot)</strong> receives the location (accurate to about 1 metre) when the app starts and needs to work out which country you are in. This happens in large parts of Europe, not only near borders. When you search for an address, Photon receives the search text, the address you choose and your location (accurate to about 10 metres).</li>
+    <li><strong>OpenStreetMap / Nominatim</strong> receives the take-off and landing location (accurate to about 1 metre) when you log a flight, so that the log gets a place name. The service is also used as a fallback for address search and then receives the search text and an area around your location.</li>
+    <li><strong>Map, radar and airspace services</strong> receive the area the map is showing.</li>
+  </ul>
+  <p>We do not send your name or any user identity. The services can see and log your IP address according to their own terms. We do not store your location on our own servers.</p>
 
   <h2>Flight log</h2>
-  <p>Logged flights (time, location, drone) are stored <strong>only locally on your device</strong> via the device's standard storage. No data is synced to the cloud or shared with third parties.</p>
+  <p>Logged flights (time, location, drone) are stored on your device. They are not synced to any server. The take-off and landing location is sent to OpenStreetMap to find the place name. If you choose to hide the location in the flight log, it is not sent to OpenStreetMap.</p>
 
   <h2>Drone certificate</h2>
   <p>Images you upload are stored <strong>only locally on your device</strong>.</p>
@@ -31,28 +39,37 @@
   <p>If you use Pro mode, the details you enter — name, email address, phone number, certificate numbers, operator ID, insurance details and your signature — are stored in your device's <strong>secure storage</strong> (Keychain on iOS, Keystore on Android). They are used to fill in your flight log, drone card and PDF exports. They are <strong>never transmitted</strong> to us or to any third party.</p>
 
   <h2>Settings and preferences</h2>
-  <p>App settings (e.g. selected country, drone model) are stored locally in the app's settings on your device and are not transmitted.</p>
+  <p>App settings (e.g. selected country, drone model) are stored locally in the app's settings on your device.</p>
 
   <h2>Third-party services</h2>
   <p>The app communicates with the following external services. These services process requests (potentially including IP addresses) according to their own privacy policies:</p>
   <ul>
-    <li><a href="https://open-meteo.com/en/terms">Open-Meteo</a> — weather forecasts</li>
-    <li><a href="https://adsb.fi">adsb.fi</a> — real-time air traffic (ADS-B)</li>
-    <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap / Nominatim</a> — map tiles and geocoding</li>
-    <li><a href="https://www.rainviewer.com/privacy-policy.html">RainViewer</a> — precipitation radar</li>
-    <li><a href="https://aviationweather.gov">FAA Aviation Weather Center</a> — NOTAM information</li>
+    <li><a href="https://open-meteo.com/en/terms">Open-Meteo</a> — weather</li>
+    <li><a href="https://adsb.fi">adsb.fi</a> — air traffic</li>
+    <li><a href="https://www.planespotters.net">Planespotters</a> — photos of aircraft you tap</li>
+    <li><a href="https://aviationweather.gov">Aviation Weather Center (NOAA)</a> — airport weather (METAR)</li>
+    <li><a href="https://www.swpc.noaa.gov">NOAA</a> — space weather (no location is sent)</li>
+    <li><a href="https://photon.komoot.io">Photon (Komoot)</a> — address search and country</li>
+    <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap / Nominatim</a> — map images, place names and address search</li>
+    <li><a href="https://www.esri.com">Esri</a> — map images</li>
+    <li>Amazon Web Services — elevation data</li>
+    <li><a href="https://librewxr.net">LibreWXR</a> — precipitation radar</li>
+    <li>The authorities' map services, for example LFV — airspace</li>
+    <li>GitHub, pappilappi.com — the app's own data files (no location is sent)</li>
+    <li>Google Firebase Crashlytics</li>
   </ul>
-  <p>No personal data is transmitted to these services. Requests contain only geographic coordinates to retrieve location-based data.</p>
 
   <h2>Crash reports (Firebase Crashlytics)</h2>
-  <p>The app uses Firebase Crashlytics (Google LLC) for crash analysis. When the app crashes, the following technical data is sent to Google's servers:</p>
+  <p>The app uses Firebase Crashlytics (Google LLC) for crash analysis. When the app crashes or has a technical error, the following technical data is sent to Google's servers:</p>
   <ul>
     <li>Device model and OS version</li>
     <li>App version</li>
     <li>Timestamp and stack trace for the crash</li>
     <li>An installation ID that cannot be linked to you as a person</li>
+    <li>Selected country, selected drone model, whether the flight warning is on and whether you have a subscription</li>
+    <li>The most recent events in the app, for example a change of country or the flight warning being turned on</li>
   </ul>
-  <p>No location data or personal details are sent. More information: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
+  <p>No location is sent. In version 1.4.1 and earlier, the location could be included when the weather could not be fetched. More information: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
   <p>Apart from Crashlytics, the app uses no analytics, tracking or advertising services. No user profiles are created.</p>
 
   <h2>Contact</h2>

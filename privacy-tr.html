@@ -12,17 +12,25 @@
 </head>
 <body>
   <h1>Gizlilik Politikası</h1>
-  <p><strong>DroneKoll</strong> — son güncelleme: 2026-08-08</p>
+  <p><strong>DroneKoll</strong> — son güncelleme: 2026-12-28</p>
 
   <h2>Özet</h2>
-  <p>Girdiğiniz her şey cihazınızda kalır. Verilerinizi satmaz, paylaşmaz ve sunucularımızda saklamayız. Cihazınızdan çıkan tek şey çökme raporlarıdır — aşağıya bakın.</p>
+  <p>Girdiğiniz bilgiler cihazınızda saklanır. Verilerinizi satmıyoruz ve kendi sunucularımıza almıyoruz. Hava durumunu, hava trafiğini, haritaları ve doğru ülkeyi göstermek için uygulama konumunuzu aşağıda listelenen hizmetlere gönderir. Çökme raporları Google'a gönderilir.</p>
 
   <h2>Konum verileri</h2>
-  <p>Uygulama, yakınınızdaki ilgili hava durumu ve hava trafiği bilgilerini göstermek için GPS konumunuzu kullanır. Konumunuz <strong>cihazınızdan asla ayrılmaz</strong> — herhangi bir sunucuya gönderilmez ve kalıcı olarak saklanmaz.</p>
-  <p>Uygulama, açık servislere (Open-Meteo, adsb.fi, Nominatim/OpenStreetMap) yaklaşık konumunuzu kullanarak anonim API istekleri yapar. Bu servisler, kendi şartlarına göre IP adreslerini günlüğe kaydedebilir.</p>
+  <p>Uygulama, bulunduğunuz yerdeki hava sahasını, hava durumunu ve hava trafiğini göstermek için konumunuzu kullanır. Konum doğrudan cihazınızdan şu hizmetlere gönderilir:</p>
+  <ul>
+    <li><strong>Open-Meteo</strong> hava durumu alınırken konumu (yaklaşık 10 metre doğrulukla) alır.</li>
+    <li><strong>adsb.fi</strong> hava trafiği gösterilirken ve uçuş uyarısı açıkken ekran kapalı olsa bile konumu (yaklaşık 10 metre doğrulukla) alır.</li>
+    <li><strong>Aviation Weather Center (NOAA)</strong> havalimanı hava durumu alınırken konumun çevresindeki bir alanı alır.</li>
+    <li><strong>Photon (Komoot)</strong> uygulama açılırken hangi ülkede olduğunuzu belirlemesi gerektiğinde konumu (yaklaşık 1 metre doğrulukla) alır. Bu, yalnızca sınırların yakınında değil, Avrupa'nın büyük bölümünde olur. Bir adres aradığınızda Photon arama metnini, seçtiğiniz adresi ve konumunuzu (yaklaşık 10 metre doğrulukla) alır.</li>
+    <li><strong>OpenStreetMap / Nominatim</strong> bir uçuş kaydettiğinizde, günlükte yer adı bulunması için kalkış ve iniş yerini (yaklaşık 1 metre doğrulukla) alır. Hizmet, adres aramada yedek olarak da kullanılır ve bu durumda arama metnini ve konumunuzun çevresindeki bir alanı alır.</li>
+    <li><strong>Harita, radar ve hava sahası hizmetleri</strong> haritanın gösterdiği alanı alır.</li>
+  </ul>
+  <p>Adınızı veya herhangi bir kullanıcı kimliğini göndermeyiz. Hizmetler IP adresinizi kendi koşullarına göre görebilir ve kaydedebilir. Konumunuzu kendi sunucularımızda saklamayız.</p>
 
   <h2>Uçuş günlüğü</h2>
-  <p>Kaydedilen uçuşlar (zaman, konum, drone) <strong>yalnızca cihazınızda yerel olarak</strong> cihazın standart depolaması üzerinden saklanır. Hiçbir veri buluta senkronize edilmez veya üçüncü taraflarla paylaşılmaz.</p>
+  <p>Kaydedilen uçuşlar (zaman, konum, drone) cihazınızda saklanır. Hiçbir sunucuyla eşitlenmez. Yer adını bulmak için kalkış ve iniş yeri OpenStreetMap'e gönderilir. Uçuş günlüğünde konumu gizlemeyi seçerseniz OpenStreetMap'e gönderilmez.</p>
 
   <h2>Drone sertifikası</h2>
   <p>Yüklediğiniz görüntüler <strong>yalnızca cihazınızda yerel olarak</strong> saklanır.</p>
@@ -31,28 +39,37 @@
   <p>Pro modunu kullanıyorsanız, girdiğiniz bilgiler — ad, e-posta adresi, telefon numarası, sertifika numaraları, operatör kimliği, sigorta bilgileri ve imzanız — cihazınızın <strong>güvenli deposunda</strong> saklanır (iOS'ta Keychain, Android'de Keystore). Bu bilgiler uçuş günlüğünü, drone kartını ve PDF dışa aktarımlarını doldurmak için kullanılır. Bize veya herhangi bir üçüncü tarafa <strong>asla iletilmez</strong>.</p>
 
   <h2>Ayarlar ve tercihler</h2>
-  <p>Uygulama ayarları (örn. seçilen ülke, drone modeli) cihazınızdaki uygulama ayarlarında yerel olarak saklanır ve iletilmez.</p>
+  <p>Uygulama ayarları (örn. seçilen ülke, drone modeli) cihazınızdaki uygulama ayarlarında yerel olarak saklanır.</p>
 
   <h2>Üçüncü taraf hizmetler</h2>
   <p>Uygulama aşağıdaki harici servislerle iletişim kurar. Bu servisler, istekleri (potansiyel olarak IP adresleri dahil) kendi gizlilik politikalarına göre işler:</p>
   <ul>
-    <li><a href="https://open-meteo.com/en/terms">Open-Meteo</a> — hava durumu tahminleri</li>
-    <li><a href="https://adsb.fi">adsb.fi</a> — gerçek zamanlı hava trafiği (ADS-B)</li>
-    <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap / Nominatim</a> — harita ve coğrafi kodlama</li>
-    <li><a href="https://www.rainviewer.com/privacy-policy.html">RainViewer</a> — yağış radarı</li>
-    <li><a href="https://aviationweather.gov">FAA Aviation Weather Center</a> — NOTAM bilgileri</li>
+    <li><a href="https://open-meteo.com/en/terms">Open-Meteo</a> — hava durumu</li>
+    <li><a href="https://adsb.fi">adsb.fi</a> — hava trafiği</li>
+    <li><a href="https://www.planespotters.net">Planespotters</a> — dokunduğunuz uçakların fotoğrafları</li>
+    <li><a href="https://aviationweather.gov">Aviation Weather Center (NOAA)</a> — havalimanı hava durumu (METAR)</li>
+    <li><a href="https://www.swpc.noaa.gov">NOAA</a> — uzay hava durumu (konum gönderilmez)</li>
+    <li><a href="https://photon.komoot.io">Photon (Komoot)</a> — adres arama ve ülke</li>
+    <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap / Nominatim</a> — harita görüntüleri, yer adları ve adres arama</li>
+    <li><a href="https://www.esri.com">Esri</a> — harita görüntüleri</li>
+    <li>Amazon Web Services — yükseklik verileri</li>
+    <li><a href="https://librewxr.net">LibreWXR</a> — yağış radarı</li>
+    <li>Kurumların harita hizmetleri, örneğin LFV — hava sahası</li>
+    <li>GitHub, pappilappi.com — uygulamanın kendi veri dosyaları (konum gönderilmez)</li>
+    <li>Google Firebase Crashlytics</li>
   </ul>
-  <p>Bu servislere kişisel veri iletilmez. İstekler yalnızca konum tabanlı verileri almak için coğrafi koordinatlar içerir.</p>
 
   <h2>Çökme raporları (Firebase Crashlytics)</h2>
-  <p>Uygulama, anonim çökme analizi için <strong>Firebase Crashlytics</strong> (Google LLC) kullanır. Uygulama çökmesi durumunda aşağıdaki teknik veriler Google sunucularına iletilir:</p>
+  <p>Uygulama, çökme analizi için <strong>Firebase Crashlytics</strong> (Google LLC) kullanır. Uygulama çökmesi veya teknik hata durumunda aşağıdaki teknik veriler Google sunucularına iletilir:</p>
   <ul>
     <li>Cihaz modeli ve işletim sistemi sürümü</li>
     <li>Uygulama sürümü</li>
     <li>Çökmenin zaman damgası ve yığın izi</li>
-    <li>Anonim bir kurulum kimliği (kişiliğinizle ilişkilendirilmez)</li>
+    <li>Kişi olarak sizinle ilişkilendirilemeyen bir kurulum kimliği</li>
+    <li>Seçilen ülke, seçilen drone modeli, uçuş uyarısının açık olup olmadığı ve aboneliğinizin olup olmadığı</li>
+    <li>Uygulamadaki son olaylar, örneğin ülke değişikliği veya uçuş uyarısının açılması</li>
   </ul>
-  <p>Konum verileri veya kişisel kullanıcı verileri iletilmez. Daha fazla bilgi: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
+  <p>Konum gönderilmez. 1.4.1 ve daha eski sürümlerde, hava durumu alınamadığında konum da rapora eklenebiliyordu. Daha fazla bilgi: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
 
   <h2>Diğer analiz ve takip servisleri</h2>
   <p>Crashlytics dışında, uygulama başka hiçbir analiz, takip veya reklam servisi kullanmaz. Hiçbir kullanıcı profili oluşturulmaz.</p>

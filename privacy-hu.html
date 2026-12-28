@@ -12,17 +12,25 @@
 </head>
 <body>
   <h1>Adatvédelmi tájékoztató</h1>
-  <p><strong>DroneKoll</strong> — utolsó frissítés: 2026-08-08</p>
+  <p><strong>DroneKoll</strong> — utolsó frissítés: 2026-12-28</p>
 
   <h2>Összefoglaló</h2>
-  <p>Minden, amit megad, a készülékén marad. Adatait nem adjuk el, nem osztjuk meg és nem tároljuk a szervereinken. Az egyetlen, ami elhagyja a készüléket, az összeomlási jelentés — lásd lent.</p>
+  <p>Amit megad, a készülékén tárolódik. Adatait nem adjuk el, és nem fogadjuk saját szervereken. Az időjárás, a légi forgalom, a térképek és a megfelelő ország megjelenítéséhez az alkalmazás elküldi a helyzetét az alább felsorolt szolgáltatásoknak. Az összeomlási jelentések a Google-höz kerülnek.</p>
 
   <h2>Helyadatok</h2>
-  <p>Az alkalmazás a GPS-pozícióját használja a közelben lévő releváns időjárási és légiforgalmi információk megjelenítéséhez. A helyzete <strong>soha nem hagyja el az eszközét</strong> — nem küldjük el semmilyen szervernek, és nem tároljuk állandó jelleggel.</p>
-  <p>Az alkalmazás anonim API-kéréseket küld nyílt szolgáltatások (Open-Meteo, adsb.fi, Nominatim/OpenStreetMap) felé a megközelítő pozíciója alapján. Ezek a szolgáltatások saját feltételeiknek megfelelően naplózhatják az IP-címeket.</p>
+  <p>Az alkalmazás a helyzetét arra használja, hogy megjelenítse a légteret, az időjárást és a légi forgalmat ott, ahol Ön van. A helyzet közvetlenül a készülékéről jut el ezekhez a szolgáltatásokhoz:</p>
+  <ul>
+    <li><strong>Open-Meteo</strong> megkapja a helyzetet (körülbelül 10 méteres pontossággal), amikor az időjárás betöltődik.</li>
+    <li><strong>adsb.fi</strong> megkapja a helyzetet (körülbelül 10 méteres pontossággal), amíg a légi forgalom látható, bekapcsolt repülési figyelmeztetésnél pedig kikapcsolt képernyő mellett is.</li>
+    <li><strong>Aviation Weather Center (NOAA)</strong> megkap egy területet a helyzet körül, amikor a repülőtéri időjárás betöltődik.</li>
+    <li><strong>Photon (Komoot)</strong> megkapja a helyzetet (körülbelül 1 méteres pontossággal), amikor az alkalmazás elindul, és meg kell állapítania, melyik országban tartózkodik. Ez Európa nagy részén előfordul, nem csak a határok közelében. Címkereséskor a Photon megkapja a keresett szöveget, a kiválasztott címet és a helyzetét (körülbelül 10 méteres pontossággal).</li>
+    <li><strong>OpenStreetMap / Nominatim</strong> megkapja a felszállás és a leszállás helyét (körülbelül 1 méteres pontossággal), amikor repülést rögzít, hogy a naplóba helységnév kerüljön. A szolgáltatás a címkeresés tartalékaként is működik, és ilyenkor a keresett szöveget és egy, a helyzete körüli területet kap meg.</li>
+    <li><strong>A térkép-, radar- és légtérszolgáltatások</strong> megkapják, hogy a térkép melyik területet mutatja.</li>
+  </ul>
+  <p>Nem küldjük el a nevét, sem felhasználói azonosítót. A szolgáltatások saját feltételeik szerint láthatják és naplózhatják az IP-címét. A helyzetét nem tároljuk saját szervereken.</p>
 
   <h2>Repülési napló</h2>
-  <p>A rögzített repülések (idő, hely, drón) <strong>csak helyben, az eszközén</strong> kerülnek tárolásra a készülék szabványos tárolóján keresztül. Semmilyen adatot nem szinkronizálunk a felhővel, és nem osztunk meg harmadik féllel.</p>
+  <p>A rögzített repülések (idő, hely, drón) az Ön készülékén tárolódnak. Semmilyen szerverrel nem szinkronizálódnak. A felszállás és a leszállás helyét az alkalmazás elküldi az OpenStreetMapnek a helységnév megállapításához. Ha a repülési naplóban elrejti a helyet, az nem jut el az OpenStreetMaphez.</p>
 
   <h2>Drón igazolvány</h2>
   <p>A feltöltött képek <strong>csak helyben, az eszközén</strong> kerülnek tárolásra.</p>
@@ -31,28 +39,37 @@
   <p>Ha a Pro módot használja, a megadott adatok — név, e-mail cím, telefonszám, képesítési számok, üzemben tartó azonosító, biztosítási adatok és az aláírása — a készülék <strong>biztonságos tárolójában</strong> maradnak (Keychain iOS-en, Keystore Androidon). Ezek töltik ki a repülési naplót, a drónkártyát és a PDF-exportokat. <strong>Soha nem kerülnek továbbításra</strong> hozzánk vagy harmadik félhez.</p>
 
   <h2>Beállítások és preferenciák</h2>
-  <p>Az alkalmazás beállításai (pl. kiválasztott ország, drón modell) helyben tárolódnak az alkalmazás beállításaiban az eszközén, és nem kerülnek továbbításra.</p>
+  <p>Az alkalmazás beállításai (pl. kiválasztott ország, drón modell) helyben tárolódnak az alkalmazás beállításaiban az eszközén.</p>
 
   <h2>Harmadik féltől származó szolgáltatások</h2>
   <p>Az alkalmazás az alábbi külső szolgáltatásokkal kommunikál. Ezek a szolgáltatások a kéréseket (esetlegesen IP-címeket is tartalmazva) saját adatvédelmi szabályzataik szerint dolgozzák fel:</p>
   <ul>
-    <li><a href="https://open-meteo.com/en/terms">Open-Meteo</a> — időjárás-előrejelzések</li>
-    <li><a href="https://adsb.fi">adsb.fi</a> — valós idejű légiforgalom (ADS-B)</li>
-    <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap / Nominatim</a> — térképcsempék és geokódolás</li>
-    <li><a href="https://www.rainviewer.com/privacy-policy.html">RainViewer</a> — csapadékradar</li>
-    <li><a href="https://aviationweather.gov">FAA Aviation Weather Center</a> — NOTAM információk</li>
+    <li><a href="https://open-meteo.com/en/terms">Open-Meteo</a> — időjárás</li>
+    <li><a href="https://adsb.fi">adsb.fi</a> — légi forgalom</li>
+    <li><a href="https://www.planespotters.net">Planespotters</a> — fényképek azokról a légi járművekről, amelyekre rákoppint</li>
+    <li><a href="https://aviationweather.gov">Aviation Weather Center (NOAA)</a> — repülőtéri időjárás (METAR)</li>
+    <li><a href="https://www.swpc.noaa.gov">NOAA</a> — űridőjárás (helyzetet nem küldünk)</li>
+    <li><a href="https://photon.komoot.io">Photon (Komoot)</a> — címkeresés és ország</li>
+    <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap / Nominatim</a> — térképképek, helységnevek és címkeresés</li>
+    <li><a href="https://www.esri.com">Esri</a> — térképképek</li>
+    <li>Amazon Web Services — magassági adatok</li>
+    <li><a href="https://librewxr.net">LibreWXR</a> — csapadékradar</li>
+    <li>A hatóságok térképszolgáltatásai, például LFV — légtér</li>
+    <li>GitHub, pappilappi.com — az alkalmazás saját adatfájljai (helyzetet nem küldünk)</li>
+    <li>Google Firebase Crashlytics</li>
   </ul>
-  <p>Ezekhez a szolgáltatásokhoz nem továbbítunk személyes adatokat. A kérések csak földrajzi koordinátákat tartalmaznak a helyalapú adatok lekéréséhez.</p>
 
   <h2>Összeomlási jelentések (Firebase Crashlytics)</h2>
-  <p>Az alkalmazás a Firebase Crashlytics (Google LLC) szolgáltatást használja összeomlás-elemzésre. Összeomláskor a következő technikai adatok kerülnek a Google szervereire:</p>
+  <p>Az alkalmazás a Firebase Crashlytics (Google LLC) szolgáltatást használja összeomlás-elemzésre. Összeomláskor vagy technikai hiba esetén a következő technikai adatok kerülnek a Google szervereire:</p>
   <ul>
     <li>Készüléktípus és operációs rendszer verziója</li>
     <li>Alkalmazásverzió</li>
     <li>Az összeomlás időbélyege és hibanyoma</li>
     <li>Egy telepítési azonosító, amely nem köthető Önhöz mint személyhez</li>
+    <li>A kiválasztott ország, a kiválasztott drónmodell, hogy a repülési figyelmeztetés be van-e kapcsolva, és hogy van-e előfizetése</li>
+    <li>Az alkalmazás legutóbbi eseményei, például országváltás vagy a repülési figyelmeztetés bekapcsolása</li>
   </ul>
-  <p>Helyadatok és személyes adatok nem kerülnek elküldésre. Bővebben: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
+  <p>Helyzetet nem küldünk. Az 1.4.1-es és korábbi verziókban a helyzet bekerülhetett a jelentésbe, ha az időjárást nem sikerült betölteni. Bővebben: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
   <p>A Crashlyticson kívül az alkalmazás nem használ analitikai, nyomkövető vagy hirdetési szolgáltatásokat. Felhasználói profilok nem jönnek létre.</p>
 
   <h2>Kapcsolat</h2>

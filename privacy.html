@@ -24,18 +24,26 @@
 
   <!-- SVENSKA -->
   <div id="sv">
-  <h1>Sekretesspolicy</h1>
-  <p><strong>Drönarkollen</strong> — senast uppdaterad: 2026-08-08</p>
+  <h1>Integritetspolicy</h1>
+  <p><strong>Drönarkollen</strong> — senast uppdaterad: 2026-12-28</p>
 
   <h2>Kort sammanfattning</h2>
-  <p>Allt du fyller i stannar på din enhet. Vi säljer inte, delar inte och lagrar inte dina uppgifter på våra servrar. Det enda som lämnar enheten är kraschrapporter — se nedan.</p>
+  <p>Det du fyller i sparas på din enhet. Vi säljer inte dina uppgifter och tar inte emot dem på egna servrar. För att visa väder, flygtrafik, kartor och rätt land skickar appen platsen till de tjänster som listas nedan. Kraschrapporter skickas till Google.</p>
 
   <h2>Platsdata</h2>
-  <p>Appen använder din GPS-position för att visa relevant luftrumsinformation, väder och flygtrafik i närheten. Positionen <strong>lämnar aldrig din enhet</strong> — den skickas inte till några servrar och lagras inte permanent.</p>
-  <p>Appen gör anonyma API-anrop till öppna tjänster (Open-Meteo, adsb.fi, LFV, Nominatim/OpenStreetMap) med din ungefärliga position. Dessa tjänster kan logga IP-adresser enligt sina egna villkor.</p>
+  <p>Appen använder din position för att visa luftrum, väder och flygtrafik där du är. Positionen skickas direkt från din enhet till dessa tjänster:</p>
+  <ul>
+    <li><strong>Open-Meteo</strong> får platsen (cirka 10 meters noggrannhet) när vädret hämtas.</li>
+    <li><strong>adsb.fi</strong> får platsen (cirka 10 meters noggrannhet) medan flygtrafik visas, och när flygvarningen är på även med släckt skärm.</li>
+    <li><strong>Aviation Weather Center (NOAA)</strong> får ett område runt platsen när flygplatsvädret hämtas.</li>
+    <li><strong>Photon (Komoot)</strong> får platsen (cirka 1 meters noggrannhet) när appen startar och behöver avgöra vilket land du är i. Det händer i stora delar av Europa, inte bara nära gränser. När du söker en adress får Photon söktexten, adressen du väljer och din plats (cirka 10 meters noggrannhet).</li>
+    <li><strong>OpenStreetMap / Nominatim</strong> får start- och landningsplatsen (cirka 1 meters noggrannhet) när du loggar en flygning, så att loggen får ett ortnamn. Tjänsten används också som reserv vid adressökning och får då söktexten och ett område runt din plats.</li>
+    <li><strong>Kart-, radar- och luftrumstjänster</strong> får veta vilket område kartan visar.</li>
+  </ul>
+  <p>Vi skickar inte med ditt namn eller någon användaridentitet. Tjänsterna kan se och logga din IP-adress enligt sina egna villkor. Vi sparar inte din position på egna servrar.</p>
 
   <h2>Flygdagbok</h2>
-  <p>Loggade flygningar (tid, plats, drönare) sparas <strong>enbart lokalt på din enhet</strong> via enhetens standardlagring. Ingen data synkas till molnet eller delas med tredje part.</p>
+  <p>Loggade flygningar (tid, plats, drönare) sparas på din enhet. De synkas inte till någon server. Start- och landningsplatsen skickas till OpenStreetMap för att få fram ortnamnet. Väljer du att dölja platsen i flygloggen skickas den inte till OpenStreetMap.</p>
 
   <h2>Drönarkort</h2>
   <p>Bilder du laddar upp lagras <strong>enbart lokalt på din enhet</strong>.</p>
@@ -44,24 +52,33 @@
   <p>Använder du Pro-läget sparas uppgifterna du fyller i — namn, e-postadress, telefonnummer, certifikatnummer, operatörs-ID, försäkringsuppgifter och din namnteckning — i enhetens <strong>säkra lagring</strong> (Keychain på iOS, Keystore på Android). De används för att fylla i flygdagbok, drönarkort och PDF-export. De <strong>skickas aldrig</strong> till oss eller till någon tredje part.</p>
 
   <h2>Kraschrapporter (Firebase Crashlytics)</h2>
-  <p>Appen använder <strong>Firebase Crashlytics</strong> (Google LLC) för anonym kraschanalys. Vid en krasch skickas följande tekniska data till Googles servrar:</p>
+  <p>Appen använder <strong>Firebase Crashlytics</strong> (Google LLC) för kraschanalys. Vid en krasch eller ett tekniskt fel skickas följande tekniska data till Googles servrar:</p>
   <ul>
     <li>Enhetsmodell och OS-version</li>
     <li>App-version</li>
     <li>Tidsstämpel och stack trace för kraschen</li>
-    <li>Ett anonymt installations-ID (kan inte kopplas till dig som person)</li>
+    <li>Ett installations-ID som inte kan kopplas till dig som person</li>
+    <li>Valt land, vald drönarmodell, om flygvarningen är på och om du har abonnemang</li>
+    <li>De senaste händelserna i appen, till exempel ett landsbyte eller att flygvarningen slogs på</li>
   </ul>
-  <p>Inga platsdata eller personuppgifter skickas. Läs mer: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
+  <p>Ingen position skickas. I version 1.4.1 och äldre kunde positionen följa med när vädret inte gick att hämta. Läs mer: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
   <p>Utöver Crashlytics används inga analys-, spårnings- eller reklamtjänster.</p>
 
   <h2>Tredjepartstjänster</h2>
   <ul>
-    <li><a href="https://open-meteo.com/en/terms">Open-Meteo</a> — väderprognoser</li>
-    <li><a href="https://adsb.fi">adsb.fi</a> — realtids-flygtrafik</li>
-    <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap / Nominatim</a> — karttiles och geocoding</li>
-    <li><a href="https://www.lfv.se">LFV DAIM</a> — luftrumsinformation</li>
-    <li><a href="https://www.rainviewer.com/privacy-policy.html">RainViewer</a> — nederbördsradar</li>
-    <li><a href="https://aviationweather.gov">FAA Aviation Weather Center</a> — NOTAM-information</li>
+    <li><a href="https://open-meteo.com/en/terms">Open-Meteo</a> — väder</li>
+    <li><a href="https://adsb.fi">adsb.fi</a> — flygtrafik</li>
+    <li><a href="https://www.planespotters.net">Planespotters</a> — foton på flygplan du trycker på</li>
+    <li><a href="https://aviationweather.gov">Aviation Weather Center (NOAA)</a> — flygplatsväder (METAR)</li>
+    <li><a href="https://www.swpc.noaa.gov">NOAA</a> — rymdväder (ingen position skickas)</li>
+    <li><a href="https://photon.komoot.io">Photon (Komoot)</a> — adressökning och land</li>
+    <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap / Nominatim</a> — kartbilder, ortnamn och adressökning</li>
+    <li><a href="https://www.esri.com">Esri</a> — kartbilder</li>
+    <li>Amazon Web Services — höjddata</li>
+    <li><a href="https://librewxr.net">LibreWXR</a> — nederbördsradar</li>
+    <li>Myndigheternas karttjänster, till exempel LFV — luftrum</li>
+    <li>GitHub, pappilappi.com — appens egna datafiler (ingen position skickas)</li>
+    <li>Google Firebase Crashlytics</li>
   </ul>
 
   <h2>Användarvillkor</h2>
@@ -94,7 +111,7 @@
   <p>Svensk lag gäller. Som konsument har du alltid de rättigheter som följer av tvingande konsumentlagstiftning, oavsett vad som står här.</p>
 
   <h2>Kontakt</h2>
-  <p>Frågor om sekretesspolicyn eller villkoren: <a href="mailto:twistcase@gmail.com">twistcase@gmail.com</a></p>
+  <p>Frågor om integritetspolicyn eller villkoren: <a href="mailto:twistcase@gmail.com">twistcase@gmail.com</a></p>
   </div>
 
   <hr>
@@ -102,17 +119,25 @@
   <!-- NORSK -->
   <div id="no">
   <h1>Personvernerklæring</h1>
-  <p><strong>Drønekollen</strong> — sist oppdatert: 2026-08-08</p>
+  <p><strong>Drønekollen</strong> — sist oppdatert: 2026-12-28</p>
 
   <h2>Kort oppsummering</h2>
-  <p>Alt du fyller inn blir værende på enheten din. Vi selger, deler eller lagrer ikke opplysningene dine på våre servere. Det eneste som forlater enheten er krasjrapporter — se nedenfor.</p>
+  <p>Det du fyller inn, lagres på enheten din. Vi selger ikke opplysningene dine og mottar dem ikke på egne servere. For å vise vær, flytrafikk, kart og riktig land sender appen posisjonen til tjenestene som er listet opp nedenfor. Krasjrapporter sendes til Google.</p>
 
   <h2>Posisjonsdata</h2>
-  <p>Appen bruker GPS-posisjonen din for å vise relevant luftromsinformasjon, vær og flytrafikk i nærheten. Posisjonen <strong>forlater aldri enheten din</strong> — den sendes ikke til noen servere og lagres ikke permanent.</p>
-  <p>Appen gjør anonyme API-forespørsler til åpne tjenester (Open-Meteo, adsb.fi, Nominatim/OpenStreetMap) med din omtrentlige posisjon. Disse tjenestene kan logge IP-adresser i henhold til sine egne vilkår.</p>
+  <p>Appen bruker posisjonen din for å vise luftrom, vær og flytrafikk der du er. Posisjonen sendes direkte fra enheten din til disse tjenestene:</p>
+  <ul>
+    <li><strong>Open-Meteo</strong> får posisjonen (omtrent 10 meters nøyaktighet) når været hentes.</li>
+    <li><strong>adsb.fi</strong> får posisjonen (omtrent 10 meters nøyaktighet) mens flytrafikk vises, og når flyvarselet er på også med skjermen av.</li>
+    <li><strong>Aviation Weather Center (NOAA)</strong> får et område rundt posisjonen når flyplassværet hentes.</li>
+    <li><strong>Photon (Komoot)</strong> får posisjonen (omtrent 1 meters nøyaktighet) når appen starter og må avgjøre hvilket land du er i. Det skjer i store deler av Europa, ikke bare nær grenser. Når du søker etter en adresse, får Photon søketeksten, adressen du velger og posisjonen din (omtrent 10 meters nøyaktighet).</li>
+    <li><strong>OpenStreetMap / Nominatim</strong> får start- og landingsstedet (omtrent 1 meters nøyaktighet) når du logger en flyging, slik at loggen får et stedsnavn. Tjenesten brukes også som reserve ved adressesøk og får da søketeksten og et område rundt posisjonen din.</li>
+    <li><strong>Kart-, radar- og luftromstjenester</strong> får vite hvilket område kartet viser.</li>
+  </ul>
+  <p>Vi sender ikke med navnet ditt eller noen brukeridentitet. Tjenestene kan se og logge IP-adressen din i henhold til sine egne vilkår. Vi lagrer ikke posisjonen din på egne servere.</p>
 
   <h2>Flygedagbok</h2>
-  <p>Loggede flygninger (tid, sted, drone) lagres <strong>kun lokalt på enheten din</strong> via enhetens standardlagring. Ingen data synkroniseres til skyen eller deles med tredjeparter.</p>
+  <p>Loggede flyginger (tid, sted, drone) lagres på enheten din. De synkroniseres ikke til noen server. Start- og landingsstedet sendes til OpenStreetMap for å finne stedsnavnet. Velger du å skjule stedet i flyloggen, sendes det ikke til OpenStreetMap.</p>
 
   <h2>Kompetansebevis</h2>
   <p>Bilder du laster opp lagres <strong>kun lokalt på enheten din</strong>.</p>
@@ -121,23 +146,33 @@
   <p>Bruker du Pro-modus, lagres opplysningene du fyller inn — navn, e-postadresse, telefonnummer, sertifikatnumre, operatør-ID, forsikringsopplysninger og signaturen din — i enhetens <strong>sikre lagring</strong> (Keychain på iOS, Keystore på Android). De brukes til å fylle ut flygedagbok, dronekort og PDF-eksport. De <strong>overføres aldri</strong> til oss eller til tredjeparter.</p>
 
   <h2>Krasjrapporter (Firebase Crashlytics)</h2>
-  <p>Appen bruker <strong>Firebase Crashlytics</strong> (Google LLC) for anonym krasjanalyse. Ved en krasj sendes følgende tekniske data til Googles servere:</p>
+  <p>Appen bruker <strong>Firebase Crashlytics</strong> (Google LLC) for krasjanalyse. Ved en krasj eller teknisk feil sendes følgende tekniske data til Googles servere:</p>
   <ul>
     <li>Enhetsmodell og OS-versjon</li>
     <li>App-versjon</li>
     <li>Tidsstempel og stack trace for krasjen</li>
-    <li>En anonym installasjons-ID (kan ikke kobles til deg som person)</li>
+    <li>En installasjons-ID som ikke kan knyttes til deg som person</li>
+    <li>Valgt land, valgt dronemodell, om flyvarselet er på og om du har abonnement</li>
+    <li>De siste hendelsene i appen, for eksempel et landbytte eller at flyvarselet ble slått på</li>
   </ul>
-  <p>Ingen posisjonsdata eller personopplysninger sendes. Les mer: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
+  <p>Ingen posisjon sendes. I versjon 1.4.1 og eldre kunne posisjonen følge med når været ikke kunne hentes. Les mer: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
   <p>Utover Crashlytics brukes ingen analyse-, sporings- eller annonsetjenester.</p>
 
   <h2>Tredjepartstjenester</h2>
   <ul>
-    <li><a href="https://open-meteo.com/en/terms">Open-Meteo</a> — værprognoser</li>
-    <li><a href="https://adsb.fi">adsb.fi</a> — sanntids flytrafikk (ADS-B)</li>
-    <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap / Nominatim</a> — kartfliser og geokoding</li>
-    <li><a href="https://www.rainviewer.com/privacy-policy.html">RainViewer</a> — nedbørsradar</li>
-    <li><a href="https://aviationweather.gov">FAA Aviation Weather Center</a> — NOTAM-informasjon</li>
+    <li><a href="https://open-meteo.com/en/terms">Open-Meteo</a> — vær</li>
+    <li><a href="https://adsb.fi">adsb.fi</a> — flytrafikk</li>
+    <li><a href="https://www.planespotters.net">Planespotters</a> — bilder av fly du trykker på</li>
+    <li><a href="https://aviationweather.gov">Aviation Weather Center (NOAA)</a> — flyplassvær (METAR)</li>
+    <li><a href="https://www.swpc.noaa.gov">NOAA</a> — romvær (ingen posisjon sendes)</li>
+    <li><a href="https://photon.komoot.io">Photon (Komoot)</a> — adressesøk og land</li>
+    <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap / Nominatim</a> — kartbilder, stedsnavn og adressesøk</li>
+    <li><a href="https://www.esri.com">Esri</a> — kartbilder</li>
+    <li>Amazon Web Services — høydedata</li>
+    <li><a href="https://librewxr.net">LibreWXR</a> — nedbørsradar</li>
+    <li>Myndighetenes karttjenester, for eksempel LFV — luftrom</li>
+    <li>GitHub, pappilappi.com — appens egne datafiler (ingen posisjon sendes)</li>
+    <li>Google Firebase Crashlytics</li>
   </ul>
 
   <h2>Brukervilkår</h2>
@@ -178,17 +213,25 @@
   <!-- ENGLISH -->
   <div id="en">
   <h1>Privacy Policy</h1>
-  <p><strong>DroneKoll</strong> — last updated: 2026-08-08</p>
+  <p><strong>DroneKoll</strong> — last updated: 2026-12-28</p>
 
   <h2>Summary</h2>
-  <p>Everything you enter stays on your device. We do not sell, share or store your data on our servers. The only data that leaves your device is crash reports — see below.</p>
+  <p>What you enter is stored on your device. We do not sell your data and do not receive it on our own servers. To show weather, air traffic, maps and the right country, the app sends your location to the services listed below. Crash reports are sent to Google.</p>
 
   <h2>Location data</h2>
-  <p>The app uses your GPS position to display relevant weather and air traffic information nearby. Your location <strong>never leaves your device</strong> — it is not sent to any servers and is not stored permanently.</p>
-  <p>The app makes anonymous API requests to open services (Open-Meteo, adsb.fi, Nominatim/OpenStreetMap) using your approximate position. These services may log IP addresses according to their own terms.</p>
+  <p>The app uses your location to show airspace, weather and air traffic where you are. The location is sent directly from your device to these services:</p>
+  <ul>
+    <li><strong>Open-Meteo</strong> receives the location (accurate to about 10 metres) when the weather is fetched.</li>
+    <li><strong>adsb.fi</strong> receives the location (accurate to about 10 metres) while air traffic is shown and, when the flight warning is on, also with the screen off.</li>
+    <li><strong>Aviation Weather Center (NOAA)</strong> receives an area around the location when airport weather is fetched.</li>
+    <li><strong>Photon (Komoot)</strong> receives the location (accurate to about 1 metre) when the app starts and needs to work out which country you are in. This happens in large parts of Europe, not only near borders. When you search for an address, Photon receives the search text, the address you choose and your location (accurate to about 10 metres).</li>
+    <li><strong>OpenStreetMap / Nominatim</strong> receives the take-off and landing location (accurate to about 1 metre) when you log a flight, so that the log gets a place name. The service is also used as a fallback for address search and then receives the search text and an area around your location.</li>
+    <li><strong>Map, radar and airspace services</strong> receive the area the map is showing.</li>
+  </ul>
+  <p>We do not send your name or any user identity. The services can see and log your IP address according to their own terms. We do not store your location on our own servers.</p>
 
   <h2>Flight log</h2>
-  <p>Logged flights (time, location, drone) are stored <strong>only locally on your device</strong> via the device's standard storage. No data is synced to the cloud or shared with third parties.</p>
+  <p>Logged flights (time, location, drone) are stored on your device. They are not synced to any server. The take-off and landing location is sent to OpenStreetMap to find the place name. If you choose to hide the location in the flight log, it is not sent to OpenStreetMap.</p>
 
   <h2>Drone certificate</h2>
   <p>Images you upload are stored <strong>only locally on your device</strong>.</p>
@@ -197,23 +240,33 @@
   <p>If you use Pro mode, the details you enter — name, email address, phone number, certificate numbers, operator ID, insurance details and your signature — are stored in your device's <strong>secure storage</strong> (Keychain on iOS, Keystore on Android). They are used to fill in your flight log, drone card and PDF exports. They are <strong>never transmitted</strong> to us or to any third party.</p>
 
   <h2>Crash reports (Firebase Crashlytics)</h2>
-  <p>The app uses <strong>Firebase Crashlytics</strong> (Google LLC) for anonymous crash analysis. In the event of a crash, the following technical data is sent to Google's servers:</p>
+  <p>The app uses <strong>Firebase Crashlytics</strong> (Google LLC) for crash analysis. In the event of a crash or technical error, the following technical data is sent to Google's servers:</p>
   <ul>
     <li>Device model and OS version</li>
     <li>App version</li>
     <li>Timestamp and stack trace of the crash</li>
-    <li>An anonymous installation ID (cannot be linked to you personally)</li>
+    <li>An installation ID that cannot be linked to you as a person</li>
+    <li>Selected country, selected drone model, whether the flight warning is on and whether you have a subscription</li>
+    <li>The most recent events in the app, for example a change of country or the flight warning being turned on</li>
   </ul>
-  <p>No location data or personal information is transmitted. Learn more: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
+  <p>No location is sent. In version 1.4.1 and earlier, the location could be included when the weather could not be fetched. Learn more: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
   <p>Apart from Crashlytics, the app does not use any analytics, tracking or advertising services.</p>
 
   <h2>Third-party services</h2>
   <ul>
-    <li><a href="https://open-meteo.com/en/terms">Open-Meteo</a> — weather forecasts</li>
-    <li><a href="https://adsb.fi">adsb.fi</a> — real-time air traffic (ADS-B)</li>
-    <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap / Nominatim</a> — map tiles and geocoding</li>
-    <li><a href="https://www.rainviewer.com/privacy-policy.html">RainViewer</a> — precipitation radar</li>
-    <li><a href="https://aviationweather.gov">FAA Aviation Weather Center</a> — NOTAM information</li>
+    <li><a href="https://open-meteo.com/en/terms">Open-Meteo</a> — weather</li>
+    <li><a href="https://adsb.fi">adsb.fi</a> — air traffic</li>
+    <li><a href="https://www.planespotters.net">Planespotters</a> — photos of aircraft you tap</li>
+    <li><a href="https://aviationweather.gov">Aviation Weather Center (NOAA)</a> — airport weather (METAR)</li>
+    <li><a href="https://www.swpc.noaa.gov">NOAA</a> — space weather (no location is sent)</li>
+    <li><a href="https://photon.komoot.io">Photon (Komoot)</a> — address search and country</li>
+    <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap / Nominatim</a> — map images, place names and address search</li>
+    <li><a href="https://www.esri.com">Esri</a> — map images</li>
+    <li>Amazon Web Services — elevation data</li>
+    <li><a href="https://librewxr.net">LibreWXR</a> — precipitation radar</li>
+    <li>The authorities' map services, for example LFV — airspace</li>
+    <li>GitHub, pappilappi.com — the app's own data files (no location is sent)</li>
+    <li>Google Firebase Crashlytics</li>
   </ul>
 
   <h2>Terms of Use</h2>

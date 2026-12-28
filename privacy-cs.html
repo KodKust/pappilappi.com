@@ -12,17 +12,25 @@
 </head>
 <body>
   <h1>Zásady ochrany osobních údajů</h1>
-  <p><strong>DroneKoll</strong> — poslední aktualizace: 2026-08-08</p>
+  <p><strong>DroneKoll</strong> — poslední aktualizace: 2026-12-28</p>
 
   <h2>Shrnutí</h2>
-  <p>Vše, co zadáte, zůstává ve vašem zařízení. Vaše údaje neprodáváme, nesdílíme ani neukládáme na našich serverech. Jediné, co zařízení opouští, jsou zprávy o pádu — viz níže.</p>
+  <p>Co zadáte, ukládá se ve vašem zařízení. Vaše údaje neprodáváme a nepřijímáme je na vlastních serverech. Aby aplikace zobrazila počasí, letový provoz, mapy a správnou zemi, odesílá vaši polohu službám uvedeným níže. Zprávy o pádu se odesílají společnosti Google.</p>
 
   <h2>Údaje o poloze</h2>
-  <p>Aplikace používá vaši GPS polohu k zobrazení relevantních informací o počasí a leteckém provozu v okolí. Vaše poloha <strong>nikdy neopustí vaše zařízení</strong> — není odesílána na žádné servery a není trvale ukládána.</p>
-  <p>Aplikace provádí anonymní API požadavky na otevřené služby (Open-Meteo, adsb.fi, Nominatim/OpenStreetMap) pomocí vaší přibližné polohy. Tyto služby mohou zaznamenávat IP adresy v souladu s vlastními podmínkami.</p>
+  <p>Aplikace používá vaši polohu k zobrazení vzdušného prostoru, počasí a letového provozu tam, kde jste. Poloha se odesílá přímo z vašeho zařízení těmto službám:</p>
+  <ul>
+    <li><strong>Open-Meteo</strong> dostává polohu (s přesností přibližně 10 metrů), když se načítá počasí.</li>
+    <li><strong>adsb.fi</strong> dostává polohu (s přesností přibližně 10 metrů), dokud se zobrazuje letový provoz, a při zapnuté výstraze provozu i s vypnutou obrazovkou.</li>
+    <li><strong>Aviation Weather Center (NOAA)</strong> dostává oblast kolem polohy, když se načítá počasí na letištích.</li>
+    <li><strong>Photon (Komoot)</strong> dostává polohu (s přesností přibližně 1 metr), když se aplikace spouští a potřebuje určit, ve které zemi jste. Děje se to ve velké části Evropy, nejen v blízkosti hranic. Když hledáte adresu, dostává Photon hledaný text, vybranou adresu a vaši polohu (s přesností přibližně 10 metrů).</li>
+    <li><strong>OpenStreetMap / Nominatim</strong> dostává místo vzletu a přistání (s přesností přibližně 1 metr), když zaznamenáte let, aby záznam obsahoval název místa. Služba se používá také jako záloha při hledání adres a dostává pak hledaný text a oblast kolem vaší polohy.</li>
+    <li><strong>Mapové, radarové služby a služby vzdušného prostoru</strong> dostávají oblast, kterou mapa zobrazuje.</li>
+  </ul>
+  <p>Neodesíláme vaše jméno ani žádnou identitu uživatele. Služby mohou vidět a zaznamenávat vaši IP adresu podle vlastních podmínek. Vaši polohu na vlastních serverech neukládáme.</p>
 
   <h2>Záznam letů</h2>
-  <p>Zaznamenané lety (čas, poloha, dron) jsou uloženy <strong>pouze lokálně ve vašem zařízení</strong> prostřednictvím standardního úložiště zařízení. Žádná data nejsou synchronizována do cloudu ani sdílena s třetími stranami.</p>
+  <p>Zaznamenané lety (čas, poloha, dron) se ukládají ve vašem zařízení. Nesynchronizují se s žádným serverem. Místo vzletu a přistání se odesílá do OpenStreetMap, aby se zjistil název místa. Pokud místo v záznamu letů skryjete, do OpenStreetMap se neodešle.</p>
 
   <h2>Certifikát dronu</h2>
   <p>Obrázky, které nahráváte, jsou uloženy <strong>pouze lokálně ve vašem zařízení</strong>.</p>
@@ -31,28 +39,37 @@
   <p>Pokud používáte režim Pro, údaje, které zadáte — jméno, e-mailová adresa, telefon, čísla osvědčení, ID provozovatele, údaje o pojištění a váš podpis — se ukládají do <strong>zabezpečeného úložiště</strong> zařízení (Keychain v iOS, Keystore v Androidu). Slouží k vyplnění letového deníku, průkazu dronu a PDF exportů. <strong>Nikdy se nepřenášejí</strong> k nám ani třetím stranám.</p>
 
   <h2>Nastavení a předvolby</h2>
-  <p>Nastavení aplikace (např. vybraná země, model dronu) jsou uložena lokálně v nastavení aplikace ve vašem zařízení a nejsou přenášena.</p>
+  <p>Nastavení aplikace (např. vybraná země, model dronu) jsou uložena lokálně v nastavení aplikace ve vašem zařízení.</p>
 
   <h2>Služby třetích stran</h2>
   <p>Aplikace komunikuje s následujícími externími službami. Tyto služby zpracovávají požadavky (potenciálně včetně IP adres) v souladu s vlastními zásadami ochrany osobních údajů:</p>
   <ul>
-    <li><a href="https://open-meteo.com/en/terms">Open-Meteo</a> — předpovědi počasí</li>
-    <li><a href="https://adsb.fi">adsb.fi</a> — letecký provoz v reálném čase (ADS-B)</li>
-    <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap / Nominatim</a> — mapové dlaždice a geokódování</li>
-    <li><a href="https://www.rainviewer.com/privacy-policy.html">RainViewer</a> — srážkový radar</li>
-    <li><a href="https://aviationweather.gov">FAA Aviation Weather Center</a> — informace NOTAM</li>
+    <li><a href="https://open-meteo.com/en/terms">Open-Meteo</a> — počasí</li>
+    <li><a href="https://adsb.fi">adsb.fi</a> — letový provoz</li>
+    <li><a href="https://www.planespotters.net">Planespotters</a> — fotografie letadel, na která klepnete</li>
+    <li><a href="https://aviationweather.gov">Aviation Weather Center (NOAA)</a> — počasí na letištích (METAR)</li>
+    <li><a href="https://www.swpc.noaa.gov">NOAA</a> — kosmické počasí (poloha se neodesílá)</li>
+    <li><a href="https://photon.komoot.io">Photon (Komoot)</a> — hledání adres a země</li>
+    <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap / Nominatim</a> — mapové podklady, názvy míst a hledání adres</li>
+    <li><a href="https://www.esri.com">Esri</a> — mapové podklady</li>
+    <li>Amazon Web Services — výšková data</li>
+    <li><a href="https://librewxr.net">LibreWXR</a> — srážkový radar</li>
+    <li>Mapové služby úřadů, například LFV — vzdušný prostor</li>
+    <li>GitHub, pappilappi.com — vlastní datové soubory aplikace (poloha se neodesílá)</li>
+    <li>Google Firebase Crashlytics</li>
   </ul>
-  <p>Těmto službám nejsou předávány žádné osobní údaje. Požadavky obsahují pouze zeměpisné souřadnice pro získání dat podle polohy.</p>
 
   <h2>Zprávy o pádu (Firebase Crashlytics)</h2>
-  <p>Aplikace používá Firebase Crashlytics (Google LLC) k analýze pádů. Při pádu se na servery Googlu odesílají tyto technické údaje:</p>
+  <p>Aplikace používá Firebase Crashlytics (Google LLC) k analýze pádů. Při pádu nebo technické chybě se na servery Googlu odesílají tyto technické údaje:</p>
   <ul>
     <li>Model zařízení a verze operačního systému</li>
     <li>Verze aplikace</li>
     <li>Časové razítko a chybový výpis pádu</li>
     <li>ID instalace, které nelze spojit s vámi jako osobou</li>
+    <li>Zvolená země, zvolený model dronu, zda je zapnutá výstraha provozu a zda máte předplatné</li>
+    <li>Poslední události v aplikaci, například změna země nebo zapnutí výstrahy provozu</li>
   </ul>
-  <p>Neodesílají se žádné údaje o poloze ani osobní údaje. Více informací: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
+  <p>Poloha se neodesílá. Ve verzi 1.4.1 a starších mohla být poloha připojena, když se nepodařilo načíst počasí. Více informací: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
   <p>Kromě Crashlytics aplikace nepoužívá žádné analytické, sledovací ani reklamní služby. Nevytvářejí se žádné uživatelské profily.</p>
 
   <h2>Kontakt</h2>
