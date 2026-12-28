@@ -126,10 +126,10 @@
     "id": "shgm_kayit",
     "title": "İHA Kayıt Sistemi (500 g üzeri zorunlu)",
     "url": "https://iha.shgm.gov.tr/",
-    "status": "error",
-    "code": null,
-    "final_url": "https://iha.shgm.gov.tr/",
-    "message": "[Errno 104] Connection reset by peer"
+    "status": "redirect",
+    "code": 200,
+    "final_url": "https://iha.shgm.gov.tr/public/index?ReturnUrl=%2f",
+    "message": "→ https://iha.shgm.gov.tr/public/index?ReturnUrl=%2f"
   },
   {
     "country": "TR (Turkiet)",
@@ -203,10 +203,10 @@
     "id": "airspaceMapUrl",
     "title": "airspaceMapUrl",
     "url": "https://iha.shgm.gov.tr/",
-    "status": "error",
-    "code": null,
-    "final_url": "https://iha.shgm.gov.tr/",
-    "message": "[Errno 104] Connection reset by peer"
+    "status": "redirect",
+    "code": 200,
+    "final_url": "https://iha.shgm.gov.tr/public/index?ReturnUrl=%2f",
+    "message": "→ https://iha.shgm.gov.tr/public/index?ReturnUrl=%2f"
   },
   {
     "country": "TR (Turkiet)",
@@ -544,10 +544,10 @@
     "id": "anac_registro",
     "title": "Registro de drone (CAD)",
     "url": "https://www.argentina.gob.ar/anac/vant-svant/registro-de-vant-svant",
-    "status": "error",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "final_url": "https://www.argentina.gob.ar/anac/vant-svant/registro-de-vant-svant",
-    "message": "The read operation timed out"
+    "message": "OK"
   },
   {
     "country": "AR (Argentina)",
@@ -1314,10 +1314,10 @@
     "id": "aac_albrook_office",
     "title": "Oficina AAC Albrook (registro presencial obligatorio)",
     "url": "https://www.aeronautica.gob.pa/",
-    "status": "error",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "final_url": "https://www.aeronautica.gob.pa/",
-    "message": "The read operation timed out"
+    "message": "OK"
   },
   {
     "country": "PA (Panama)",
@@ -1666,10 +1666,10 @@
     "id": "airspaceMapUrl",
     "title": "airspaceMapUrl",
     "url": "https://esua.cad.gov.hk/web/droneMap",
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": null,
     "final_url": "https://esua.cad.gov.hk/web/droneMap",
-    "message": "OK"
+    "message": "Remote end closed connection without response"
   },
   {
     "country": "HK (Hongkong)",
@@ -1776,10 +1776,10 @@
     "id": "dataSourceUrl",
     "title": "dataSourceUrl",
     "url": "https://dac.gouvernement.lu/en/drones.html",
-    "status": "timeout",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "final_url": "https://dac.gouvernement.lu/en/drones.html",
-    "message": "Timeout"
+    "message": "OK"
   },
   {
     "country": "LU (Luxemburg)",
@@ -2150,10 +2150,10 @@
     "id": "smv",
     "title": "SMV — Modellflug",
     "url": "https://www.modellflug.ch",
-    "status": "ok",
-    "code": 200,
+    "status": "timeout",
+    "code": null,
     "final_url": "https://www.modellflug.ch",
-    "message": "OK"
+    "message": "Timeout"
   },
   {
     "country": "CH (Schweiz)",
@@ -2996,10 +2996,10 @@
     "section": "primary",
     "id": "",
     "title": "ANAC — Mapa de geozonas UAS",
-    "url": "https://dnt.anac.pt/",
+    "url": "https://www.anac.pt/vPT/Generico/drones/zona_proibidas_condicionadas/Paginas/Zonasproibidasoucondicionadas.aspx",
     "status": "error",
     "code": 403,
-    "final_url": "https://dnt.anac.pt/",
+    "final_url": "https://www.anac.pt/vPT/Generico/drones/zona_proibidas_condicionadas/Paginas/Zonasproibidasoucondicionadas.aspx",
     "message": "Forbidden"
   },
   {
@@ -3073,10 +3073,10 @@
     "section": "config",
     "id": "airspaceMapUrl",
     "title": "airspaceMapUrl",
-    "url": "https://dnt.anac.pt/",
+    "url": "https://www.anac.pt/vPT/Generico/drones/zona_proibidas_condicionadas/Paginas/Zonasproibidasoucondicionadas.aspx",
     "status": "error",
     "code": 403,
-    "final_url": "https://dnt.anac.pt/",
+    "final_url": "https://www.anac.pt/vPT/Generico/drones/zona_proibidas_condicionadas/Paginas/Zonasproibidasoucondicionadas.aspx",
     "message": "Forbidden"
   },
   {
@@ -3976,10 +3976,10 @@
     "id": "luftrecht_paragraphen",
     "title": "BMV – Drohnen-Informationen",
     "url": "https://www.bmv.de/SharedDocs/DE/Artikel/LF/drohnen.html",
-    "status": "ok",
-    "code": 200,
+    "status": "timeout",
+    "code": null,
     "final_url": "https://www.bmv.de/SharedDocs/DE/Artikel/LF/drohnen.html",
-    "message": "OK"
+    "message": "Timeout"
   },
   {
     "country": "DE (Tyskland)",
@@ -5686,10 +5686,10 @@
     "id": "open-elevation",
     "url": "https://api.open-elevation.com/api/v1/lookup?locations=59.33,18.07",
     "expect": 200,
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": 503,
     "final_url": "https://api.open-elevation.com/api/v1/lookup?locations=59.33,18.07",
-    "message": "OK"
+    "message": "Service Temporarily Unavailable"
   },
   {
     "country": "API",
