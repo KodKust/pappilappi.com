@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T11:34:40.830570+00:00",
+  "generated": "2026-12-28T15:33:17.312121+00:00",
   "countries_total": 55,
   "queue": [
     {
@@ -135,7 +135,7 @@
     {
       "name": "Källänkarnas hälsa",
       "status": "warn",
-      "detail": "73 av 505 länkar trasiga i 22 länder",
+      "detail": "71 av 505 länkar trasiga i 23 länder",
       "last_modified": null,
       "url": null,
       "kind": "other"
@@ -223,14 +223,6 @@
       "kind": "other"
     },
     {
-      "name": "🇱🇺 LU — Luxemburg",
-      "status": "warn",
-      "detail": "3 av 9 länkar trasiga (timeout)",
-      "last_modified": null,
-      "url": "https://g-o.lu/uas",
-      "kind": "other"
-    },
-    {
       "name": "🇨🇷 CR — Costa Rica",
       "status": "warn",
       "detail": "2 av 10 länkar trasiga (403, error)",
@@ -255,17 +247,25 @@
       "kind": "other"
     },
     {
-      "name": "🇵🇦 PA — Panama",
+      "name": "🇱🇺 LU — Luxemburg",
       "status": "warn",
-      "detail": "2 av 10 länkar trasiga (403, error)",
+      "detail": "2 av 9 länkar trasiga (timeout)",
       "last_modified": null,
-      "url": "https://www.aeronautica.gob.pa/",
+      "url": "https://g-o.lu/uas",
       "kind": "other"
     },
     {
-      "name": "+ 7 länder till med trasiga länkar",
+      "name": "🇺🇦 UA — Ukraina",
+      "status": "warn",
+      "detail": "2 av 6 länkar trasiga (403)",
+      "last_modified": null,
+      "url": "https://avia.gov.ua",
+      "kind": "other"
+    },
+    {
+      "name": "+ 8 länder till med trasiga länkar",
       "status": "info",
-      "detail": "9 länkar: TR, UA, AR, CO, DO, MX, PE",
+      "detail": "8 länkar: CH, CO, DE, DO, HK, MX, PA, PE",
       "last_modified": null,
       "url": null,
       "kind": "other"
