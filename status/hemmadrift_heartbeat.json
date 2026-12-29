@@ -1,18 +1,17 @@
 {
   "schema": 1,
   "runner": "hemmadrift (tools/ops_runner.py)",
-  "stamped_at": "2026-12-29T11:30:24.250048+00:00",
-  "started_at": "2026-12-29T11:30:07.538108+00:00",
-  "duration_s": 16,
+  "stamped_at": "2026-12-29T15:30:21.652663+00:00",
+  "started_at": "2026-12-29T15:30:06.060768+00:00",
+  "duration_s": 15,
   "slept_s": 0,
   "mode": "--due --publish --status --notify",
-  "pipelines_ok": [
-    "es-notam"
-  ],
+  "pipelines_ok": [],
   "pipelines_failed": [],
   "pipelines_skipped_not_due": [
     "ro-zones",
     "es-zones",
+    "es-notam",
     "es-parques",
     "fr-parcs",
     "se-natur",
@@ -70,7 +69,7 @@
     "fr-drones-fin"
   ],
   "pipelines_skipped_wip": [],
-  "nothing_due": false,
+  "nothing_due": true,
   "forvaltning": {
     "source": "/Users/kristoffernordgren/.claude/scheduled-tasks/daglig-forvaltning/STATE.json",
     "last_run_at": "2026-12-28T06:10:00Z",
@@ -84,7 +83,7 @@
     "orsak": null,
     "main_sha": "394e723e9d8f339794d6fd590da19b565e8957ba",
     "forsokt_sha": null,
-    "kontrollerad": "2026-12-29T11:30:05+00:00",
+    "kontrollerad": "2026-12-29T15:30:04+00:00",
     "varningar": [],
     "sparrad": null,
     "start_blob": "5e991f2713f0be9dead62fb012c46c7b82ae05ee",
