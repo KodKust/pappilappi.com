@@ -1,22 +1,20 @@
 {
   "schema": 1,
   "runner": "hemmadrift (tools/ops_runner.py)",
-  "stamped_at": "2026-12-30T05:56:35.891578+00:00",
-  "started_at": "2026-12-30T05:56:06.497841+00:00",
-  "duration_s": 29,
+  "stamped_at": "2026-12-30T11:31:15.813862+00:00",
+  "started_at": "2026-12-30T11:30:07.438419+00:00",
+  "duration_s": 68,
   "slept_s": 0,
   "mode": "--due --publish --status --notify",
   "pipelines_ok": [
-    "nl-lvnl-snapshot",
-    "sk-reservations"
+    "notams-gist"
   ],
   "pipelines_failed": [
-    "pt-zones"
+    "es-notam"
   ],
   "pipelines_skipped_not_due": [
     "ro-zones",
     "es-zones",
-    "es-notam",
     "es-parques",
     "fr-parcs",
     "se-natur",
@@ -29,8 +27,8 @@
     "fi-airspace",
     "de-temporaere",
     "us-tfr",
-    "notams-gist",
     "aip-sup-gist",
+    "nl-lvnl-snapshot",
     "nl-lvnl-zones",
     "us-noaa-sanctuaries",
     "se-zones",
@@ -38,9 +36,11 @@
     "ee-zones",
     "is-zones",
     "lu-zones",
+    "pt-zones",
     "si-aviation",
     "si-nature",
     "sk-zones",
+    "sk-reservations",
     "fr-drones",
     "fi-reservations",
     "fi-enr53",
@@ -79,13 +79,13 @@
     "waiting": 54
   },
   "kod": {
-    "sha": "394e723e9d8f339794d6fd590da19b565e8957ba",
-    "datum": "2026-12-29T07:46:53Z",
+    "sha": "8776f0defe7a06f099def98ae72a5380b0a8660a",
+    "datum": "2026-12-30T06:08:54Z",
     "uppdaterad": true,
     "orsak": null,
-    "main_sha": "394e723e9d8f339794d6fd590da19b565e8957ba",
+    "main_sha": "8776f0defe7a06f099def98ae72a5380b0a8660a",
     "forsokt_sha": null,
-    "kontrollerad": "2026-12-30T05:56:04+00:00",
+    "kontrollerad": "2026-12-30T11:30:05+00:00",
     "varningar": [],
     "sparrad": null,
     "start_blob": "5e991f2713f0be9dead62fb012c46c7b82ae05ee",
@@ -94,6 +94,13 @@
   },
   "steg_exit": 0,
   "pipelines_fel": {
+    "es-notam": {
+      "senaste_forsok": "2026-12-30T11:30:07.438419+00:00",
+      "senaste_ok": "2026-12-29T11:30:07.538108+00:00",
+      "fel_i_rad": 1,
+      "forsta_fel": "2026-12-30T11:30:07.438419+00:00",
+      "orsak": "kommando felade (exit 1): ::error::ENAIRE NOTAM kunde inte läsas — inget skrivs, senaste goda fil ligger kvar"
+    },
     "pt-zones": {
       "senaste_forsok": "2026-12-30T05:56:06.497841+00:00",
       "senaste_ok": "2026-08-07T07:28:57.905295+00:00",
