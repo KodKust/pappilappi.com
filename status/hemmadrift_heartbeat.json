@@ -1,16 +1,17 @@
 {
   "schema": 1,
   "runner": "hemmadrift (tools/ops_runner.py)",
-  "stamped_at": "2027-01-01T11:30:26.028552+00:00",
-  "started_at": "2027-01-01T11:30:06.944954+00:00",
-  "duration_s": 19,
+  "stamped_at": "2027-01-01T15:31:06.161338+00:00",
+  "started_at": "2027-01-01T15:30:06.535533+00:00",
+  "duration_s": 59,
   "slept_s": 0,
   "mode": "--due --publish --status --notify",
   "pipelines_ok": [
-    "ro-zones"
+    "notams-gist"
   ],
   "pipelines_failed": [],
   "pipelines_skipped_not_due": [
+    "ro-zones",
     "es-zones",
     "es-notam",
     "es-parques",
@@ -25,7 +26,6 @@
     "fi-airspace",
     "de-temporaere",
     "us-tfr",
-    "notams-gist",
     "aip-sup-gist",
     "nl-lvnl-snapshot",
     "nl-lvnl-zones",
@@ -78,13 +78,13 @@
     "waiting": 54
   },
   "kod": {
-    "sha": "14b89f53c37182467d9b400197402984ce0e6967",
-    "datum": "2027-01-01T07:22:12Z",
+    "sha": "74c4f5b9cd02a047d004e5f69b5172c6680205fd",
+    "datum": "2027-01-01T13:58:47+01:00",
     "uppdaterad": true,
     "orsak": null,
-    "main_sha": "14b89f53c37182467d9b400197402984ce0e6967",
+    "main_sha": "74c4f5b9cd02a047d004e5f69b5172c6680205fd",
     "forsokt_sha": null,
-    "kontrollerad": "2027-01-01T11:30:05+00:00",
+    "kontrollerad": "2027-01-01T15:30:04+00:00",
     "varningar": [],
     "sparrad": null,
     "start_blob": "5e991f2713f0be9dead62fb012c46c7b82ae05ee",
